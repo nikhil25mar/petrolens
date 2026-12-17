@@ -7,9 +7,10 @@
       "name": "Nikhil Ranjan",
       "role": "Research analyst, energy sector",
       "bio": "I'm a research analyst with 3+ years of experience in energy-sector research. I graduated from UPES in 2022. I built this hub because I kept cleaning the same government data by hand, and so does everyone else who works with it. If you use the data, find an error or want a dataset added, I'd like to hear from you.\n",
-      "linkedin": "https://www.linkedin.com/in/nikhil-ranjan-09a2aa1a3"
+      "linkedin": "https://www.linkedin.com/in/nikhil-ranjan-09a2aa1a3",
+      "feedback_url": ""
     },
-    "licence": "Data is from public government sources; cleaned files released under CC BY 4.0",
+    "licence": "Cleaned files released under CC BY 4.0. Original figures from PPAC, the Ministry of Commerce & Industry and the World Bank.",
     "sources": [
       {
         "id": "oil",
@@ -1000,7 +1001,7 @@
         "These are rules of thumb. Densities vary by grade and temperature."
       ]
     },
-    "generated_at": "2026-12-17 16:52 UTC",
+    "generated_at": "2026-12-17 17:01 UTC",
     "is_sample": false
   },
   "datasets": [

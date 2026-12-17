@@ -1,6 +1,6 @@
 # Petrolens - data dictionary
 
-Built 2026-12-17 16:52 UTC. Every CSV has the columns:
+Built 2026-12-17 17:01 UTC. Every CSV has the columns:
 
 | Column | Meaning |
 |---|---|
@@ -90,4 +90,4 @@ Monthly gas prices in the world's three main markets since 1960: the US Henry Hu
 
 ## Licence
 
-Data is from public government sources; cleaned files released under CC BY 4.0. See DATA_LICENSE.md. Please cite the original source too.
+Cleaned files released under CC BY 4.0. Original figures from PPAC, the Ministry of Commerce & Industry and the World Bank.. See DATA_LICENSE.md. Please cite the original source too.

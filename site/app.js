@@ -996,37 +996,100 @@
   }
 
   function about() {
-    app.innerHTML = `<article class="prose">
-      <h1>Why this exists</h1>
-      <p>India publishes a lot of data on oil, gas and petrochemicals, but it's spread across PDFs, script-driven web
-      tables and trade portals, in inconsistent formats. Analysts, small manufacturers, students and journalists end
-      up cleaning the same numbers again and again. This hub does that cleaning once and shares the
-      result as consistent monthly tables.</p>
-      <h2>Method</h2>
-      <ol>
-        <li><strong>Collect</strong> the official file from each source every month.</li>
-        <li><strong>Parse</strong> it into one standard shape: month, series, value, unit.</li>
-        <li><strong>Check</strong> for gaps, negative numbers and suspicious jumps before publishing.</li>
-        <li><strong>Publish</strong> charts and downloadable CSVs. Provisional months are replaced when sources revise them.</li>
-      </ol>
-      <p>Every figure can be traced back to the official source it came from, listed on each dataset page.</p>
-      <h2>Sources</h2>
-      <p>The datasets below are built today. For the full directory of public sources, including those planned next, see the <a href="#sources">Sources page</a>.</p>
-      <table class="data"><thead><tr><th>Dataset</th><th>Source</th><th>Frequency</th></tr></thead><tbody>
-      ${HUB.datasets.map(d => `<tr><td><a href="#dataset-${d.id}">${esc(d.title)}</a></td>
-        <td><a href="${esc(d.source_url)}" target="_blank" rel="noopener">${esc(d.source)}</a></td><td>${esc(d.frequency)}</td></tr>`).join("")}
-      </tbody></table>
-      <h2>Use the data</h2>
-      <p><a href="data/petrolens-data.zip" download>Download every dataset as one zip</a> (CSV files, data dictionary
-      and source lists), or use the permanent CSV links in Python, R or Excel, for example
-      <code>https://nikhil25mar.github.io/petrolens/data/crude_oil_prices.csv</code>.</p>
-      <h2>Licence</h2><p>${esc(HUB.site.licence)}. Please cite this hub and the original source.</p>
-      <h2>Disclaimer</h2><p>This is an independent project. It is not an official Government of India website and is not
-      affiliated with PPAC, the Ministry of Petroleum &amp; Natural Gas or the Ministry of Commerce &amp; Industry. Figures are
-      reproduced as published; recent months are often provisional. Always check important numbers against the original source.</p>
-      ${authorCard()}
-    </article>`;
+    const a = HUB.site.author || {};
+    const first = HUB.datasets.map(d => d.first_month).sort()[0];
+    const lastDs = [...HUB.datasets].sort((x, y) => x.latest_month < y.latest_month ? -1 : 1).pop();
+    const base = (location.origin + location.pathname).replace(/index\.html$/, "");
+    const feedback = a.feedback_url || (a.linkedin ? a.linkedin : "");
+    const today = new Date(), accessed = `${today.getDate()} ${MONTHS[today.getMonth()]} ${today.getFullYear()}`;
+    const cite = `Ranjan, N. (${today.getFullYear()}). Petrolens: open monthly data on India's oil, gas and petrochemical value chain. ` +
+      `${base} (accessed ${accessed}). Original data: PPAC; Ministry of Commerce & Industry; World Bank.`;
+    const initials = (a.name || "").split(/\s+/).map(w => w[0]).join("").slice(0, 2).toUpperCase();
+    app.innerHTML = `
+      <section class="hero about-hero">
+        <h1>One clean place for India's oil and gas numbers</h1>
+        <p class="lede">Petrolens collects official statistics on India's oil, gas and petrochemicals, cleans them into consistent
+        monthly tables, and makes them free to chart, compare and download. It's for analysts, students, journalists and
+        businesses who would otherwise rebuild the same spreadsheets themselves.</p>
+      </section>
+      <div class="about-grid">
+        <article class="prose about-main">
+          <h2>The problem it solves</h2>
+          <p>India publishes a lot of energy data, but it's spread across PDFs, script-driven web tables and trade portals,
+          in formats that change from year to year. Product names shift, companies merge, financial years are laid out side
+          by side, and units differ between sources. Petrolens does that cleaning once and publishes the result in one shape:
+          month, series, value, unit.</p>
+
+          <h2>How the numbers are checked</h2>
+          <ol>
+            <li><strong>Collect</strong> the official file from each source, keeping the original as published.</li>
+            <li><strong>Clean</strong> it into the standard shape, mapping old and new names to one series (for example, Essar and Nayara refineries are one line).</li>
+            <li><strong>Check</strong> every build automatically for missing months, negative values and month-on-month jumps above 60%. Each flagged jump is reviewed against real events before publishing.</li>
+            <li><strong>Publish</strong> charts and CSVs only when the build passes. If a source can't be read, the site keeps its last good version.</li>
+          </ol>
+          <p>Some of the checks behind the current data:</p>
+          <ul class="checks">
+            <li>Refinery crude processing for April 2025 adds up to <b>21,863.5 thousand tonnes</b>, the same as PPAC's own all-India total.</li>
+            <li>Petroleum product consumption for April 2026 adds up to <b>18,920 thousand tonnes</b>, matching PPAC's total row.</li>
+            <li>World Bank prices were checked value by value against the original file at seven points from 1960 to 2026, including the 2008 peak and the 2020 crash. All matched.</li>
+            <li>The domestic gas price series is built from <b>84 government price notices</b> since November 2014. Each value is linked to its PDF notice in the download.</li>
+            <li>Large jumps flagged by the checks, such as the 1990 Gulf war and the 2020 oil price crash, were confirmed as real events.</li>
+          </ul>
+
+          <h2>When the data updates</h2>
+          <p>The site rebuilds automatically around the <b>8th of each month</b>, after PPAC's monthly releases, and downloads the
+          World Bank's new prices at the same time. Gas price notices and polymer trade figures are added as soon as they are
+          published. The Indian Basket's current month is shown as a month-to-date average, marked "to date", until the month ends.</p>
+          <p>Recent months are often provisional at the source. When a source revises a figure, the revised value replaces the
+          old one in the next update.</p>
+
+          <h2>Found an error?</h2>
+          <p>If a number doesn't match its source, ${feedback ? `<a href="${esc(feedback)}" target="_blank" rel="noopener">tell me</a>` : "tell me"}
+          with the dataset, month and the figure you expected. Confirmed errors are fixed in the next update. If Petrolens and
+          the original source ever disagree, the original source is right.</p>
+
+          <h2>Use the data</h2>
+          <p><a href="data/petrolens-data.zip" download>Download every dataset as one zip</a> (CSV files, a data dictionary and
+          source lists), or open any dataset and use <b>Download</b> for an Excel-friendly CSV or a chart image. Each CSV also
+          has a permanent link that works in Excel, Python or R, for example
+          <code>${esc(base)}data/crude_oil_prices.csv</code>.</p>
+
+          <h2>Licence and how to cite</h2>
+          <p>The cleaned files are free to use, share and adapt under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>,
+          as long as you credit Petrolens and the original source. The original figures belong to PPAC, the Ministry of Commerce
+          &amp; Industry and the World Bank, under their own terms.</p>
+          <div class="cite-box"><p id="cite-text">${esc(cite)}</p><button class="btn" id="copy-cite-about">❝ Copy citation</button></div>
+
+          <h2>Disclaimer</h2>
+          <p>Petrolens is an independent project. It is not an official Government of India website and is not affiliated with
+          PPAC, the Ministry of Petroleum &amp; Natural Gas, the Ministry of Commerce &amp; Industry or the World Bank. Figures are
+          reproduced as published, and recent months are often provisional. Check important numbers against the original source.</p>
+        </article>
+
+        <aside class="about-side">
+          ${a.name ? `<section class="author side-author">
+            <div class="author-mark" aria-hidden="true">${esc(initials)}</div>
+            <div><h2>${esc(a.name)}</h2><div class="author-role">${esc(a.role)}</div></div>
+            <p>${esc(a.bio)}</p>
+            <div class="side-actions">
+              ${feedback ? `<a class="btn primary" href="${esc(feedback)}" target="_blank" rel="noopener">Send feedback</a>` : ""}
+              ${a.linkedin && a.linkedin !== feedback ? `<a class="btn" href="${esc(a.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>` : ""}
+              ${a.linkedin && a.linkedin === feedback ? `<span class="kpi-meta">Opens LinkedIn</span>` : ""}
+            </div></section>` : ""}
+          <dl class="facts">
+            <div><dt>Datasets</dt><dd>${HUB.datasets.length}</dd></div>
+            <div><dt>Sources listed</dt><dd>${allSources().length}</dd></div>
+            <div><dt>Data from</dt><dd>${monthLabel(first)}</dd></div>
+            <div><dt>Latest data</dt><dd>${asOf(lastDs, lastDs.latest_month)}</dd></div>
+          </dl>
+          <p class="note side-links"><a href="#sources">Every source, with what it covers</a><br><a href="#guide">Guide and glossary</a></p>
+        </aside>
+      </div>`;
+    const onClick = e => { const b = e.target.closest("#copy-cite-about"); if (b) copyText(cite, b, "Citation copied ✓"); };
+    app.addEventListener("click", onClick);
+    cleanup = () => app.removeEventListener("click", onClick);
   }
+
 
   /* ---------- router ---------- */
   function route() {

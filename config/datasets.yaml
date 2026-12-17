@@ -17,7 +17,9 @@ site:
       who works with it. If you use the data, find an error or want a dataset added,
       I'd like to hear from you.
     linkedin: "https://www.linkedin.com/in/nikhil-ranjan-09a2aa1a3"
-  licence: Data is from public government sources; cleaned files released under CC BY 4.0
+    # Link for the "Send feedback" button (e.g. a Google Form). Leave empty to use LinkedIn messaging.
+    feedback_url: ""
+  licence: Cleaned files released under CC BY 4.0. Original figures from PPAC, the Ministry of Commerce & Industry and the World Bank.
 
 datasets:
 

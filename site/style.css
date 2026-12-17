@@ -362,3 +362,30 @@ td.corr { font-weight: 600; white-space: nowrap; }
 .src-block li { margin: 2px 0; }
 .src-block li::marker { color: var(--brand); }
 .src-meta .src-latest { grid-column: 1 / -1; }
+
+/* About page */
+.about-hero h1 { max-width: 20ch; }
+.about-grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 56px; align-items: start; margin-top: 12px; }
+.about-main h2:first-child { margin-top: 8px; }
+.about-main ul.checks { padding-left: 20px; }
+.about-main ul.checks li { margin-bottom: 6px; }
+.about-main ul.checks li::marker { color: var(--brand); }
+.about-main b { color: var(--ink); font-weight: 600; }
+.cite-box { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; display: grid; gap: 12px; justify-items: start; }
+.cite-box p { margin: 0; font-size: 14px; color: var(--ink-2); }
+.about-side { position: sticky; top: 84px; display: grid; gap: 16px; }
+.side-author { margin: 0; grid-template-columns: 56px minmax(0, 1fr); gap: 14px; padding: 22px; align-items: center; }
+.side-author .author-mark { width: 56px; height: 56px; font-size: 19px; }
+.side-author h2 { margin: 0; font-size: 21px; }
+.side-author .author-role { margin: 2px 0 0; }
+.side-author p { grid-column: 1 / -1; margin: 4px 0 0; font-size: 14.5px; }
+.side-actions { grid-column: 1 / -1; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.facts { display: grid; grid-template-columns: 1fr 1fr; margin: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.facts > div { padding: 12px 16px; border-bottom: 1px solid var(--line); background: var(--surface); }
+.facts > div:nth-child(odd) { border-right: 1px solid var(--line); }
+.facts > div:nth-last-child(-n+2) { border-bottom: 0; }
+.facts dt { font-size: 12.5px; color: var(--ink-3); }
+.facts dd { margin: 2px 0 0; font: 600 21px var(--display); }
+.side-links { margin: 0; line-height: 2; }
+.side-links a { color: var(--brand); }
+@media (max-width: 960px) { .about-grid { grid-template-columns: 1fr; gap: 28px; } .about-side { position: static; order: -1; } }
