@@ -1,0 +1,2 @@
+what,source,url,retrieved,note
+"Monthly imports and exports, HS 3901 (PE), 3902 (PP), 3904 (PVC); quantity in kg converted to tonnes; value in US$ million","Ministry of Commerce & Industry, TradeStat - Monthly Data Bank (MEIDB), commodity-wise, 4-digit HS, calendar year",https://tradestat.commerce.gov.in/meidb/commoditywise_import,2026-12-17,"Each query returns a month and the same month a year earlier; where both exist, the later (more revised) figure is kept."

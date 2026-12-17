@@ -1,6 +1,6 @@
 # India Hydrocarbon Data Hub - data dictionary
 
-Built 2026-12-17 13:17 UTC. Every CSV has the columns:
+Built 2026-12-17 13:22 UTC. Every CSV has the columns:
 
 | Column | Meaning |
 |---|---|
@@ -18,6 +18,18 @@ Monthly average FOB price of the Indian Basket of crude oil since April 2000, th
 - **Series:** Indian Basket
 - The latest month is a month-to-date average (PPAC averages the daily prices so far) and will change until the month ends.
 - From April 2026 the basket's sweet/sour weighting (Brent Dated vs Oman-Dubai average) is set each month from actual refinery imports, after the ministry revised the formula. Earlier years use a fixed yearly ratio, so compare across that break with care.
+
+## Domestic natural gas price  (`domestic_gas_price.csv`)
+
+Government-notified domestic gas price since November 2014, the capped price paid for gas from legacy ONGC/OIL fields (APM), and the ceiling price for gas from difficult fields (deepwater, high-pressure/high-temperature).
+
+- **Source:** PPAC gas price notifications - https://ppac.gov.in/natural-gas/gas-price
+- **Unit:** $/MMBtu (GCV)  ·  **Frequency:** Monthly  ·  **Coverage:** 2014-11 to 2026-12
+- **Series:** Domestic gas (APM), Domestic gas price (formula), Price ceiling (difficult fields)
+- Until March 2023 the price was revised every six months. From April 2023 it is set monthly at 10% of the previous month's Indian Basket crude price.
+- The APM price is the formula price capped at $6.50 (April 2023 to March 2025), $6.75 (2025-26) and $7.00 (from April 2026).
+- April 2023 shows the price from 8 April under the new formula ($7.92). PPAC notified $9.16 for 1 to 7 April under the old method.
+- Every value links back to its PPAC notification in data/manual/domestic_gas_price_sources.csv.
 
 ## Consumption of petroleum products  (`petroleum_consumption.csv`)
 
@@ -42,6 +54,17 @@ Monthly output of petroleum products from refineries and fractionators since 201
 - **Source:** PPAC - https://ppac.gov.in/production/petroleum-products
 - **Unit:** '000 tonnes  ·  **Frequency:** Monthly  ·  **Coverage:** 2010-04 to 2026-10
 - **Series:** ATF, HSD (Diesel), Others, Petcoke, Fuel oil, LPG, LSHS, Lubes, LDO, Bitumen, SKO (Kerosene), Naphtha, MS (Petrol)
+
+## Polymer imports and exports (PE, PP, PVC)  (`polymer_trade.csv`)
+
+Monthly import and export volumes of India's three main commodity polymers since January 2018, with the average customs value per tonne ($/t).
+
+- **Source:** Ministry of Commerce & Industry, TradeStat (HS 3901, 3902, 3904) - https://tradestat.commerce.gov.in/meidb/commoditywise_import
+- **Unit:** tonnes  ·  **Frequency:** Monthly  ·  **Coverage:** 2018-01 to 2026-09
+- **Series:** PE exports, PE imports $/t, PP exports, PVC exports $/t, PP exports $/t, PE exports $/t, PE imports, PP imports, PVC imports, PP imports $/t, PVC imports $/t, PVC exports
+- HS 3901 is polyethylene (PE), 3902 polypropylene and other olefin polymers (PP), and 3904 PVC and other halogenated olefin polymers, all in primary forms.
+- Unit values ($/t) are customs value divided by quantity. They track landed prices well but are not quoted market prices. PVC exports are small, specialty-heavy volumes, so their unit value runs far above imports.
+- TradeStat revises recent months. Where a month appears in two downloads, the later (revised) figure is kept.
 
 ## Licence
 

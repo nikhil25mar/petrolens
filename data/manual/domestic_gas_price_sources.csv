@@ -1,0 +1,85 @@
+from_month,to_month,series,value_usd_mmbtu_gcv,apm_ceiling,source_pdf
+2014-11,2015-03,Domestic gas price (formula) = APM,5.05,,https://ppac.gov.in/download.php?file=gasprice/1710393794_ng-price-november-14-march-2015.pdf
+2015-04,2015-09,Domestic gas price (formula) = APM,4.66,,https://ppac.gov.in/download.php?file=gasprice/1710393733_ng-price-notification-april-15-sept-15.pdf
+2015-10,2016-03,Domestic gas price (formula) = APM,3.82,,https://ppac.gov.in/download.php?file=gasprice/1706612978_Gas_Price_Notifification_Oct_2015_March_2016.pdf
+2016-04,2016-09,Domestic gas price (formula) = APM,3.06,,https://ppac.gov.in/download.php?file=gasprice/1706608009_Domestic_Gas_Price_april_september_2016.pdf
+2016-10,2017-03,Domestic gas price (formula) = APM,2.5,,https://ppac.gov.in/download.php?file=gasprice/1706608120_Domestic_Gas_Price_Notification_Oct_2016_to_Mar_2017.pdf
+2017-04,2017-09,Domestic gas price (formula) = APM,2.48,,https://ppac.gov.in/download.php?file=gasprice/1706608478_Domestic_Natural_Gas_Price_April_September_2017.pdf
+2017-10,2018-03,Domestic gas price (formula) = APM,2.89,,https://ppac.gov.in/download.php?file=gasprice/1706609448_Domestic_Natural_Gas_Price_for_the_period_Oct_2017_March2018.pdf
+2018-04,2018-09,Domestic gas price (formula) = APM,3.06,,https://ppac.gov.in/download.php?file=gasprice/1706609223_Domestic_Natural_Gas_Price_for_the_period_April_to_September_2018.pdf
+2018-10,2019-03,Domestic gas price (formula) = APM,3.36,,https://ppac.gov.in/download.php?file=gasprice/1706683783_Domestic_NG_Price_Oct_18_Mar_19.pdf
+2019-04,2019-09,Domestic gas price (formula) = APM,3.69,,https://ppac.gov.in/download.php?file=gasprice/1706608585_Domestic_Natural_Gas_Price_aprl_to_sept_2019.pdf
+2019-10,2020-03,Domestic gas price (formula) = APM,3.23,,https://ppac.gov.in/download.php?file=gasprice/1706609649_Domestic_Natural_Gas_Price_for_the_period_October_2019_to_March_2020.pdf
+2020-04,2020-09,Domestic gas price (formula) = APM,2.39,,https://ppac.gov.in/download.php?file=gasprice/1706609113_Domestic_Natural_Gas_Price_for_the_period_April_Septembe_2020.pdf
+2020-10,2021-03,Domestic gas price (formula) = APM,1.79,,https://ppac.gov.in/download.php?file=gasprice/1710395175_domestic_natural_gas_price_oct__2020_to_march_2021.pdf
+2021-04,2021-09,Domestic gas price (formula) = APM,1.79,,https://ppac.gov.in/download.php?file=gasprice/1724921178_31-mar-21-gas-price.pdf
+2021-10,2022-03,Domestic gas price (formula) = APM,2.9,,https://ppac.gov.in/download.php?file=gasprice/1710394429_DomesticNaturalGasPricefortheperiod01stOct2021to31stMarch2022.pdf
+2022-04,2022-09,Domestic gas price (formula) = APM,6.1,,https://ppac.gov.in/download.php?file=gasprice/1706610272_gas_price_april_2022-30th_september2022.pdf
+2022-10,2023-03,Domestic gas price (formula) = APM,8.57,,https://ppac.gov.in/download.php?file=gasprice/1706608741_Domestic_Natural_Gas_Price_for_period_October_2022_March_2023.pdf
+2023-04,2023-04,Domestic gas price (formula),7.92,6.5,https://ppac.gov.in/download.php?file=gasprice/1706607904_08_April_30_April_2023_Domestic_Gas_Price.pdf
+2023-05,2023-05,Domestic gas price (formula),8.27,6.5,https://ppac.gov.in/download.php?file=gasprice/1706613175_Gas_Pricing_1st_may_31_may_2023.pdf
+2023-06,2023-06,Domestic gas price (formula),7.58,6.5,https://ppac.gov.in/download.php?file=gasprice/1710393587_ng-price-notification-31-05-2023.pdf
+2023-07,2023-07,Domestic gas price (formula),7.48,6.5,https://ppac.gov.in/download.php?file=gasprice/1706608366_Domestic_Natural_Gas_Price_30_June_2023.pdf
+2023-08,2023-08,Domestic gas price (formula),7.85,6.5,https://ppac.gov.in/download.php?file=gasprice/1710394283_20230731141048460.pdf
+2023-09,2023-09,Domestic gas price (formula),8.6,6.5,https://ppac.gov.in/download.php?file=gasprice/1706612735_gas_price_notification_for_sept_2023.pdf
+2023-10,2023-10,Domestic gas price (formula),9.2,6.5,https://ppac.gov.in/download.php?file=gasprice/1706683604_DOC001.pdf
+2023-11,2023-11,Domestic gas price (formula),9.12,6.5,https://ppac.gov.in/download.php?file=gasprice/1710394103_20231031103147342.pdf
+2023-12,2023-12,Domestic gas price (formula),8.47,6.5,https://ppac.gov.in/download.php?file=gasprice/1710393995_ng_price_dec2023.pdf
+2024-01,2024-01,Domestic gas price (formula),7.82,6.5,https://ppac.gov.in/download.php?file=gasprice/1710393912_gas-price.pdf
+2024-02,2024-02,Domestic gas price (formula),7.85,6.5,https://ppac.gov.in/download.php?file=gasprice/1706677540_gas_price_feb_2024.pdf
+2024-03,2024-03,Domestic gas price (formula),8.17,6.5,https://ppac.gov.in/download.php?file=gasprice/1709185084_domestic-gas-price-march-2024.pdf
+2024-04,2024-04,Domestic gas price (formula),8.38,6.5,https://ppac.gov.in/download.php?file=gasprice/1711857270_gas-price.pdf
+2024-05,2024-05,Domestic gas price (formula),8.9,6.5,https://ppac.gov.in/download.php?file=gasprice/1714461103_gas-price.pdf
+2024-06,2024-06,Domestic gas price (formula),8.44,6.5,https://ppac.gov.in/download.php?file=gasprice/1717139558_Dom_gas_price_June_2024.pdf
+2024-07,2024-07,Domestic gas price (formula),8.24,6.5,https://ppac.gov.in/download.php?file=gasprice/1719722869_Dom_Gas_Price_July_2024.pdf
+2024-08,2024-08,Domestic gas price (formula),8.51,6.5,https://ppac.gov.in/download.php?file=gasprice/1722410001_domestic-gas-price-august-2024.pdf
+2024-09,2024-09,Domestic gas price (formula),7.85,6.5,https://ppac.gov.in/download.php?file=gasprice/1725080128_Domestic_Gas_Price_Sep_2024.pdf
+2024-10,2024-10,Domestic gas price (formula),7.48,6.5,https://ppac.gov.in/download.php?file=gasprice/1727681031_Domestic-Gas-Price-Notification-30-Sep-2024.pdf
+2024-11,2024-11,Domestic gas price (formula),7.53,6.5,https://ppac.gov.in/download.php?file=gasprice/1730372127_Domestic-Gas-Price-Nov-2024.pdf
+2024-12,2024-12,Domestic gas price (formula),7.29,6.5,https://ppac.gov.in/download.php?file=gasprice/1732964004_Domestic-gas-Price-Dec-2024.pdf
+2025-01,2025-01,Domestic gas price (formula),7.3,6.5,https://ppac.gov.in/download.php?file=gasprice/1735704067_Dom_Gas_price_notification_Jan_2025.pdf
+2025-02,2025-02,Domestic gas price (formula),7.94,6.5,https://ppac.gov.in/download.php?file=gasprice/1738321821_Domestic-Natural-Gas-Price-Notification-Feb-2025.pdf
+2025-03,2025-03,Domestic gas price (formula),7.8,6.5,https://ppac.gov.in/download.php?file=gasprice/1740742690_Domestic_Natural_Gas_price_March_2025.pdf
+2025-04,2025-04,Domestic gas price (formula),7.26,6.75,https://ppac.gov.in/download.php?file=gasprice/1743422614_Domestic_Gas_Price_For_April_2025.pdf
+2025-05,2025-05,Domestic gas price (formula),6.93,6.75,https://ppac.gov.in/download.php?file=gasprice/1746014383_Domestic_Natural_Gas_Price_May_2025.pdf
+2025-06,2025-06,Domestic gas price (formula),6.41,6.75,https://ppac.gov.in/download.php?file=gasprice/1748691541_gas-price-june.pdf
+2025-07,2025-07,Domestic gas price (formula),6.89,6.75,https://ppac.gov.in/download.php?file=gasprice/1751283214_Domestic_gas_price_July_2025.pdf
+2025-08,2025-08,Domestic gas price (formula),7.02,6.75,https://ppac.gov.in/download.php?file=gasprice/1753964695_Dom_Natural_Gas_Price_for_Aug_2025.pdf
+2025-09,2025-09,Domestic gas price (formula),6.99,6.75,https://ppac.gov.in/download.php?file=gasprice/1756642584_Domestic_Natural_Gas_price_Sep_2025-2.pdf
+2025-10,2025-10,Domestic gas price (formula),6.96,6.75,https://ppac.gov.in/download.php?file=gasprice/1759234037_Domestic_gas_price_for_Oct_2025.pdf
+2025-11,2025-11,Domestic gas price (formula),6.55,6.75,https://ppac.gov.in/download.php?file=gasprice/1761912924_Domestic_gas_price_for_Nov_2025.pdf
+2025-12,2025-12,Domestic gas price (formula),6.48,6.75,https://ppac.gov.in/download.php?file=gasprice/1764501108_Dom_Gas_Price_for_Dec_2025.pdf
+2026-01,2026-01,Domestic gas price (formula),6.25,6.75,https://ppac.gov.in/download.php?file=gasprice/1767181562_Dom Gas Price for Jan-2026.pdf
+2026-02,2026-02,Domestic gas price (formula),6.21,6.75,https://ppac.gov.in/download.php?file=gasprice/1769861782_Dom_Gas_Price_for_Feb_2026.pdf
+2026-03,2026-03,Domestic gas price (formula),6.81,6.75,https://ppac.gov.in/download.php?file=gasprice/1780480492_Dom_gas_price_for_March_2026.pdf
+2026-04,2026-04,Domestic gas price (formula),10.76,7.0,https://ppac.gov.in/download.php?file=gasprice/1780480624_Dom_gas_price_for_April_2026.pdf
+2026-05,2026-05,Domestic gas price (formula),11.59,7.0,https://ppac.gov.in/download.php?file=gasprice/1780480864_Dom_Gas_Price_May_2026.pdf
+2026-06,2026-06,Domestic gas price (formula),10.93,7.0,https://ppac.gov.in/download.php?file=gasprice/1780480967_Dom_Natural_Gas_Price_June_2026.pdf
+2026-07,2026-07,Domestic gas price (formula),8.73,7.0,https://ppac.gov.in/download.php?file=gasprice/1782821785_Dom_Gas_Price_for_July_2026.pdf
+2026-08,2026-08,Domestic gas price (formula),7.86,7.0,https://ppac.gov.in/download.php?file=gasprice/1785497764_Dom_Gas_Price_Aug_2026.pdf
+2026-09,2026-09,Domestic gas price (formula),9.0,7.0,https://ppac.gov.in/download.php?file=gasprice/1788176488_Domestic_Natural_Gas_price_for_Sep-2026.pdf
+2026-10,2026-10,Domestic gas price (formula),11.22,7.0,https://ppac.gov.in/download.php?file=gasprice/1790767900_Domestic_Natural_Gas_Price_October_2026.pdf
+2026-11,2026-11,Domestic gas price (formula),12.0,7.0,https://ppac.gov.in/download.php?file=gasprice/1793445957_Dom_Natural_gas_price_Nov_2026.pdf
+2026-12,2026-12,Domestic gas price (formula),9.9,7.0,https://ppac.gov.in/download.php?file=gasprice/1796060392_Dom_Gas_price_Dec_2026.pdf
+2016-04,2016-09,Price ceiling (difficult fields),6.61,,https://ppac.gov.in/download.php?file=gasprice/1706612116_Gas_price_ceiling_notification_31.03.2016.pdf
+2016-10,2017-03,Price ceiling (difficult fields),5.3,,https://ppac.gov.in/download.php?file=gasprice/1706612252_Gas_Price_Ceiling_Notification_Oct_2016_Mar_2017.pdf
+2017-04,2017-09,Price ceiling (difficult fields),5.56,,https://ppac.gov.in/download.php?file=gasprice/1706610678_Gas_Price_Ceiling_for_period_April_September2017.pdf
+2017-10,2018-03,Price ceiling (difficult fields),6.3,,https://ppac.gov.in/download.php?file=gasprice/1706613955_Gas_Price_Ceiling_for_the_period_Oct_2017_March_2018.pdf
+2018-04,2018-09,Price ceiling (difficult fields),6.78,,https://ppac.gov.in/download.php?file=gasprice/1706611413_Gas_Price_Ceiling_for_the_period_April_to_September_2018.pdf
+2018-10,2019-03,Price ceiling (difficult fields),7.67,,https://ppac.gov.in/download.php?file=gasprice/1706612473_Gas_Price_Ceiling_Oct_18_Mar_19.pdf
+2019-04,2019-09,Price ceiling (difficult fields),9.32,,https://ppac.gov.in/download.php?file=gasprice/1706610499_Gas_Price_Ceiling_apr_2019_to_sept_2019.pdf
+2019-10,2020-03,Price ceiling (difficult fields),8.43,,https://ppac.gov.in/download.php?file=gasprice/1706611833_Gas_Price_Ceiling_for_the_period_October_2019_to_March_2020.pdf
+2020-04,2020-09,Price ceiling (difficult fields),5.61,,https://ppac.gov.in/download.php?file=gasprice/1706611260_Gas_Price_Ceiling_for_the_period_April_September_2020.pdf
+2020-10,2021-03,Price ceiling (difficult fields),4.06,,https://ppac.gov.in/download.php?file=gasprice/1710394750_gas_price_ceiling_oct_2020_to_march_2021_(2).pdf
+2021-04,2021-09,Price ceiling (difficult fields),3.62,,https://ppac.gov.in/download.php?file=gasprice/1706610585_Gas_Price_Ceiling_April_2021-September_2021.pdf
+2021-10,2022-03,Price ceiling (difficult fields),6.13,,https://ppac.gov.in/download.php?file=gasprice/1710394537_gas_price_ceiling_for_the_period_01st_oct_2021_to_31st_march_2022.pdf
+2022-04,2022-09,Price ceiling (difficult fields),9.92,,https://ppac.gov.in/download.php?file=gasprice/1710394629_gas_price_ceiling_for_the_period_1st_april_2022-30th_september_2022.pdf
+2022-10,2023-03,Price ceiling (difficult fields),12.46,,https://ppac.gov.in/download.php?file=gasprice/1706610774_Gas_Price_Ceiling_for_period_October_2022_March_2023.pdf
+2023-04,2023-09,Price ceiling (difficult fields),12.12,,https://ppac.gov.in/download.php?file=gasprice/1706852766_ppac_hpht_price_ceiling.pdf
+2023-10,2024-03,Price ceiling (difficult fields),9.96,,https://ppac.gov.in/download.php?file=gasprice/1706612613_Gas_Price_Ceiling_oct_2023_march_2024.pdf
+2024-04,2024-09,Price ceiling (difficult fields),9.87,,https://ppac.gov.in/download.php?file=gasprice/1711944348_gas-ceiling.pdf
+2024-10,2025-03,Price ceiling (difficult fields),10.16,,https://ppac.gov.in/download.php?file=gasprice/1727700953_Gas_Price_Ceiling_Notification_30_Sep_2024.pdf
+2025-04,2025-09,Price ceiling (difficult fields),10.04,,https://ppac.gov.in/download.php?file=gasprice/1743423479_Gas_Price_Ceiling_for_April_Sep_2025.pdf
+2025-10,2026-03,Price ceiling (difficult fields),9.72,,https://ppac.gov.in/download.php?file=gasprice/1759234342_Gas_Price_Ceiling_for_Octobe_2025_Marc_2026.pdf
+2026-04,2026-09,Price ceiling (difficult fields),8.9,,https://ppac.gov.in/download.php?file=gasprice/1780480781_Gas_Price _Ceiling_Apr_Sep_2026.pdf
+2026-10,2026-12,Price ceiling (difficult fields),9.89,,https://ppac.gov.in/download.php?file=gasprice/1790767903_Gas_Price_Ceiling_October2026-March2027.pdf

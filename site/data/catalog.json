@@ -353,7 +353,7 @@
         ]
       }
     ],
-    "generated_at": "2026-12-17 13:17 UTC",
+    "generated_at": "2026-12-17 13:22 UTC",
     "is_sample": false
   },
   "datasets": [
@@ -388,6 +388,58 @@
           "value": 92.5,
           "mom_pct": -0.8,
           "yoy_pct": 48.7
+        }
+      ]
+    },
+    {
+      "id": "domestic_gas_price",
+      "title": "Domestic natural gas price",
+      "category": "Prices",
+      "unit": "$/MMBtu (GCV)",
+      "frequency": "Monthly",
+      "source": "PPAC gas price notifications",
+      "source_url": "https://ppac.gov.in/natural-gas/gas-price",
+      "description": "Government-notified domestic gas price since November 2014, the capped price paid for gas from legacy ONGC/OIL fields (APM), and the ceiling price for gas from difficult fields (deepwater, high-pressure/high-temperature).\n",
+      "how_to_update": "Each month PPAC publishes a one-page PDF notification. Add the month's rows to data/manual/domestic_gas_price.csv and the PDF link to domestic_gas_price_sources.csv.\n",
+      "chart": "step",
+      "notes": [
+        "Until March 2023 the price was revised every six months. From April 2023 it is set monthly at 10% of the previous month's Indian Basket crude price.",
+        "The APM price is the formula price capped at $6.50 (April 2023 to March 2025), $6.75 (2025-26) and $7.00 (from April 2026).",
+        "April 2023 shows the price from 8 April under the new formula ($7.92). PPAC notified $9.16 for 1 to 7 April under the old method.",
+        "Every value links back to its PPAC notification in data/manual/domestic_gas_price_sources.csv."
+      ],
+      "partial_latest": null,
+      "status": "ok",
+      "rows": 421,
+      "warnings": [
+        "'Domestic gas (APM)': 2 month-on-month jump(s) above 60% (2021-10, 2022-04) - check it is real",
+        "'Domestic gas price (formula)': 2 month-on-month jump(s) above 60% (2021-10, 2022-04) - check it is real",
+        "'Price ceiling (difficult fields)': 2 month-on-month jump(s) above 60% (2021-10, 2022-04) - check it is real"
+      ],
+      "csv": "data/domestic_gas_price.csv",
+      "latest_month": "2026-12",
+      "first_month": "2014-11",
+      "series": [
+        {
+          "series": "Domestic gas (APM)",
+          "month": "2026-12",
+          "value": 7.0,
+          "mom_pct": 0.0,
+          "yoy_pct": 8.0
+        },
+        {
+          "series": "Domestic gas price (formula)",
+          "month": "2026-12",
+          "value": 9.9,
+          "mom_pct": -17.5,
+          "yoy_pct": 52.8
+        },
+        {
+          "series": "Price ceiling (difficult fields)",
+          "month": "2026-12",
+          "value": 9.89,
+          "mom_pct": 0.0,
+          "yoy_pct": 1.7
         }
       ]
     },
@@ -724,6 +776,123 @@
           "value": 4209.06,
           "mom_pct": 3.2,
           "yoy_pct": -1.9
+        }
+      ]
+    },
+    {
+      "id": "polymer_trade",
+      "title": "Polymer imports and exports (PE, PP, PVC)",
+      "category": "Petrochemicals",
+      "unit": "tonnes",
+      "frequency": "Monthly",
+      "source": "Ministry of Commerce & Industry, TradeStat (HS 3901, 3902, 3904)",
+      "source_url": "https://tradestat.commerce.gov.in/meidb/commoditywise_import",
+      "description": "Monthly import and export volumes of India's three main commodity polymers since January 2018, with the average customs value per tonne ($/t).\n",
+      "how_to_update": "In TradeStat's monthly data bank (MEIDB), query commodity-wise imports and exports for HS 3901, 3902 and 3904 at 4-digit level, as quantity and as US$ million, and add the new month's rows to data/manual/polymer_trade.csv.\n",
+      "chart": null,
+      "notes": [
+        "HS 3901 is polyethylene (PE), 3902 polypropylene and other olefin polymers (PP), and 3904 PVC and other halogenated olefin polymers, all in primary forms.",
+        "Unit values ($/t) are customs value divided by quantity. They track landed prices well but are not quoted market prices. PVC exports are small, specialty-heavy volumes, so their unit value runs far above imports.",
+        "TradeStat revises recent months. Where a month appears in two downloads, the later (revised) figure is kept."
+      ],
+      "partial_latest": null,
+      "status": "ok",
+      "rows": 1260,
+      "warnings": [
+        "'PE exports': 6 month-on-month jump(s) above 60% (2018-03, 2020-04, 2021-01) - check it is real",
+        "'PP exports': 8 month-on-month jump(s) above 60% (2018-11, 2019-05, 2020-04) - check it is real",
+        "'PP exports $/t': 1 month-on-month jump(s) above 60% (2023-12) - check it is real",
+        "'PVC exports': 3 month-on-month jump(s) above 60% (2018-03, 2020-04, 2020-05) - check it is real",
+        "'PVC exports $/t': 2 month-on-month jump(s) above 60% (2020-10, 2022-03) - check it is real",
+        "'PVC imports': 3 month-on-month jump(s) above 60% (2020-07, 2026-03, 2026-09) - check it is real"
+      ],
+      "csv": "data/polymer_trade.csv",
+      "latest_month": "2026-09",
+      "first_month": "2018-01",
+      "series": [
+        {
+          "series": "PE exports",
+          "month": "2026-09",
+          "value": 36739.4,
+          "mom_pct": 21.3,
+          "yoy_pct": 21.2
+        },
+        {
+          "series": "PE imports $/t",
+          "month": "2026-09",
+          "value": 1325.93,
+          "mom_pct": -4.5,
+          "yoy_pct": 16.4
+        },
+        {
+          "series": "PP exports",
+          "month": "2026-09",
+          "value": 16200.9,
+          "mom_pct": 17.6,
+          "yoy_pct": -56.6
+        },
+        {
+          "series": "PVC exports $/t",
+          "month": "2026-09",
+          "value": 5725.74,
+          "mom_pct": 0.8,
+          "yoy_pct": 29.3
+        },
+        {
+          "series": "PP exports $/t",
+          "month": "2026-09",
+          "value": 1375.23,
+          "mom_pct": -4.9,
+          "yoy_pct": 38.4
+        },
+        {
+          "series": "PE exports $/t",
+          "month": "2026-09",
+          "value": 1293.98,
+          "mom_pct": -7.7,
+          "yoy_pct": 12.9
+        },
+        {
+          "series": "PE imports",
+          "month": "2026-09",
+          "value": 294344.9,
+          "mom_pct": 8.2,
+          "yoy_pct": 13.5
+        },
+        {
+          "series": "PP imports",
+          "month": "2026-09",
+          "value": 228853.9,
+          "mom_pct": -2.7,
+          "yoy_pct": 22.5
+        },
+        {
+          "series": "PVC imports",
+          "month": "2026-09",
+          "value": 276940.2,
+          "mom_pct": 71.7,
+          "yoy_pct": -5.8
+        },
+        {
+          "series": "PP imports $/t",
+          "month": "2026-09",
+          "value": 1288.38,
+          "mom_pct": -3.9,
+          "yoy_pct": 20.6
+        },
+        {
+          "series": "PVC imports $/t",
+          "month": "2026-09",
+          "value": 883.73,
+          "mom_pct": -9.4,
+          "yoy_pct": 7.3
+        },
+        {
+          "series": "PVC exports",
+          "month": "2026-09",
+          "value": 4939.1,
+          "mom_pct": -2.1,
+          "yoy_pct": 8.2
         }
       ]
     }
