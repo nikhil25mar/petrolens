@@ -353,11 +353,7 @@
         ]
       }
     ],
-<<<<<<< HEAD
-    "generated_at": "2026-12-17 12:47 UTC",
-=======
-    "generated_at": "2026-12-17 12:53 UTC",
->>>>>>> 25f22b2 (Add 2026-27 current-year PPAC files; order files by PPAC timestamp; label month-to-date crude price and basket formula change)
+    "generated_at": "2026-12-17 13:00 UTC",
     "is_sample": false
   },
   "datasets": [

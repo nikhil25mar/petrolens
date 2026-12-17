@@ -76,7 +76,11 @@ def main(argv=None):
     # Never mix sample numbers into a real build. A dataset that fails to parse may only
     # fall back to its previous file if that file came from an earlier REAL build.
     previous = SITE_DATA / "catalog.json"
-    prev = json.loads(previous.read_text()) if previous.exists() else {}
+    try:
+        prev = json.loads(previous.read_text()) if previous.exists() else {}
+    except ValueError:      # e.g. a damaged file after a git merge: rebuild from scratch
+        print("  ! previous catalog.json is unreadable - ignoring it")
+        prev = {}
     real_before = set() if args.sample or prev.get("site", {}).get("is_sample", True) else {
         d["id"] for d in prev.get("datasets", [])}
     if not args.sample:   # remove leftovers of sample builds
