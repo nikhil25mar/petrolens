@@ -1,6 +1,6 @@
 # Petrolens - data dictionary
 
-Built 2026-12-17 13:51 UTC. Every CSV has the columns:
+Built 2026-12-17 15:42 UTC. Every CSV has the columns:
 
 | Column | Meaning |
 |---|---|

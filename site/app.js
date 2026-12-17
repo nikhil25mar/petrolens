@@ -21,6 +21,7 @@
   const monthLabel = m => { const [y, n] = m.split("-"); return `${MONTHS[+n - 1]} ${y}`; };
   const fmt = (v, unit = "") => {
     if (v == null || Number.isNaN(v)) return "–";
+    if (/%/.test(unit)) return `${v > 0 ? "+" : ""}${v.toLocaleString("en-IN", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;
     let d;
     if (/tonnes|\$\/t\b/.test(unit)) d = 0;          // volumes and $/t: whole numbers
     else if (/\$\/bbl|MMBtu|^\$$/.test(unit)) d = 2;  // prices: two decimals
@@ -50,15 +51,16 @@
   Chart.defaults.font.family = "Inter, system-ui, -apple-system, 'Segoe UI', sans-serif";
   const MONO = Chart.defaults.font.family;   // numbers use Inter's tabular figures
 
-  function drawLines(canvas, labels, lines, unitLabel, stepped = false) {
+  function drawLines(canvas, labels, lines, unitLabel, stepped = false, type = "line", zeroLine = false) {
     if (chart) chart.destroy();
     const grid = css("--grid"), ink2 = css("--ink-2"), ink3 = css("--ink-3");
     chart = new Chart(canvas, {
-      type: "line",
+      type,
       data: {
-        labels: labels.map(monthLabel),
+        labels: labels.map(l => /^\d{4}-\d{2}$/.test(l) ? monthLabel(l) : l),
         datasets: lines.map(l => ({
           label: l.name, data: l.values, borderColor: l.color, backgroundColor: l.color,
+          borderRadius: type === "bar" ? 4 : 0, maxBarThickness: 28, borderSkipped: false,
           borderWidth: 2, pointRadius: 0, pointHoverRadius: 5, pointHoverBorderWidth: 2,
           pointHoverBorderColor: css("--surface"), cubicInterpolationMode: "monotone", stepped: stepped ? "middle" : false, spanGaps: false,
         })),
@@ -79,7 +81,8 @@
         scales: {
           x: { grid: { display: false }, border: { color: grid },
                ticks: { color: ink3, maxTicksLimit: canvas.clientWidth < 500 ? 4 : 8, maxRotation: 0, font: { size: 12 } } },
-          y: { grid: { color: grid }, border: { display: false },
+          y: { grid: { color: ctx => (zeroLine && ctx.tick && ctx.tick.value === 0 && /%/.test(unitLabel)) ? ink3 : grid,
+                       lineWidth: ctx => (zeroLine && ctx.tick && ctx.tick.value === 0 && /%/.test(unitLabel)) ? 1.5 : 1 }, border: { display: false },
                title: { display: true, text: unitLabel, color: ink3, font: { size: 12 } },
                ticks: { color: ink2, font: { family: MONO, size: 12 }, callback: v => fmt(v, unitLabel) } },
         },
@@ -155,6 +158,54 @@
     return [...(base.length ? base : ds.series)].sort((a, b) => b.value - a.value)[0];
   }
 
+  /* ---------- Plain-language highlights from the latest data ---------- */
+  function highlights() {
+    const out = [];
+    const D = id => HUB.data[id];
+    const v = (id, s, m) => (D(id) && D(id).series[s] || {})[m];
+    const ly = m => `${+m.slice(0, 4) - 1}${m.slice(4)}`;
+    const pct = (a, b) => (a != null && b) ? (a / b - 1) * 100 : null;
+    const dir = p => p == null ? "" : `${Math.abs(p).toFixed(1)}% ${p >= 0 ? "higher" : "lower"} than a year earlier`;
+    const sumAll = (id, m, keep = () => true) => Object.entries(D(id).series).filter(([s]) => keep(s))
+      .reduce((t, [, vals]) => t + (vals[m] || 0), 0);
+    const last = id => byId[id] ? byId[id].latest_month : null;
+    const link = (id, q = "") => `<a href="#dataset-${id}${q}">See the chart →</a>`;
+
+    if (byId.crude_oil_prices) {
+      const c = completeMonth(byId.crude_oil_prices, Object.keys(D("crude_oil_prices").series)[0]);
+      out.push(`<strong>Crude:</strong> India's crude basket averaged <b>$${fmt(c.value, "$/bbl")} a barrel</b> in ${monthLabel(c.month)}, ${dir(c.yoy_pct)}. ${link("crude_oil_prices")}`);
+    }
+    if (byId.domestic_gas_price) {
+      const m = last("domestic_gas_price"), f = v("domestic_gas_price", "Domestic gas price (formula)", m), a = v("domestic_gas_price", "Domestic gas (APM)", m);
+      if (f != null) out.push(`<strong>Gas:</strong> the domestic gas price for ${monthLabel(m)} is <b>$${fmt(f, "$/MMBtu")}/MMBtu</b>, ${dir(pct(f, v("domestic_gas_price", "Domestic gas price (formula)", ly(m))))}${a != null && a < f ? `. Gas from legacy fields (APM) stays capped at $${fmt(a, "$/MMBtu")}` : ""}. ${link("domestic_gas_price")}`);
+    }
+    if (byId.petroleum_consumption) {
+      const m = last("petroleum_consumption"), t = sumAll("petroleum_consumption", m), t0 = sumAll("petroleum_consumption", ly(m));
+      const d = pct(v("petroleum_consumption", "HSD (Diesel)", m), v("petroleum_consumption", "HSD (Diesel)", ly(m)));
+      const p = pct(v("petroleum_consumption", "MS (Petrol)", m), v("petroleum_consumption", "MS (Petrol)", ly(m)));
+      const sg = x => x == null ? "–" : `${x >= 0 ? "+" : "−"}${Math.abs(x).toFixed(1)}%`;
+      out.push(`<strong>Fuel demand:</strong> India used <b>${fmt(t / 1000, "x")} million tonnes</b> of petroleum products in ${monthLabel(m)}, ${dir(pct(t, t0))} (diesel ${sg(d)}, petrol ${sg(p)}). ${link("petroleum_consumption", "&v=yoy")}`);
+    }
+    if (byId.crude_processing) {
+      const m = last("crude_processing"), t = sumAll("crude_processing", m), t0 = sumAll("crude_processing", ly(m));
+      out.push(`<strong>Refining:</strong> refineries processed <b>${fmt(t / 1000, "x")} million tonnes</b> of crude in ${monthLabel(m)}, ${dir(pct(t, t0))}. ${link("crude_processing")}`);
+    }
+    if (byId.petroleum_production && byId.petroleum_consumption) {
+      const m = [last("petroleum_production"), last("petroleum_consumption")].sort()[0];
+      const pr = v("petroleum_production", "HSD (Diesel)", m), co = v("petroleum_consumption", "HSD (Diesel)", m);
+      if (pr != null && co != null) out.push(`<strong>Diesel balance:</strong> in ${monthLabel(m)} refineries made <b>${fmt(pr, "tonnes")} thousand tonnes</b> of diesel and India used ${fmt(co, "tonnes")}, leaving about ${fmt(pr - co, "tonnes")} thousand tonnes ${pr >= co ? "available for export" : "to be imported"}. ${link("petroleum_production")}`);
+    }
+    if (byId.polymer_trade) {
+      const m = last("polymer_trade"), imp = s => s.endsWith(" imports");
+      const t = sumAll("polymer_trade", m, imp), t0 = sumAll("polymer_trade", ly(m), imp), pe = v("polymer_trade", "PE imports $/t", m);
+      out.push(`<strong>Plastics:</strong> India imported <b>${fmt(t, "tonnes")} tonnes</b> of PE, PP and PVC in ${monthLabel(m)}, ${dir(pct(t, t0))}${pe ? `. Polyethylene landed at about $${fmt(pe, "$/t")} a tonne` : ""}. ${link("polymer_trade")}`);
+    }
+    if (!out.length) return "";
+    return `<section class="highlights"><div class="section-head"><div><h2>What the latest data says</h2>
+      <p>Written automatically from the newest official figures each time the data is updated.</p></div></div>
+      <ul>${out.map(x => `<li>${x}</li>`).join("")}</ul></section>`;
+  }
+
   function home() {
     const tiles = [
       ["crude_oil_prices", null, "Indian Basket crude"],
@@ -186,7 +237,7 @@
         return `<a class="card" href="#dataset-${d.id}">
           <div class="card-cat">${esc(d.category)}</div>
           <div class="card-top"><h3>${esc(d.title)}</h3>
-            <div class="card-latest"><b>${fmt(lead.value, unit)}</b><span>${esc(lead.series.replace(UNIT_SUFFIX, ""))}</span></div></div>
+            <div class="card-latest"><b>${fmt(lead.value, unit)} <small>${esc(unit)}</small></b><span>${esc(lead.series.replace(UNIT_SUFFIX, ""))}, ${asOf(d, lead.month)}</span></div></div>
           ${sparkline(d.id, lead.series)}
           <p>${esc(d.description)}</p>
           <div class="card-foot">
@@ -216,6 +267,7 @@
         <div class="wrap"><div class="kpi-strip" style="grid-template-columns:repeat(${(tiles.match(/class="kpi"/g) || []).length || 1}, minmax(0, 1fr))">${tiles}</div></div>
       </section>
       <div class="wrap page">
+        ${highlights()}
         <a class="teaser start" href="#guide">
           <div><div class="eyebrow">New to energy data?</div>
           <h2>Start with the guide</h2>
@@ -240,37 +292,121 @@
   }
 
 
-  function datasetPage(id) {
+  /* ---------- Views: financial-year aggregation and y/y change ---------- */
+  const isPrice = unit => /\$/.test(unit);
+  const fyOf = m => { const y = +m.slice(0, 4), n = +m.slice(5); return n >= 4 ? y : y - 1; };
+  const fyLabel = y => `FY${y}-${String(y + 1).slice(2)}`;
+
+  /* Returns {labels, keys, get(series)->values[]} for the chosen frequency and view. */
+  function buildView(ds, series, freq, view, unitLabel) {
+    const d = HUB.data[ds.id];
+    let keys, valueOf;
+    if (freq === "FY") {
+      const byFy = {};
+      for (const m of d.months) (byFy[fyOf(m)] ??= []).push(m);
+      // complete financial years only (12 months, and the latest month is not a partial one)
+      keys = Object.keys(byFy).map(Number).sort().filter(y => byFy[y].length === 12 &&
+        !(ds.partial_latest && byFy[y].includes(ds.latest_month)));
+      valueOf = (s, y) => {
+        const vals = byFy[y].map(m => d.series[s][m]).filter(v => v != null);
+        if (vals.length < 12) return null;
+        const sum = vals.reduce((a, b) => a + b, 0);
+        return +(isPrice(unitLabel) ? sum / vals.length : sum).toFixed(3);
+      };
+    } else {
+      keys = d.months;
+      valueOf = (s, m) => d.series[s][m] ?? null;
+    }
+    const prevKey = k => freq === "FY" ? k - 1 : `${+k.slice(0, 4) - 1}${k.slice(4)}`;
+    const get = s => keys.map(k => {
+      const v = valueOf(s, k);
+      if (view !== "yoy" || v == null) return v;
+      const p = (freq === "FY" ? keys.includes(prevKey(k)) : true) ? valueOf(s, prevKey(k)) : null;
+      return p ? +((v / p - 1) * 100).toFixed(1) : null;
+    });
+    return { keys, labels: keys.map(k => freq === "FY" ? fyLabel(k) : monthLabel(k)), get };
+  }
+
+  function sliceKeys(n, range, freq) {
+    const per = freq === "FY" ? 1 : 12;
+    const yrs = { "1Y": 1, "2Y": 2, "5Y": 5, "10Y": 10 }[range];
+    return yrs ? Math.max(0, n - yrs * per) : 0;
+  }
+
+  function citation(ds) {
+    const today = new Date(); const d = `${today.getDate()} ${MONTHS[today.getMonth()]} ${today.getFullYear()}`;
+    return `${ds.source}. "${ds.title}", ${monthLabel(ds.first_month)} to ${monthLabel(ds.latest_month)}. ` +
+      `Compiled by Petrolens (Nikhil Ranjan), ${location.origin}${location.pathname}#dataset-${ds.id}. Accessed ${d}.`;
+  }
+
+  async function copyText(text, btn, done = "Copied ✓") {
+    try { await navigator.clipboard.writeText(text); }
+    catch { const t = Object.assign(document.createElement("textarea"), { value: text }); document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); }
+    const old = btn.innerHTML; btn.textContent = done; setTimeout(() => (btn.innerHTML = old), 1600);
+  }
+
+  function saveFile(name, blob) {
+    const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: name });
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+
+  function datasetPage(arg) {
+    const [id, ...params] = (arg || "").split("&");
     const ds = byId[id];
     if (!ds) { app.innerHTML = `<div class="panel">Dataset not found. <a href="#">Back to all datasets</a></div>`; return; }
     const data = HUB.data[id];
     const groups = measures(ds);
+    const q = Object.fromEntries(params.map(p => p.split("=")));
+    const long = data.months.length > 120;
     const state = {
-      measure: groups[0].key, range: "All",
+      measure: groups.some(g => g.key === q.m) ? q.m : groups[0].key,
+      range: ["1Y", "2Y", "5Y", "10Y", "All"].includes(q.r) ? q.r : (long ? "5Y" : "All"),
+      freq: q.f === "FY" ? "FY" : "M",
+      view: q.v === "yoy" ? "yoy" : "level",
       visible: Object.fromEntries(groups.map(g => [g.key, new Set(g.series.slice(0, 6))])),
     };
+    if (q.s) { const g = groups.find(x => x.key === state.measure);
+      const pick = q.s.split(".").map(Number).filter(i => g.series[i]).map(i => g.series[i]);
+      if (pick.length) state.visible[state.measure] = new Set(pick); }
+
+    const seg = (name, opts, cur) => `<div class="seg" role="group" aria-label="${name}">${opts.map(([v, l]) =>
+      `<button data-${name}="${v}" aria-pressed="${v === cur}">${l}</button>`).join("")}</div>`;
 
     app.innerHTML = `
       <div class="crumbs"><a href="#">Datasets</a> / ${esc(ds.category)}</div>
       <div class="page-head">
         <div><h1>${esc(ds.title)}</h1><p class="lede" style="max-width:720px">${esc(ds.description)}</p>
           ${(G.datasets || {})[ds.id] ? `<p class="understand-link"><a href="#dataset-${ds.id}" data-scroll="understand">New to this data? What it means and how to use it ↓</a></p>` : ""}</div>
-        <button class="btn primary" id="dl">↓ Download CSV</button>
+        <div class="head-actions">
+          <details class="menu"><summary class="btn primary">↓ Download</summary>
+            <div class="menu-list">
+              <button id="dl-wide"><strong>Excel-friendly CSV</strong><span>One column per series, in the view you have selected</span></button>
+              <button id="dl-long"><strong>Full dataset CSV</strong><span>Every series and month, one row each (for Python, R)</span></button>
+              <button id="dl-png"><strong>Chart image (PNG)</strong><span>For reports and slides</span></button>
+              <a href="data/petrolens-data.zip" download><strong>All datasets (zip)</strong><span>Everything on Petrolens</span></a>
+            </div></details>
+          <button class="btn" id="copy-link" title="Copy a link to exactly this view">🔗 Copy link</button>
+          <button class="btn" id="copy-cite">❝ Cite</button>
+        </div>
       </div>
       <dl class="meta-strip">
         <div><dt>Source</dt><dd><a href="${esc(ds.source_url)}" target="_blank" rel="noopener">${esc(ds.source)}</a></dd></div>
         <div><dt>Unit</dt><dd>${esc(ds.unit)}</dd></div>
-        <div><dt>Frequency</dt><dd>${esc(ds.frequency)}</dd></div>
-        <div><dt>Coverage</dt><dd>${monthLabel(ds.first_month)} – ${monthLabel(ds.latest_month)}</dd></div>
-        <div><dt>Rows</dt><dd class="num">${ds.rows.toLocaleString("en-IN")}</dd></div>
+        <div><dt>Covers</dt><dd>${monthLabel(ds.first_month)} – ${monthLabel(ds.latest_month)}</dd></div>
+        <div><dt>Latest data</dt><dd>${asOf(ds, ds.latest_month)}</dd></div>
+        <div><dt>Updated</dt><dd>${esc(ds.frequency)}</dd></div>
       </dl>
       <div class="panel">
         <div class="controls">
-          <div>${groups.length > 1 ? `<div class="seg" role="group" aria-label="Measure">${groups.map(g =>
-            `<button data-measure="${g.key}" aria-pressed="${g.key === state.measure}">${esc(g.label)}</button>`).join("")}</div>` : ""}</div>
-          <div id="range">${rangeButtons(state.range)}</div>
+          <div class="control-row">
+            ${groups.length > 1 ? `<div id="measure">${seg("measure", groups.map(g => [g.key, esc(g.label)]), state.measure)}</div>` : ""}
+            <div id="freq">${seg("freq", [["M", "Monthly"], ["FY", "Financial year"]], state.freq)}</div>
+            <div id="view">${seg("view", [["level", "Values"], ["yoy", "% change y/y"]], state.view)}</div>
+          </div>
+          <div id="range"></div>
         </div>
         <div class="legend" id="legend"></div>
+        <p class="view-note" id="view-note"></p>
         <div class="chart-box"><canvas id="chart" aria-label="Chart of ${esc(ds.title)}" role="img"></canvas></div>
       </div>
       ${explainer(ds)}
@@ -283,26 +419,52 @@
         </div>
       </div>
       <div class="panel">
-        <div class="controls"><h2 style="margin:0">Full data table</h2><button class="btn" id="toggle-table">Show table</button></div>
+        <div class="controls"><h2 style="margin:0">Data table <span class="table-sub" id="table-sub"></span></h2><button class="btn" id="toggle-table">Show table</button></div>
         <div id="table" hidden></div>
       </div>`;
 
-    const render = () => {
+    const current = () => {
       const group = groups.find(g => g.key === state.measure);
-      const vis = state.visible[group.key];
       const unitLabel = group.key === "unit" ? "$/t" : ds.unit;
+      const v = buildView(ds, group.series, state.freq, state.view, unitLabel);
+      return { group, unitLabel, v, shownUnit: state.view === "yoy" ? "% change y/y" : unitLabel };
+    };
+
+    const syncUrl = () => {
+      const g = groups.find(x => x.key === state.measure);
+      const sIdx = [...state.visible[state.measure]].map(s => g.series.indexOf(s)).sort((a, b) => a - b).join(".");
+      const parts = [`dataset-${id}`];
+      if (state.measure !== groups[0].key) parts.push(`m=${state.measure}`);
+      if (state.range !== (long ? "5Y" : "All")) parts.push(`r=${state.range}`);
+      if (state.freq === "FY") parts.push("f=FY");
+      if (state.view === "yoy") parts.push("v=yoy");
+      if (sIdx !== g.series.slice(0, 6).map((_, i) => i).join(".")) parts.push(`s=${sIdx}`);
+      history.replaceState(null, "", "#" + parts.join("&"));
+    };
+
+    const render = () => {
+      const { group, unitLabel, v, shownUnit } = current();
+      const vis = state.visible[group.key];
+      document.getElementById("range").innerHTML = seg("range",
+        [["1Y", "1 yr"], ["2Y", "2 yr"], ["5Y", "5 yr"], ["10Y", "10 yr"], ["All", "All"]].filter(([r]) =>
+          !(state.freq === "FY" && (r === "1Y" || r === "2Y"))), state.range);
       document.getElementById("legend").innerHTML = group.series.map(s => {
         const c = colorAt(group.series.indexOf(s));
         return `<button data-series="${esc(s)}" aria-pressed="${vis.has(s)}"><span class="swatch" style="background:${c};border-color:${c}"></span>${esc(s.replace(UNIT_SUFFIX, ""))}</button>`;
       }).join("") + (group.series.length > 1 ? `<span class="legend-hint">Click to show or hide</span>` : "");
 
-      const months = sliceRange(data.months, state.range);
+      const notes = [];
+      if (state.freq === "FY") notes.push(isPrice(unitLabel) ? "Each bar is the average of the 12 months in an April–March financial year." :
+        "Each bar is the total of the 12 months in an April–March financial year.", "Only complete financial years are shown.");
+      if (state.view === "yoy") notes.push(`Each value is the % change from the same ${state.freq === "FY" ? "financial year" : "month"} a year earlier.`);
+      document.getElementById("view-note").textContent = notes.join(" ");
+
+      const from = sliceKeys(v.keys.length, state.range, state.freq);
       const lines = group.series.filter(s => vis.has(s)).map(s => ({
-        name: s.replace(UNIT_SUFFIX, ""),
-        color: colorAt(group.series.indexOf(s)),
-        values: months.map(m => data.series[s][m] ?? null),
+        name: s.replace(UNIT_SUFFIX, ""), color: colorAt(group.series.indexOf(s)), values: v.get(s).slice(from),
       }));
-      drawLines(document.getElementById("chart"), months, lines, unitLabel, ds.chart === "step");
+      drawLines(document.getElementById("chart"), v.labels.slice(from), lines, shownUnit,
+        ds.chart === "step" && state.freq === "M" && state.view === "level", state.freq === "FY" ? "bar" : "line", true);
 
       document.getElementById("latest").innerHTML = `<table class="data"><thead><tr>
         <th>Series</th><th class="r">${asOf(ds, ds.latest_month)}</th><th class="r">m/m</th><th class="r">y/y</th></tr></thead><tbody>
@@ -310,27 +472,76 @@
           <td class="r num">${fmt(l.value, unitLabel)}</td><td class="r">${change(l.mom_pct, "")}</td><td class="r">${change(l.yoy_pct, "")}</td></tr>`; }).join("")}
         </tbody></table><p class="kpi-meta" style="margin:10px 0 0">Unit: ${esc(unitLabel)}</p>`;
 
-      document.getElementById("table").innerHTML = `<div class="table-scroll"><table class="data"><thead><tr><th>Month</th>
+      document.getElementById("table-sub").textContent = `· ${state.freq === "FY" ? "financial years" : "months"}, ${state.view === "yoy" ? "% change y/y" : unitLabel}`;
+      const cols = group.series.map(s => v.get(s));
+      const tf = x => state.view === "yoy" ? (x == null ? "–" : `${x > 0 ? "+" : ""}${x.toFixed(1)}%`) : fmt(x, unitLabel);
+      document.getElementById("table").innerHTML = `<div class="table-scroll"><table class="data"><thead><tr><th>${state.freq === "FY" ? "Year" : "Month"}</th>
         ${group.series.map(s => `<th class="r">${esc(s.replace(UNIT_SUFFIX, ""))}</th>`).join("")}</tr></thead><tbody>
-        ${[...data.months].reverse().map(m => `<tr><td>${monthLabel(m)}</td>${group.series.map(s =>
-          `<td class="r num">${fmt(data.series[s][m], unitLabel)}</td>`).join("")}</tr>`).join("")}
+        ${v.labels.map((l, i) => [l, i]).reverse().map(([l, i]) => `<tr><td>${l}</td>${cols.map(c => `<td class="r num">${tf(c[i])}</td>`).join("")}</tr>`).join("")}
         </tbody></table></div>`;
+      syncUrl();
+    };
+
+    const wideCsv = () => {
+      const { group, v, shownUnit } = current();
+      const head = [state.freq === "FY" ? "financial_year" : "month", ...group.series.map(s => s.replace(UNIT_SUFFIX, ""))];
+      const cols = group.series.map(s => v.get(s));
+      const rows = v.keys.map((k, i) => [state.freq === "FY" ? fyLabel(k) : k, ...cols.map(c => c[i] ?? "")]);
+      const q = x => /[",]/.test(String(x)) ? `"${String(x).replace(/"/g, '""')}"` : x;
+      const meta = [`# ${ds.title} - ${shownUnit}${state.freq === "FY" ? " (financial-year " + (isPrice(current().unitLabel) ? "average)" : "total)") : ""}`,
+        `# Source: ${ds.source} - ${ds.source_url}`, `# ${citation(ds)}`];
+      saveFile(`${ds.id}_${state.freq === "FY" ? "fy" : "monthly"}${state.view === "yoy" ? "_yoy" : ""}.csv`,
+        new Blob(["\ufeff" + meta.join("\n") + "\n" + [head, ...rows].map(r => r.map(q).join(",")).join("\n")], { type: "text/csv" }));
+    };
+
+    const chartPng = () => {
+      const c = document.getElementById("chart"), ch = Chart.getChart(c);
+      const dpr = c.width / c.clientWidth, top = 76 * dpr, bottom = 40 * dpr;
+      const out = document.createElement("canvas");
+      out.width = c.width; out.height = c.height + top + bottom;
+      const x = out.getContext("2d");
+      x.fillStyle = "#ffffff"; x.fillRect(0, 0, out.width, out.height);
+      x.fillStyle = "#0b0d12"; x.font = `600 ${16 * dpr}px Inter, sans-serif`;
+      x.fillText(`${ds.title} - ${current().shownUnit}${state.freq === "FY" ? " (financial years)" : ""}`, 12 * dpr, 26 * dpr);
+      // legend: one swatch + name per visible series
+      let lx = 12 * dpr; const ly = 52 * dpr; x.font = `${13 * dpr}px Inter, sans-serif`;
+      ch.data.datasets.forEach(d => {
+        const w = x.measureText(d.label).width + 30 * dpr;
+        if (lx + w > out.width - 12 * dpr) return;
+        x.fillStyle = d.borderColor; x.fillRect(lx, ly - 10 * dpr, 11 * dpr, 11 * dpr);
+        x.fillStyle = "#4a5063"; x.fillText(d.label, lx + 16 * dpr, ly); lx += w;
+      });
+      x.drawImage(c, 0, top);
+      x.fillStyle = "#7c8296"; x.font = `${12 * dpr}px Inter, sans-serif`;
+      x.fillText(`Source: ${ds.source}. Chart: Petrolens (nikhil25mar.github.io/petrolens)`, 12 * dpr, out.height - 14 * dpr);
+      out.toBlob(b => saveFile(`${ds.id}.png`, b));
     };
 
     const onClick = e => {
       const b = e.target.closest("button"); if (!b) return;
-      if (b.dataset.measure) { state.measure = b.dataset.measure;
-        app.querySelectorAll("[data-measure]").forEach(x => x.setAttribute("aria-pressed", x === b)); render(); }
-      else if (b.dataset.range) { state.range = b.dataset.range;
-        document.getElementById("range").innerHTML = rangeButtons(state.range); render(); }
+      const menu = app.querySelector("details.menu");
+      if (b.dataset.measure) { state.measure = b.dataset.measure; document.getElementById("measure").innerHTML =
+        seg("measure", groups.map(g => [g.key, esc(g.label)]), state.measure); render(); }
+      else if (b.dataset.freq) { state.freq = b.dataset.freq;
+        if (state.freq === "FY" && (state.range === "1Y" || state.range === "2Y")) state.range = "10Y";
+        document.getElementById("freq").innerHTML = seg("freq", [["M", "Monthly"], ["FY", "Financial year"]], state.freq); render(); }
+      else if (b.dataset.view) { state.view = b.dataset.view;
+        document.getElementById("view").innerHTML = seg("view", [["level", "Values"], ["yoy", "% change y/y"]], state.view); render(); }
+      else if (b.dataset.range) { state.range = b.dataset.range; render(); }
       else if (b.dataset.series) { const v = state.visible[state.measure];
         v.has(b.dataset.series) ? v.size > 1 && v.delete(b.dataset.series) : v.add(b.dataset.series); render(); }
-      else if (b.id === "dl") downloadCsv(ds);
+      else if (b.id === "dl-wide") { wideCsv(); menu.open = false; }
+      else if (b.id === "dl-long") { downloadCsv(ds); menu.open = false; }
+      else if (b.id === "dl-png") { chartPng(); menu.open = false; }
+      else if (b.id === "copy-link") copyText(location.href, b, "Link copied ✓");
+      else if (b.id === "copy-cite") copyText(citation(ds), b, "Citation copied ✓");
       else if (b.id === "toggle-table") { const t = document.getElementById("table");
         t.hidden = !t.hidden; b.textContent = t.hidden ? "Show table" : "Hide table"; }
     };
+    const onDocClick = e => { const m = app.querySelector("details.menu"); if (m && m.open && !m.contains(e.target)) m.open = false; };
     app.addEventListener("click", onClick);
-    cleanup = () => app.removeEventListener("click", onClick);
+    document.addEventListener("click", onDocClick);
+    cleanup = () => { app.removeEventListener("click", onClick); document.removeEventListener("click", onDocClick); };
     render();
   }
 
@@ -617,7 +828,8 @@
     else if (page === "guide") guidePage();
     else home();
     const titles = { "value-chain": "Value chain", sources: "Sources", about: "About & method", guide: "Guide & glossary" };
-    const dsTitle = page === "dataset" && byId[arg] ? byId[arg].title : null;
+    const dsId = page === "dataset" ? (arg || "").split("&")[0] : null;
+    const dsTitle = dsId && byId[dsId] ? byId[dsId].title : null;
     document.title = (dsTitle || titles[page]) ? `${dsTitle || titles[page]} · ${HUB.site.name}` : HUB.site.name;
     if (page !== "datasets") window.scrollTo(0, 0);
   }
