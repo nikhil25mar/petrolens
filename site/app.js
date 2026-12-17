@@ -109,6 +109,16 @@
   }
 
   /* ---------- pages ---------- */
+  function sourcesTeaser() {
+    const sections = HUB.site.sources || [];
+    if (!sections.length) return "";
+    return `<a class="teaser" href="#sources">
+      <div><div class="eyebrow">Sources</div>
+      <h2>${allSources().length} public data sources, in ${sections.length} sections</h2>
+      <p class="note">${sections.map(s => esc(s.title)).join(" · ")}</p></div>
+      <span class="btn">See all sources →</span></a>`;
+  }
+
   function home() {
     const tiles = [
       ["crude_oil_prices", null, "Indian Basket crude"],
@@ -147,6 +157,7 @@
       </section>
       <div class="kpis">${tiles}</div>
       ${catalogue}
+      ${sourcesTeaser()}
       ${authorCard()}`;
   }
 
@@ -303,6 +314,72 @@
     render();
   }
 
+  /* ---------- Sources directory ---------- */
+  const STATUS = {
+    in_hub: { label: "In the hub", cls: "in" },
+    next: { label: "Next to add", cls: "next" },
+    reference: { label: "Reference", cls: "ref" },
+  };
+  const allSources = () => (HUB.site.sources || []).flatMap(sec => sec.sources);
+
+  function sourcesPage() {
+    const sections = HUB.site.sources || [];
+    const counts = Object.fromEntries(Object.keys(STATUS).map(k => [k, allSources().filter(s => s.status === k).length]));
+    let filter = "all";
+
+    app.innerHTML = `
+      <section class="hero">
+        <div class="eyebrow">Sources</div>
+        <h1>Every public source for India's oil, gas and petrochemical data</h1>
+        <p class="lede">${allSources().length} sources in ${sections.length} sections: what each one covers, how often it
+        updates, and whether the hub already uses it. All are official or widely used public sources.</p>
+      </section>
+      <div class="src-bar">
+        <div class="seg" role="group" aria-label="Filter by status" id="src-filter">
+          <button data-filter="all" aria-pressed="true">All (${allSources().length})</button>
+          ${Object.entries(STATUS).map(([k, v]) => `<button data-filter="${k}" aria-pressed="false">${v.label} (${counts[k]})</button>`).join("")}
+        </div>
+        <nav class="src-jump" aria-label="Sections">${sections.map(sec => `<a href="#sources" data-jump="${esc(sec.id)}">${esc(sec.title)}</a>`).join("")}</nav>
+      </div>
+      <div id="src-list"></div>`;
+
+    const render = () => {
+      document.getElementById("src-list").innerHTML = sections.map(sec => {
+        const list = sec.sources.filter(s => filter === "all" || s.status === filter);
+        if (!list.length) return "";
+        return `<section class="src-section" id="src-${esc(sec.id)}">
+          <h2>${esc(sec.title)} <span class="src-count">${list.length}</span></h2>
+          <p class="note">${esc(sec.intro || "")}</p>
+          <div class="cards">${list.map(s => {
+            const st = STATUS[s.status] || STATUS.reference;
+            const ds = (s.datasets || []).filter(id => byId[id]);
+            return `<article class="card src-card">
+              <div class="src-head"><h3>${esc(s.name)}</h3><span class="chip status-${st.cls}">${st.label}</span></div>
+              <div class="src-pub">${esc(s.publisher)}</div>
+              <p>${esc(s.covers)}</p>
+              <dl class="src-meta">
+                <div><dt>Updates</dt><dd>${esc(s.frequency)}</dd></div>
+                <div><dt>Format</dt><dd>${esc(s.format)}</dd></div>
+                <div><dt>Access</dt><dd>${esc(s.access)}</dd></div>
+              </dl>
+              ${ds.length ? `<div class="src-ds">Used for: ${ds.map(id => `<a href="#dataset-${id}">${esc(byId[id].title)}</a>`).join(", ")}</div>` : ""}
+              <a class="src-link" href="${esc(s.url)}" target="_blank" rel="noopener">Open source ↗</a>
+            </article>`; }).join("")}</div></section>`;
+      }).join("");
+    };
+
+    const onClick = e => {
+      const f = e.target.closest("[data-filter]");
+      if (f) { filter = f.dataset.filter;
+        document.querySelectorAll("[data-filter]").forEach(b => b.setAttribute("aria-pressed", b === f)); render(); return; }
+      const j = e.target.closest("[data-jump]");
+      if (j) { e.preventDefault(); document.getElementById(`src-${j.dataset.jump}`)?.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    };
+    app.addEventListener("click", onClick);
+    cleanup = () => app.removeEventListener("click", onClick);
+    render();
+  }
+
   /* "Built by" card, from site.author in config/datasets.yaml */
   function authorCard() {
     const a = HUB.site.author;
@@ -338,6 +415,7 @@
       </ol>
       <p>The cleaning code is open, so every number can be traced back to its source file.</p>
       <h2>Sources</h2>
+      <p>The datasets below are built today. For the full directory of public sources, including those planned next, see the <a href="#sources">Sources page</a>.</p>
       <table class="data"><thead><tr><th>Dataset</th><th>Source</th><th>Updated</th></tr></thead><tbody>
       ${HUB.datasets.map(d => `<tr><td><a href="#dataset-${d.id}">${esc(d.title)}</a></td>
         <td><a href="${esc(d.source_url)}" target="_blank" rel="noopener">${esc(d.source)}</a></td><td>${esc(d.frequency)}</td></tr>`).join("")}
@@ -360,6 +438,7 @@
     if (page === "dataset") datasetPage(arg);
     else if (page === "value-chain") valueChain();
     else if (page === "about") about();
+    else if (page === "sources") sourcesPage();
     else home();
     window.scrollTo(0, 0);
   }

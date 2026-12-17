@@ -177,6 +177,42 @@ table.data tr:last-child td { border-bottom: 0; }
 .prose code { font-family: var(--mono); font-size: 13px; background: var(--surface); border: 1px solid var(--line); padding: 1px 5px; border-radius: 4px; }
 .prose table.data td { color: var(--ink-2); }
 
+/* Sources directory */
+.src-bar { display: flex; flex-direction: column; gap: 12px; margin-bottom: 8px; position: sticky; top: 60px; z-index: 5;
+  background: var(--bg); padding: 10px 0; border-bottom: 1px solid var(--line); }
+.src-bar .seg { flex-wrap: wrap; width: fit-content; max-width: 100%; }
+.src-jump { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; }
+.src-jump a { flex: none; font-size: 13px; text-decoration: none; color: var(--ink-2); border: 1px solid var(--line);
+  background: var(--surface); padding: 4px 10px; border-radius: 999px; }
+.src-jump a:hover { color: var(--ink); border-color: var(--ink-3); }
+.src-section { padding-top: 28px; scroll-margin-top: 170px; }
+.src-section h2 { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+.src-section > .note { margin: 0 0 14px; }
+.src-count { font-family: var(--mono); font-size: 13px; color: var(--ink-3); font-weight: 400; }
+.src-card { cursor: default; }
+.src-card:hover { transform: none; }
+.src-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.src-head h3 { margin: 0; }
+.src-pub { font-size: 13px; color: var(--ink-3); margin-top: -4px; }
+.src-meta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 10px 0;
+  border-top: 1px solid var(--line-2); border-bottom: 1px solid var(--line-2); }
+.src-meta dt { font-size: 11px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .05em; }
+.src-meta dd { margin: 2px 0 0; font-size: 13px; }
+.src-ds { font-size: 13px; color: var(--ink-2); }
+.src-ds a { color: var(--accent); }
+.src-link { font-size: 14px; font-weight: 500; color: var(--accent); text-decoration: none; margin-top: auto; }
+.src-link:hover { text-decoration: underline; }
+.chip { flex: none; }
+.status-in { background: var(--accent); border-color: var(--accent); color: #fff; }
+.status-next { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.status-ref { color: var(--ink-3); }
+.teaser { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px;
+  text-decoration: none; margin-top: 8px; }
+.teaser:hover { border-color: var(--ink-3); }
+.teaser h2 { margin: 4px 0 6px; }
+.teaser .note { margin: 0; }
+
 /* Built-by card */
 .author {
   display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 20px; align-items: start;

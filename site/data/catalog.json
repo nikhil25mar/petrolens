@@ -10,7 +10,350 @@
       "linkedin": "https://www.linkedin.com/in/nikhil-ranjan-09a2aa1a3"
     },
     "licence": "Data is from public government sources; cleaned files released under CC BY 4.0",
-    "generated_at": "2026-12-17 11:57 UTC",
+    "sources": [
+      {
+        "id": "oil",
+        "title": "Oil and petroleum products",
+        "intro": "Crude oil supply, refining, product demand and prices inside India.",
+        "sources": [
+          {
+            "name": "PPAC data portal",
+            "publisher": "Petroleum Planning & Analysis Cell (MoPNG)",
+            "url": "https://ppac.gov.in/",
+            "covers": "Crude oil prices, product consumption, refinery crude processing, product production, imports and exports",
+            "frequency": "Monthly",
+            "format": "Web tables + Excel historical reports",
+            "access": "free",
+            "status": "in_hub",
+            "datasets": [
+              "crude_oil_prices",
+              "petroleum_consumption",
+              "crude_processing",
+              "petroleum_production"
+            ]
+          },
+          {
+            "name": "Snapshot of India's Oil & Gas Data",
+            "publisher": "PPAC",
+            "url": "https://ppac.gov.in/",
+            "covers": "Monthly ready reckoner - crude and LNG imports, import dependency, refining margins, LPG and CNG/PNG networks, taxes and duties",
+            "frequency": "Monthly",
+            "format": "PDF",
+            "access": "free",
+            "status": "next"
+          },
+          {
+            "name": "PPAC Ready Reckoner (annual)",
+            "publisher": "PPAC",
+            "url": "https://ppac.gov.in/",
+            "covers": "PPAC's yearly databank on the oil and gas industry - production, consumption, trade, prices, infrastructure",
+            "frequency": "Annual",
+            "format": "PDF",
+            "access": "free",
+            "status": "reference"
+          },
+          {
+            "name": "Indian Petroleum & Natural Gas Statistics",
+            "publisher": "Ministry of Petroleum & Natural Gas",
+            "url": "https://mopng.gov.in/en/petroleum-statistics/indian-png-statistics",
+            "covers": "The ministry's yearly compendium - exploration, production, refining, marketing, trade and international comparisons. Best source for long yearly history.",
+            "frequency": "Annual",
+            "format": "PDF",
+            "access": "free",
+            "status": "next"
+          },
+          {
+            "name": "India's Hydrocarbon Outlook",
+            "publisher": "Directorate General of Hydrocarbons (DGH)",
+            "url": "https://dghindia.gov.in/",
+            "covers": "Upstream - crude oil and gas production by operator and basin, reserves accretion, discoveries, exploration acreage",
+            "frequency": "Annual",
+            "format": "PDF",
+            "access": "free",
+            "status": "reference"
+          },
+          {
+            "name": "Retail fuel prices",
+            "publisher": "Indian Oil Corporation (and other oil marketing companies)",
+            "url": "https://iocl.com/",
+            "covers": "Retail selling prices of petrol, diesel, LPG and other products in major cities",
+            "frequency": "Daily / on revision",
+            "format": "Web pages",
+            "access": "free",
+            "status": "reference"
+          }
+        ]
+      },
+      {
+        "id": "gas",
+        "title": "Natural gas and LNG",
+        "intro": "Domestic gas pricing, production, LNG imports and the traded gas market.",
+        "sources": [
+          {
+            "name": "Gas price notifications",
+            "publisher": "PPAC",
+            "url": "https://ppac.gov.in/natural-gas/gas-price",
+            "covers": "Government-notified price for domestic (APM) gas and the price ceiling for difficult-field gas",
+            "frequency": "Monthly",
+            "format": "PDF notification",
+            "access": "free",
+            "status": "in_hub",
+            "datasets": [
+              "domestic_gas_price"
+            ]
+          },
+          {
+            "name": "PPAC natural gas data",
+            "publisher": "PPAC",
+            "url": "https://ppac.gov.in/",
+            "covers": "Gross and net gas production, consumption by sector, LNG imports",
+            "frequency": "Monthly",
+            "format": "Web tables + Excel historical reports",
+            "access": "free",
+            "status": "next"
+          },
+          {
+            "name": "Indian Gas Exchange (IGX)",
+            "publisher": "Indian Gas Exchange Ltd",
+            "url": "https://www.igxindia.com/",
+            "covers": "GIXI benchmark gas price index, traded volumes, regional hub prices. Exchange running since 2020.",
+            "frequency": "Daily / monthly market updates",
+            "format": "Web + PDF press releases",
+            "access": "free",
+            "status": "next"
+          },
+          {
+            "name": "Petroleum & Natural Gas Regulatory Board",
+            "publisher": "PNGRB",
+            "url": "https://pngrb.gov.in/",
+            "covers": "Pipeline network and tariffs, city gas distribution areas, CNG stations and PNG connections",
+            "frequency": "Periodic",
+            "format": "Web + PDF",
+            "access": "free",
+            "status": "reference"
+          }
+        ]
+      },
+      {
+        "id": "petrochem",
+        "title": "Petrochemicals and polymers",
+        "intro": "Production, capacity and consumption of polymers and other petrochemicals.",
+        "sources": [
+          {
+            "name": "Monthly production of major chemicals and petrochemicals",
+            "publisher": "Department of Chemicals & Petrochemicals (DCPC)",
+            "url": "https://chemicals.gov.in/",
+            "covers": "Product-wise monthly production of major petrochemicals, including polymers (PE, PP, PVC, PS), synthetic fibres and intermediates",
+            "frequency": "Monthly",
+            "format": "PDF",
+            "access": "free",
+            "status": "next"
+          },
+          {
+            "name": "Chemical & Petrochemical Statistics at a Glance",
+            "publisher": "DCPC",
+            "url": "https://chemicals.gov.in/statistics-at-glance",
+            "covers": "Production, installed capacity, capacity utilisation, consumption, imports and exports of major petrochemicals. Each edition covers about eight financial years; older editions reach back to 2010-11.",
+            "frequency": "Annual",
+            "format": "PDF + Excel",
+            "access": "free",
+            "status": "next"
+          },
+          {
+            "name": "Open Government Data - DCPC datasets",
+            "publisher": "data.gov.in (National Informatics Centre)",
+            "url": "https://www.data.gov.in/catalog/production-major-petrochemicals-product-wise-group-wise",
+            "covers": "Product-wise and group-wise yearly production of major petrochemicals, as downloadable CSV",
+            "frequency": "Annual",
+            "format": "CSV / API",
+            "access": "free",
+            "status": "reference"
+          }
+        ]
+      },
+      {
+        "id": "trade",
+        "title": "Trade",
+        "intro": "Imports and exports of crude, products, gas and petrochemicals.",
+        "sources": [
+          {
+            "name": "TradeStat - Export Import Data Bank",
+            "publisher": "Ministry of Commerce & Industry",
+            "url": "https://tradestat.commerce.gov.in/",
+            "covers": "Monthly imports and exports by HS code, quantity and value, by country",
+            "frequency": "Monthly",
+            "format": "Web query + download",
+            "access": "free",
+            "status": "in_hub",
+            "datasets": [
+              "polymer_trade"
+            ]
+          },
+          {
+            "name": "DGCI&S foreign trade statistics",
+            "publisher": "Directorate General of Commercial Intelligence & Statistics",
+            "url": "https://www.dgciskol.gov.in/",
+            "covers": "India's official, most detailed foreign trade statistics (commodity, country, port)",
+            "frequency": "Monthly",
+            "format": "Web + data products",
+            "access": "partly paid",
+            "status": "reference"
+          },
+          {
+            "name": "UN Comtrade",
+            "publisher": "United Nations Statistics Division",
+            "url": "https://comtradeplus.un.org/",
+            "covers": "Trade by HS code for almost every country - for comparing India with other markets",
+            "frequency": "Monthly / annual",
+            "format": "Web + API",
+            "access": "free (registration)",
+            "status": "reference"
+          }
+        ]
+      },
+      {
+        "id": "indicators",
+        "title": "Industrial output, prices and macro indicators",
+        "intro": "Official indices and economic series that put the hydrocarbon data in context.",
+        "sources": [
+          {
+            "name": "Index of Eight Core Industries",
+            "publisher": "Office of the Economic Adviser, DPIIT",
+            "url": "https://eaindustry.nic.in/",
+            "covers": "Monthly production index for crude oil, natural gas and refinery products (alongside coal, steel, cement, fertilizers, electricity). The base year has been revised to 2022-23 and now covers nine industries.",
+            "frequency": "Monthly",
+            "format": "PDF + Excel",
+            "access": "free",
+            "status": "next"
+          },
+          {
+            "name": "Wholesale Price Index (WPI)",
+            "publisher": "Office of the Economic Adviser, DPIIT",
+            "url": "https://eaindustry.nic.in/",
+            "covers": "Monthly price indices for crude petroleum, natural gas, petroleum products and petrochemicals",
+            "frequency": "Monthly",
+            "format": "Excel",
+            "access": "free",
+            "status": "next"
+          },
+          {
+            "name": "Energy Statistics India",
+            "publisher": "Ministry of Statistics & Programme Implementation (MoSPI)",
+            "url": "https://mospi.gov.in/",
+            "covers": "Yearly energy balance - production, trade and consumption of all energy sources, with about ten years of history per edition",
+            "frequency": "Annual",
+            "format": "PDF + Excel",
+            "access": "free",
+            "status": "reference"
+          },
+          {
+            "name": "RBI Database on Indian Economy (DBIE)",
+            "publisher": "Reserve Bank of India",
+            "url": "https://dbie.rbi.org.in/",
+            "covers": "Rupee-dollar exchange rate (needed to convert $ prices to rupees), inflation, trade and other macro series",
+            "frequency": "Daily / monthly",
+            "format": "Web + Excel",
+            "access": "free",
+            "status": "next"
+          },
+          {
+            "name": "Open Government Data Platform",
+            "publisher": "data.gov.in (National Informatics Centre)",
+            "url": "https://www.data.gov.in/",
+            "covers": "Government datasets across ministries in CSV and API form, including petroleum and petrochemical tables",
+            "frequency": "Varies",
+            "format": "CSV / API",
+            "access": "free",
+            "status": "reference"
+          }
+        ]
+      },
+      {
+        "id": "international",
+        "title": "International benchmarks",
+        "intro": "Global prices and statistics to compare India against.",
+        "sources": [
+          {
+            "name": "World Bank Commodity Price Data (Pink Sheet)",
+            "publisher": "World Bank",
+            "url": "https://www.worldbank.org/commodities",
+            "covers": "Monthly prices since 1960 for Brent, Dubai and WTI crude, natural gas (US, Europe, Japan LNG), coal, fertilizers and more. The longest free monthly price history available.",
+            "frequency": "Monthly",
+            "format": "Excel",
+            "access": "free",
+            "status": "next"
+          },
+          {
+            "name": "U.S. Energy Information Administration (EIA)",
+            "publisher": "EIA",
+            "url": "https://www.eia.gov/",
+            "covers": "Daily and monthly Brent and WTI spot prices, plus international energy statistics",
+            "frequency": "Daily / monthly",
+            "format": "Web + Excel + API",
+            "access": "free",
+            "status": "reference"
+          },
+          {
+            "name": "Statistical Review of World Energy",
+            "publisher": "Energy Institute",
+            "url": "https://www.energyinst.org/statistical-review",
+            "covers": "Yearly production, consumption, trade and prices for oil, gas, coal and power across countries",
+            "frequency": "Annual",
+            "format": "Excel",
+            "access": "free",
+            "status": "reference"
+          },
+          {
+            "name": "OPEC Annual Statistical Bulletin",
+            "publisher": "OPEC",
+            "url": "https://asb.opec.org/",
+            "covers": "Crude reserves, production, refining, exports and prices for OPEC and other major producers",
+            "frequency": "Annual",
+            "format": "Web + Excel",
+            "access": "free",
+            "status": "reference"
+          }
+        ]
+      },
+      {
+        "id": "power",
+        "title": "Power and renewables (context)",
+        "intro": "Electricity data is already well covered by these platforms, so the hub links to them rather than repeating them.",
+        "sources": [
+          {
+            "name": "India Climate & Energy Dashboard (ICED)",
+            "publisher": "NITI Aayog with Vasudha Foundation",
+            "url": "https://iced.niti.gov.in/",
+            "covers": "Time series from 2005 on power, energy and climate, including plant-level and DISCOM data",
+            "frequency": "Varies",
+            "format": "Web + download",
+            "access": "free",
+            "status": "reference"
+          },
+          {
+            "name": "Ember - India electricity data",
+            "publisher": "Ember",
+            "url": "https://ember-energy.org/data/india-electricity-data",
+            "covers": "State-level electricity generation, capacity, emissions and carbon intensity",
+            "frequency": "Monthly",
+            "format": "Web + CSV (CC BY 4.0)",
+            "access": "free",
+            "status": "reference"
+          },
+          {
+            "name": "Central Electricity Authority (CEA)",
+            "publisher": "Ministry of Power",
+            "url": "https://cea.nic.in/",
+            "covers": "Installed capacity, generation, plant performance and fuel use in power stations",
+            "frequency": "Monthly",
+            "format": "PDF + Excel",
+            "access": "free",
+            "status": "reference"
+          }
+        ]
+      }
+    ],
+    "generated_at": "2026-12-17 12:16 UTC",
     "is_sample": true
   },
   "datasets": [

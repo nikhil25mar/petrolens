@@ -111,7 +111,9 @@ def main(argv=None):
     if not catalogue:
         print("\nNo dataset could be built. Add source files (see README) or run with --sample.")
         return 1
-    site = dict(config["site"], generated_at=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+    sources_file = ROOT / "config" / "sources.yaml"
+    sources = yaml.safe_load(sources_file.read_text(encoding="utf-8"))["sections"] if sources_file.exists() else []
+    site = dict(config["site"], sources=sources, generated_at=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
                 is_sample=args.sample)
     (SITE_DATA / "catalog.json").write_text(json.dumps({"site": site, "datasets": catalogue}, indent=2))
     # bundle.js lets the site work by simply opening index.html - no server needed.

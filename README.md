@@ -94,10 +94,18 @@ PPAC month table, `parser: ppac_fy_table` usually just works. For anything else,
 `parser: manual_csv` with a `month,series,value` file, or write a new parser in
 `pipeline/parsers.py` that returns those three columns.
 
+## Sources directory
+
+The website's **Sources** page lists every public source for the sector, grouped into
+sections, with what each covers, how often it updates and whether the hub uses it yet.
+Edit `config/sources.yaml` to add a source or change its status
+(`in_hub`, `next`, `reference`).
+
 ## Project layout
 
 ```
 config/datasets.yaml      what to build: sources, units, descriptions
+config/sources.yaml       directory of public sources shown on the Sources page
 pipeline/parsers.py       source files → month, series, value
 pipeline/run.py           runs parsers, quality checks, writes site/data/
 pipeline/sample.py        invented sample inputs (for the prototype and tests)
