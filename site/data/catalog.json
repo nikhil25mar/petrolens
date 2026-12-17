@@ -353,7 +353,11 @@
         ]
       }
     ],
+<<<<<<< HEAD
     "generated_at": "2026-12-17 12:47 UTC",
+=======
+    "generated_at": "2026-12-17 12:53 UTC",
+>>>>>>> 25f22b2 (Add 2026-27 current-year PPAC files; order files by PPAC timestamp; label month-to-date crude price and basket formula change)
     "is_sample": false
   },
   "datasets": [
@@ -368,21 +372,26 @@
       "description": "Monthly average FOB price of the Indian Basket of crude oil since April 2000, the reference price for crude bought by Indian refiners.\n",
       "how_to_update": "Open the source page, click \"Download Historical Report\" and save the Excel file into data/raw/crude_oil_prices/.\n",
       "chart": null,
+      "notes": [
+        "The latest month is a month-to-date average (PPAC averages the daily prices so far) and will change until the month ends.",
+        "From April 2026 the basket's sweet/sour weighting (Brent Dated vs Oman-Dubai average) is set each month from actual refinery imports, after the ministry revised the formula. Earlier years use a fixed yearly ratio, so compare across that break with care."
+      ],
+      "partial_latest": true,
       "status": "ok",
-      "rows": 312,
+      "rows": 321,
       "warnings": [
         "'Indian Basket': 1 month-on-month jump(s) above 60% (2026-03) - check it is real"
       ],
       "csv": "data/crude_oil_prices.csv",
-      "latest_month": "2026-03",
+      "latest_month": "2026-12",
       "first_month": "2000-04",
       "series": [
         {
           "series": "Indian Basket",
-          "month": "2026-03",
-          "value": 113.49,
-          "mom_pct": 64.5,
-          "yoy_pct": 56.6
+          "month": "2026-12",
+          "value": 92.5,
+          "mom_pct": -0.8,
+          "yoy_pct": 48.7
         }
       ]
     },
@@ -397,8 +406,10 @@
       "description": "Monthly consumption of petroleum products in India since 1998, by product (diesel, petrol, LPG, naphtha, ATF, petcoke, bitumen and others).\n",
       "how_to_update": "Click \"Download Historical Report\" on the source page (all years since 1998-99) and save it into data/raw/petroleum_consumption/. For the current financial year, also pick it in the year selector and download that file.\n",
       "chart": null,
+      "notes": null,
+      "partial_latest": null,
       "status": "ok",
-      "rows": 4032,
+      "rows": 4128,
       "warnings": [
         "'ATF': 1 month-on-month jump(s) above 60% (2020-06) - check it is real",
         "'Bitumen': 10 month-on-month jump(s) above 60% (2002-10, 2010-10, 2012-10) - check it is real",
@@ -408,96 +419,96 @@
         "'Lubricants & Greases': 7 month-on-month jump(s) above 60% (2001-03, 2002-03, 2004-03) - check it is real",
         "'MS (Petrol)': 1 month-on-month jump(s) above 60% (2020-05) - check it is real",
         "'Naphtha': 1 month-on-month jump(s) above 60% (2005-04) - check it is real",
-        "'Others': 3 month-on-month jump(s) above 60% (2005-04, 2005-12, 2020-11) - check it is real",
+        "'Others': 2 month-on-month jump(s) above 60% (2005-12, 2020-11) - check it is real",
         "'Petcoke': 5 month-on-month jump(s) above 60% (2009-09, 2020-05, 2021-03) - check it is real"
       ],
       "csv": "data/petroleum_consumption.csv",
-      "latest_month": "2026-03",
+      "latest_month": "2026-11",
       "first_month": "1998-04",
       "series": [
         {
           "series": "ATF",
-          "month": "2026-03",
-          "value": 806.84,
-          "mom_pct": 5.6,
-          "yoy_pct": 0.7
-        },
-        {
-          "series": "Petcoke",
-          "month": "2026-03",
-          "value": 1065.34,
-          "mom_pct": 12.9,
-          "yoy_pct": -32.0
-        },
-        {
-          "series": "HSD (Diesel)",
-          "month": "2026-03",
-          "value": 8725.99,
-          "mom_pct": 13.8,
-          "yoy_pct": 8.1
-        },
-        {
-          "series": "Naphtha",
-          "month": "2026-03",
-          "value": 948.14,
-          "mom_pct": -4.4,
-          "yoy_pct": -7.6
-        },
-        {
-          "series": "LPG",
-          "month": "2026-03",
-          "value": 2358.22,
-          "mom_pct": -15.8,
-          "yoy_pct": -13.6
-        },
-        {
-          "series": "Bitumen",
-          "month": "2026-03",
-          "value": 885.67,
-          "mom_pct": -2.5,
-          "yoy_pct": -18.9
-        },
-        {
-          "series": "Others",
-          "month": "2026-03",
-          "value": 753.93,
-          "mom_pct": -11.5,
-          "yoy_pct": -4.9
-        },
-        {
-          "series": "LDO",
-          "month": "2026-03",
-          "value": 95.28,
-          "mom_pct": 16.0,
-          "yoy_pct": 4.3
-        },
-        {
-          "series": "FO & LSHS",
-          "month": "2026-03",
-          "value": 643.07,
-          "mom_pct": 25.2,
-          "yoy_pct": 30.5
+          "month": "2026-11",
+          "value": 781.79,
+          "mom_pct": 0.7,
+          "yoy_pct": -0.8
         },
         {
           "series": "Lubricants & Greases",
-          "month": "2026-03",
-          "value": 497.9,
-          "mom_pct": 12.2,
-          "yoy_pct": 1.5
+          "month": "2026-11",
+          "value": 354.44,
+          "mom_pct": -10.8,
+          "yoy_pct": -11.7
         },
         {
           "series": "MS (Petrol)",
-          "month": "2026-03",
-          "value": 3779.51,
-          "mom_pct": 12.2,
-          "yoy_pct": 7.6
+          "month": "2026-11",
+          "value": 3868.6,
+          "mom_pct": 1.9,
+          "yoy_pct": 10.0
+        },
+        {
+          "series": "Bitumen",
+          "month": "2026-11",
+          "value": 597.14,
+          "mom_pct": -13.8,
+          "yoy_pct": -32.5
+        },
+        {
+          "series": "LPG",
+          "month": "2026-11",
+          "value": 2466.73,
+          "mom_pct": -2.0,
+          "yoy_pct": -13.2
+        },
+        {
+          "series": "Naphtha",
+          "month": "2026-11",
+          "value": 756.64,
+          "mom_pct": -18.7,
+          "yoy_pct": -17.5
         },
         {
           "series": "SKO (Kerosene)",
-          "month": "2026-03",
-          "value": 44.02,
-          "mom_pct": 16.1,
-          "yoy_pct": 34.1
+          "month": "2026-11",
+          "value": 37.37,
+          "mom_pct": 0.5,
+          "yoy_pct": -12.9
+        },
+        {
+          "series": "LDO",
+          "month": "2026-11",
+          "value": 43.42,
+          "mom_pct": -19.7,
+          "yoy_pct": -50.6
+        },
+        {
+          "series": "Others",
+          "month": "2026-11",
+          "value": 688.91,
+          "mom_pct": -4.9,
+          "yoy_pct": -20.7
+        },
+        {
+          "series": "Petcoke",
+          "month": "2026-11",
+          "value": 1350.91,
+          "mom_pct": -2.6,
+          "yoy_pct": 1.6
+        },
+        {
+          "series": "FO & LSHS",
+          "month": "2026-11",
+          "value": 512.0,
+          "mom_pct": -14.7,
+          "yoy_pct": -6.0
+        },
+        {
+          "series": "HSD (Diesel)",
+          "month": "2026-11",
+          "value": 8293.73,
+          "mom_pct": -2.8,
+          "yoy_pct": -3.1
         }
       ]
     },
@@ -512,87 +523,90 @@
       "description": "Crude oil processed by Indian refineries each month since 2010-11, grouped by company. Bina refinery (BORL) is counted with BPCL throughout, as it now is.\n",
       "how_to_update": "Click \"Download Historical Report\" on the source page and save it into data/raw/crude_processing/. For the current financial year, also download that year's file.\n",
       "chart": null,
+      "notes": null,
+      "partial_latest": null,
       "status": "ok",
-      "rows": 1716,
+      "rows": 1796,
       "warnings": [
         "'CPCL': 3 month-on-month jump(s) above 60% (2016-01, 2020-04, 2021-11) - check it is real",
         "'HMEL': 3 month-on-month jump(s) above 60% (2015-03, 2019-10, 2026-01) - check it is real",
-        "'Nayara Energy (formerly Essar)': 4 month-on-month jump(s) above 60% (2015-11, 2019-01, 2020-10) - check it is real",
+        "'HRRL (HPCL-Rajasthan)': 2 month-on-month jump(s) above 60% (2026-06, 2026-09) - check it is real",
+        "'Nayara Energy (formerly Essar)': 6 month-on-month jump(s) above 60% (2015-11, 2019-01, 2020-10) - check it is real",
         "'Numaligarh (NRL)': 4 month-on-month jump(s) above 60% (2015-06, 2016-09, 2016-10) - check it is real",
         "'ONGC group (incl. MRPL)': 3 month-on-month jump(s) above 60% (2019-07, 2023-10, 2025-07) - check it is real"
       ],
       "csv": "data/crude_processing.csv",
-      "latest_month": "2026-03",
+      "latest_month": "2026-11",
       "first_month": "2010-04",
       "series": [
         {
           "series": "BPCL",
-          "month": "2026-03",
-          "value": 3341.62,
-          "mom_pct": 0.6,
-          "yoy_pct": -7.7
-        },
-        {
-          "series": "Indian Oil (IOCL)",
-          "month": "2026-03",
-          "value": 6874.75,
-          "mom_pct": 12.2,
-          "yoy_pct": 8.3
-        },
-        {
-          "series": "Numaligarh (NRL)",
-          "month": "2026-03",
-          "value": 291.19,
-          "mom_pct": 14.2,
-          "yoy_pct": 6.6
-        },
-        {
-          "series": "HPCL",
-          "month": "2026-03",
-          "value": 2263.84,
-          "mom_pct": 10.5,
-          "yoy_pct": -2.1
-        },
-        {
-          "series": "ONGC group (incl. MRPL)",
-          "month": "2026-03",
-          "value": 1479.68,
-          "mom_pct": 5.6,
-          "yoy_pct": -10.4
-        },
-        {
-          "series": "Reliance (RIL)",
-          "month": "2026-03",
-          "value": 5416.92,
-          "mom_pct": 0.8,
-          "yoy_pct": -6.9
+          "month": "2026-11",
+          "value": 3220.4,
+          "mom_pct": -5.5,
+          "yoy_pct": -8.7
         },
         {
           "series": "CPCL",
-          "month": "2026-03",
-          "value": 989.35,
-          "mom_pct": 7.5,
-          "yoy_pct": -3.0
+          "month": "2026-11",
+          "value": 1000.92,
+          "mom_pct": 53.2,
+          "yoy_pct": 5.1
+        },
+        {
+          "series": "Indian Oil (IOCL)",
+          "month": "2026-11",
+          "value": 6531.88,
+          "mom_pct": -0.6,
+          "yoy_pct": 4.7
         },
         {
           "series": "Nayara Energy (formerly Essar)",
-          "month": "2026-03",
-          "value": 1654.21,
-          "mom_pct": 15.0,
-          "yoy_pct": -5.5
+          "month": "2026-11",
+          "value": 1631.9,
+          "mom_pct": -3.6,
+          "yoy_pct": 5.0
+        },
+        {
+          "series": "Reliance (RIL)",
+          "month": "2026-11",
+          "value": 6271.82,
+          "mom_pct": -1.3,
+          "yoy_pct": 9.9
+        },
+        {
+          "series": "Numaligarh (NRL)",
+          "month": "2026-11",
+          "value": 265.28,
+          "mom_pct": -2.2,
+          "yoy_pct": -4.3
+        },
+        {
+          "series": "ONGC group (incl. MRPL)",
+          "month": "2026-11",
+          "value": 1435.44,
+          "mom_pct": -3.7,
+          "yoy_pct": -3.1
+        },
+        {
+          "series": "HPCL",
+          "month": "2026-11",
+          "value": 2147.73,
+          "mom_pct": 1.0,
+          "yoy_pct": 0.6
         },
         {
           "series": "HMEL",
-          "month": "2026-03",
-          "value": 1170.55,
-          "mom_pct": 18.3,
-          "yoy_pct": 5.9
+          "month": "2026-11",
+          "value": 1076.81,
+          "mom_pct": -6.0,
+          "yoy_pct": 142.9
         },
         {
           "series": "HRRL (HPCL-Rajasthan)",
-          "month": "2026-03",
-          "value": 0.0,
-          "mom_pct": null,
+          "month": "2026-11",
+          "value": 456.21,
+          "mom_pct": 23.7,
           "yoy_pct": null
         }
       ]
@@ -608,110 +622,112 @@
       "description": "Monthly output of petroleum products from refineries and fractionators since 2010-11, by product. Fuel grades (BS-III, IV, VI) are combined per product.\n",
       "how_to_update": "Click \"Download Historical Report\" on the source page and save it into data/raw/petroleum_production/. For the current financial year, also download that year's file.\n",
       "chart": null,
+      "notes": null,
+      "partial_latest": null,
       "status": "ok",
-      "rows": 2496,
+      "rows": 2587,
       "warnings": [
-        "'Bitumen': 6 month-on-month jump(s) above 60% (2010-10, 2012-10, 2013-09) - check it is real",
+        "'Bitumen': 7 month-on-month jump(s) above 60% (2010-10, 2012-10, 2013-09) - check it is real",
         "'Fuel oil': 2 month-on-month jump(s) above 60% (2017-05, 2023-04) - check it is real",
-        "'LDO': 20 month-on-month jump(s) above 60% (2010-06, 2011-08, 2012-05) - check it is real",
-        "'LSHS': 35 month-on-month jump(s) above 60% (2012-08, 2013-04, 2013-05) - check it is real",
+        "'LDO': 21 month-on-month jump(s) above 60% (2010-06, 2011-08, 2012-05) - check it is real",
+        "'LSHS': 39 month-on-month jump(s) above 60% (2012-08, 2013-04, 2013-05) - check it is real",
         "'Lubes': 4 month-on-month jump(s) above 60% (2012-07, 2019-03, 2020-07) - check it is real",
         "'SKO (Kerosene)': 1 month-on-month jump(s) above 60% (2021-07) - check it is real"
       ],
       "csv": "data/petroleum_production.csv",
-      "latest_month": "2026-03",
+      "latest_month": "2026-10",
       "first_month": "2010-04",
       "series": [
         {
           "series": "ATF",
-          "month": "2026-03",
-          "value": 1254.62,
-          "mom_pct": 6.0,
-          "yoy_pct": -15.8
-        },
-        {
-          "series": "Lubes",
-          "month": "2026-03",
-          "value": 153.17,
-          "mom_pct": 14.0,
-          "yoy_pct": 21.1
-        },
-        {
-          "series": "SKO (Kerosene)",
-          "month": "2026-03",
-          "value": 69.69,
-          "mom_pct": -18.7,
-          "yoy_pct": 6.9
-        },
-        {
-          "series": "Bitumen",
-          "month": "2026-03",
-          "value": 605.34,
-          "mom_pct": 3.1,
-          "yoy_pct": -10.1
-        },
-        {
-          "series": "LPG",
-          "month": "2026-03",
-          "value": 1394.07,
-          "mom_pct": 31.3,
-          "yoy_pct": 30.1
-        },
-        {
-          "series": "MS (Petrol)",
-          "month": "2026-03",
-          "value": 4264.31,
-          "mom_pct": 10.9,
-          "yoy_pct": -3.8
-        },
-        {
-          "series": "LSHS",
-          "month": "2026-03",
-          "value": 43.83,
-          "mom_pct": -21.8,
-          "yoy_pct": -24.2
-        },
-        {
-          "series": "Petcoke",
-          "month": "2026-03",
-          "value": 1282.74,
-          "mom_pct": 5.0,
-          "yoy_pct": -2.5
+          "month": "2026-10",
+          "value": 1348.59,
+          "mom_pct": 3.4,
+          "yoy_pct": -11.0
         },
         {
           "series": "HSD (Diesel)",
-          "month": "2026-03",
-          "value": 10777.77,
-          "mom_pct": 12.8,
-          "yoy_pct": 2.1
-        },
-        {
-          "series": "LDO",
-          "month": "2026-03",
-          "value": 52.59,
-          "mom_pct": -5.4,
-          "yoy_pct": -19.9
-        },
-        {
-          "series": "Naphtha",
-          "month": "2026-03",
-          "value": 1416.92,
-          "mom_pct": 0.3,
-          "yoy_pct": -3.9
+          "month": "2026-10",
+          "value": 10446.72,
+          "mom_pct": 8.1,
+          "yoy_pct": 1.9
         },
         {
           "series": "Others",
-          "month": "2026-03",
-          "value": 2802.0,
-          "mom_pct": 13.3,
-          "yoy_pct": -0.1
+          "month": "2026-10",
+          "value": 3153.46,
+          "mom_pct": -6.6,
+          "yoy_pct": 13.2
+        },
+        {
+          "series": "Petcoke",
+          "month": "2026-10",
+          "value": 1301.63,
+          "mom_pct": 10.2,
+          "yoy_pct": -0.6
         },
         {
           "series": "Fuel oil",
-          "month": "2026-03",
-          "value": 968.15,
-          "mom_pct": 21.2,
-          "yoy_pct": 27.9
+          "month": "2026-10",
+          "value": 919.7,
+          "mom_pct": -9.9,
+          "yoy_pct": 19.2
+        },
+        {
+          "series": "LPG",
+          "month": "2026-10",
+          "value": 1329.38,
+          "mom_pct": 8.1,
+          "yoy_pct": 23.9
+        },
+        {
+          "series": "LSHS",
+          "month": "2026-10",
+          "value": 64.24,
+          "mom_pct": 16.5,
+          "yoy_pct": 18.0
+        },
+        {
+          "series": "Lubes",
+          "month": "2026-10",
+          "value": 140.08,
+          "mom_pct": -7.5,
+          "yoy_pct": 44.6
+        },
+        {
+          "series": "LDO",
+          "month": "2026-10",
+          "value": 54.03,
+          "mom_pct": 25.5,
+          "yoy_pct": -0.5
+        },
+        {
+          "series": "Bitumen",
+          "month": "2026-10",
+          "value": 494.81,
+          "mom_pct": 61.2,
+          "yoy_pct": 38.2
+        },
+        {
+          "series": "SKO (Kerosene)",
+          "month": "2026-10",
+          "value": 112.47,
+          "mom_pct": 43.1,
+          "yoy_pct": 34.0
+        },
+        {
+          "series": "Naphtha",
+          "month": "2026-10",
+          "value": 1424.99,
+          "mom_pct": 0.9,
+          "yoy_pct": -7.6
+        },
+        {
+          "series": "MS (Petrol)",
+          "month": "2026-10",
+          "value": 4209.06,
+          "mom_pct": 3.2,
+          "yoy_pct": -1.9
         }
       ]
     }

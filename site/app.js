@@ -34,6 +34,7 @@
     return `<span class="change flat" title="${label} change">${arrow} ${Math.abs(pct).toFixed(1)}% ${label}</span>`;
   };
   const latestFor = (ds, series) => ds.series.find(s => s.series === series);
+  const asOf = (ds, m) => monthLabel(m) + (ds && ds.partial_latest && m === ds.latest_month ? " (to date)" : "");
 
   /* Split a dataset's series into measures that can share one y-axis. */
   function measures(ds) {
@@ -162,7 +163,7 @@
       return `<a class="kpi" href="#dataset-${id}">
         <div class="kpi-label">${esc(label)}</div>
         <div class="kpi-value">${fmt(s.value, unit)}<span class="kpi-unit">${esc(unit)}</span></div>
-        <div class="kpi-meta">${monthLabel(s.month)} · ${change(s.yoy_pct, "y/y")}</div></a>`;
+        <div class="kpi-meta">${asOf(ds, s.month)} · ${change(s.yoy_pct, "y/y")}</div></a>`;
     }).join("");
 
     // Headline: lead with the finding, as a newspaper would.
@@ -191,8 +192,8 @@
           <div class="hero-copy">
             <div class="eyebrow">Open data on India's oil, gas and petrochemicals</div>
             <h1>${headline}</h1>
-            <p class="lede">${crude ? `The Indian Basket averaged $${fmt(crude.value, "$/bbl")} a barrel in ${monthLabel(crude.month)}. ` : ""}${HUB.datasets.length} monthly datasets, from crude and gas prices to refinery output,
-            fuel demand and polymer trade. Cleaned from scattered government reports, free to chart and download.</p>
+            <p class="lede">${crude ? `The Indian Basket averaged $${fmt(crude.value, "$/bbl")} a barrel in ${asOf(byId.crude_oil_prices, crude.month)}. ` : ""}${HUB.datasets.length} monthly datasets: ${HUB.datasets.map(d => esc(d.title.toLowerCase())).join(", ")}.
+            Cleaned from scattered government reports, free to chart and download.</p>
             <div class="hero-actions">
               <a class="btn primary" href="#datasets">Browse datasets</a>
               <a class="btn" href="#value-chain">See the value chain</a>
@@ -258,7 +259,8 @@
       <div class="two-col">
         <div class="panel"><h2>Latest values</h2><div id="latest"></div></div>
         <div class="panel note">
-          <h2>How this dataset is updated</h2><p>${esc(ds.how_to_update)}</p>
+          ${(ds.notes || []).length ? `<h2>Notes on this data</h2>${ds.notes.map(n => `<p>${esc(n)}</p>`).join("")}` : ""}
+          <h2${(ds.notes || []).length ? ' style="margin-top:18px"' : ""}>How this dataset is updated</h2><p>${esc(ds.how_to_update)}</p>
           <p>Values are kept as published. Recent months are often provisional; when a newer source file arrives, the revised numbers replace them.</p>
         </div>
       </div>
@@ -285,7 +287,7 @@
       drawLines(document.getElementById("chart"), months, lines, unitLabel, ds.chart === "step");
 
       document.getElementById("latest").innerHTML = `<table class="data"><thead><tr>
-        <th>Series</th><th class="r">${monthLabel(ds.latest_month)}</th><th class="r">m/m</th><th class="r">y/y</th></tr></thead><tbody>
+        <th>Series</th><th class="r">${asOf(ds, ds.latest_month)}</th><th class="r">m/m</th><th class="r">y/y</th></tr></thead><tbody>
         ${group.series.map(s => { const l = latestFor(ds, s); return `<tr><td>${esc(s.replace(UNIT_SUFFIX, ""))}</td>
           <td class="r num">${fmt(l.value, unitLabel)}</td><td class="r">${change(l.mom_pct, "")}</td><td class="r">${change(l.yoy_pct, "")}</td></tr>`; }).join("")}
         </tbody></table><p class="kpi-meta" style="margin:10px 0 0">Unit: ${esc(unitLabel)}</p>`;

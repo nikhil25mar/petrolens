@@ -32,6 +32,11 @@ Every page shows an orange banner while the site is built from sample data.
 | Domestic gas price | Read the monthly notification on the [PPAC gas price page](https://ppac.gov.in/natural-gas/gas-price) and add rows | `data/manual/domestic_gas_price.csv` |
 | Polymer trade | Look up HS 3901 (PE), 3902 (PP), 3904 (PVC) monthly imports and exports on [TradeStat](https://tradestat.commerce.gov.in/) and add rows | `data/manual/polymer_trade.csv` |
 
+**Keep PPAC's original file names.** They start with an upload timestamp
+(e.g. `1797487188_...`); the pipeline uses it to decide which file is newer, so
+revised numbers in a newer file replace older ones. Each dataset folder can hold the
+historical report plus the current-year file.
+
 Then run `python -m pipeline.run` (no `--sample`). It prints a line per dataset, plus
 warnings for gaps, negative values or suspicious jumps (often a units mistake).
 

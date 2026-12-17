@@ -38,12 +38,29 @@ def _month_key(cell) -> str | None:
     return None
 
 
+SHORT_FY_PATTERN = re.compile(r"\bApr[a-z]*[\s'’-]*(\d{2})\b", re.I)   # "April-26 to Nov-26"
+
+
 def _fy_start(text) -> int | None:
-    """'2025-26', '2025-2026', 'FY 2025/26' -> 2025."""
+    """'2025-26', '2025-2026', 'FY 2025/26', 'April-26 to Nov-26' -> start year."""
     if text is None:
         return None
     match = FY_PATTERN.search(str(text))
-    return int(match.group(1)) if match else None
+    if match:
+        return int(match.group(1))
+    match = SHORT_FY_PATTERN.search(str(text))
+    return 2000 + int(match.group(1)) if match else None
+
+
+PPAC_STAMP = re.compile(r"(?:^|[_-])(1[5-9]\d{8})_")
+
+
+def file_order(path: Path) -> tuple:
+    """Order source files oldest first, so newer releases overwrite older ones.
+    PPAC file names start with an upload timestamp (e.g. 1797487188_...), which
+    survives git checkouts; file modification time is only a fallback."""
+    match = PPAC_STAMP.search(path.name)
+    return (int(match.group(1)) if match else int(path.stat().st_mtime), path.name)
 
 
 def _to_number(cell) -> float | None:
@@ -114,7 +131,7 @@ def parse_ppac_fy_table(raw_dir: Path, cfg: dict) -> pd.DataFrame:
     """
     files = sorted(
         [p for p in raw_dir.glob("*") if p.suffix.lower() in {".xlsx", ".xls", ".csv"}],
-        key=lambda p: p.stat().st_mtime,
+        key=file_order,
     )
     if not files:
         raise ParseError(f"No .xlsx/.xls/.csv files found in {raw_dir}")

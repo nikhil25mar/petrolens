@@ -32,6 +32,11 @@ datasets:
     # When the PPAC file has one row per financial year (Year | April ... March),
     # every value belongs to this series:
     default_series: Indian Basket
+    # PPAC's current-year file gives the current month's average "till date".
+    partial_latest: true
+    notes:
+      - The latest month is a month-to-date average (PPAC averages the daily prices so far) and will change until the month ends.
+      - From April 2026 the basket's sweet/sour weighting (Brent Dated vs Oman-Dubai average) is set each month from actual refinery imports, after the ministry revised the formula. Earlier years use a fixed yearly ratio, so compare across that break with care.
     how_to_update: >
       Open the source page, click "Download Historical Report" and save the
       Excel file into data/raw/crude_oil_prices/.

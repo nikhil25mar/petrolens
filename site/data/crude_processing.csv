@@ -191,6 +191,14 @@ month,series,value,unit
 2026-01,BPCL,3622.650688,'000 tonnes
 2026-02,BPCL,3322.638,'000 tonnes
 2026-03,BPCL,3341.617804,'000 tonnes
+2026-04,BPCL,3380.5955454104,'000 tonnes
+2026-05,BPCL,3426.2201469999995,'000 tonnes
+2026-06,BPCL,3398.828996000003,'000 tonnes
+2026-07,BPCL,3583.825293,'000 tonnes
+2026-08,BPCL,3579.568035000003,'000 tonnes
+2026-09,BPCL,3251.4930240000026,'000 tonnes
+2026-10,BPCL,3406.9459360000033,'000 tonnes
+2026-11,BPCL,3220.399304000003,'000 tonnes
 2010-04,CPCL,902.752,'000 tonnes
 2010-05,CPCL,817.673,'000 tonnes
 2010-06,CPCL,934.053,'000 tonnes
@@ -383,6 +391,14 @@ month,series,value,unit
 2026-01,CPCL,1020.5460340000002,'000 tonnes
 2026-02,CPCL,920.083645,'000 tonnes
 2026-03,CPCL,989.3548840000002,'000 tonnes
+2026-04,CPCL,909.59226,'000 tonnes
+2026-05,CPCL,1001.4918389999999,'000 tonnes
+2026-06,CPCL,936.673862,'000 tonnes
+2026-07,CPCL,1009.335218,'000 tonnes
+2026-08,CPCL,1002.3555418931,'000 tonnes
+2026-09,CPCL,578.3896919999997,'000 tonnes
+2026-10,CPCL,653.4784959999989,'000 tonnes
+2026-11,CPCL,1000.9214359999988,'000 tonnes
 2012-04,HMEL,137.554845,'000 tonnes
 2012-05,HMEL,137.554845,'000 tonnes
 2012-06,HMEL,137.554845,'000 tonnes
@@ -551,6 +567,14 @@ month,series,value,unit
 2026-01,HMEL,1154.643,'000 tonnes
 2026-02,HMEL,989.3970000000002,'000 tonnes
 2026-03,HMEL,1170.5522063800595,'000 tonnes
+2026-04,HMEL,1088.0990000000002,'000 tonnes
+2026-05,HMEL,1128.338,'000 tonnes
+2026-06,HMEL,1098.117,'000 tonnes
+2026-07,HMEL,1129.662,'000 tonnes
+2026-08,HMEL,1145.552,'000 tonnes
+2026-09,HMEL,1122.31,'000 tonnes
+2026-10,HMEL,1146.057,'000 tonnes
+2026-11,HMEL,1076.81,'000 tonnes
 2010-04,HPCL,1260.392,'000 tonnes
 2010-05,HPCL,1113.298,'000 tonnes
 2010-06,HPCL,902.3879999999999,'000 tonnes
@@ -743,6 +767,14 @@ month,series,value,unit
 2026-01,HPCL,2124.203,'000 tonnes
 2026-02,HPCL,2049.073,'000 tonnes
 2026-03,HPCL,2263.840584,'000 tonnes
+2026-04,HPCL,2076.43357,'000 tonnes
+2026-05,HPCL,2229.272441,'000 tonnes
+2026-06,HPCL,2217.7983590000003,'000 tonnes
+2026-07,HPCL,2114.1190079999997,'000 tonnes
+2026-08,HPCL,2153.5436520000003,'000 tonnes
+2026-09,HPCL,1932.438275,'000 tonnes
+2026-10,HPCL,2126.526078,'000 tonnes
+2026-11,HPCL,2147.727902,'000 tonnes
 2025-04,HRRL (HPCL-Rajasthan),0.0,'000 tonnes
 2025-05,HRRL (HPCL-Rajasthan),0.0,'000 tonnes
 2025-06,HRRL (HPCL-Rajasthan),0.0,'000 tonnes
@@ -755,6 +787,14 @@ month,series,value,unit
 2026-01,HRRL (HPCL-Rajasthan),0.0,'000 tonnes
 2026-02,HRRL (HPCL-Rajasthan),0.0,'000 tonnes
 2026-03,HRRL (HPCL-Rajasthan),0.0,'000 tonnes
+2026-04,HRRL (HPCL-Rajasthan),0.0,'000 tonnes
+2026-05,HRRL (HPCL-Rajasthan),0.0,'000 tonnes
+2026-06,HRRL (HPCL-Rajasthan),142.078117,'000 tonnes
+2026-07,HRRL (HPCL-Rajasthan),109.082502,'000 tonnes
+2026-08,HRRL (HPCL-Rajasthan),43.982871,'000 tonnes
+2026-09,HRRL (HPCL-Rajasthan),339.35842499999995,'000 tonnes
+2026-10,HRRL (HPCL-Rajasthan),368.833609,'000 tonnes
+2026-11,HRRL (HPCL-Rajasthan),456.209476,'000 tonnes
 2010-04,Indian Oil (IOCL),4427.315,'000 tonnes
 2010-05,Indian Oil (IOCL),4473.22,'000 tonnes
 2010-06,Indian Oil (IOCL),4377.336,'000 tonnes
@@ -947,6 +987,14 @@ month,series,value,unit
 2026-01,Indian Oil (IOCL),6729.097000000001,'000 tonnes
 2026-02,Indian Oil (IOCL),6127.958999999999,'000 tonnes
 2026-03,Indian Oil (IOCL),6874.749000000001,'000 tonnes
+2026-04,Indian Oil (IOCL),6572.34,'000 tonnes
+2026-05,Indian Oil (IOCL),6528.688,'000 tonnes
+2026-06,Indian Oil (IOCL),6063.589,'000 tonnes
+2026-07,Indian Oil (IOCL),6134.423000000001,'000 tonnes
+2026-08,Indian Oil (IOCL),5738.425,'000 tonnes
+2026-09,Indian Oil (IOCL),6235.616,'000 tonnes
+2026-10,Indian Oil (IOCL),6573.431,'000 tonnes
+2026-11,Indian Oil (IOCL),6531.879,'000 tonnes
 2010-04,Nayara Energy (formerly Essar),1199.665,'000 tonnes
 2010-05,Nayara Energy (formerly Essar),1258.28,'000 tonnes
 2010-06,Nayara Energy (formerly Essar),1219.425,'000 tonnes
@@ -1139,6 +1187,14 @@ month,series,value,unit
 2026-01,Nayara Energy (formerly Essar),1588.8823821269998,'000 tonnes
 2026-02,Nayara Energy (formerly Essar),1438.4607253779982,'000 tonnes
 2026-03,Nayara Energy (formerly Essar),1654.2063023590001,'000 tonnes
+2026-04,Nayara Energy (formerly Essar),501.593357564,'000 tonnes
+2026-05,Nayara Energy (formerly Essar),740.933315708,'000 tonnes
+2026-06,Nayara Energy (formerly Essar),1442.391912461,'000 tonnes
+2026-07,Nayara Energy (formerly Essar),1659.2475493230002,'000 tonnes
+2026-08,Nayara Energy (formerly Essar),1670.330513498,'000 tonnes
+2026-09,Nayara Energy (formerly Essar),1583.4698449510001,'000 tonnes
+2026-10,Nayara Energy (formerly Essar),1691.9820722269997,'000 tonnes
+2026-11,Nayara Energy (formerly Essar),1631.8984562149997,'000 tonnes
 2010-04,Numaligarh (NRL),0.0,'000 tonnes
 2010-05,Numaligarh (NRL),40.86,'000 tonnes
 2010-06,Numaligarh (NRL),151.244,'000 tonnes
@@ -1331,6 +1387,14 @@ month,series,value,unit
 2026-01,Numaligarh (NRL),262.176178907,'000 tonnes
 2026-02,Numaligarh (NRL),255.023168696,'000 tonnes
 2026-03,Numaligarh (NRL),291.19248100000004,'000 tonnes
+2026-04,Numaligarh (NRL),263.64009670099995,'000 tonnes
+2026-05,Numaligarh (NRL),256.59999999999997,'000 tonnes
+2026-06,Numaligarh (NRL),270.31523469000024,'000 tonnes
+2026-07,Numaligarh (NRL),257.09103949999997,'000 tonnes
+2026-08,Numaligarh (NRL),272.223342059,'000 tonnes
+2026-09,Numaligarh (NRL),273.35810913100005,'000 tonnes
+2026-10,Numaligarh (NRL),271.17926074100006,'000 tonnes
+2026-11,Numaligarh (NRL),265.27676256,'000 tonnes
 2010-04,ONGC group (incl. MRPL),996.121,'000 tonnes
 2010-05,ONGC group (incl. MRPL),933.383,'000 tonnes
 2010-06,ONGC group (incl. MRPL),1091.561,'000 tonnes
@@ -1523,6 +1587,14 @@ month,series,value,unit
 2026-01,ONGC group (incl. MRPL),1538.9585294250003,'000 tonnes
 2026-02,ONGC group (incl. MRPL),1400.563847513,'000 tonnes
 2026-03,ONGC group (incl. MRPL),1479.6839109149998,'000 tonnes
+2026-04,ONGC group (incl. MRPL),1445.363646,'000 tonnes
+2026-05,ONGC group (incl. MRPL),1448.848303,'000 tonnes
+2026-06,ONGC group (incl. MRPL),1420.906714,'000 tonnes
+2026-07,ONGC group (incl. MRPL),1462.09339,'000 tonnes
+2026-08,ONGC group (incl. MRPL),1248.4801459999999,'000 tonnes
+2026-09,ONGC group (incl. MRPL),1464.83673,'000 tonnes
+2026-10,ONGC group (incl. MRPL),1490.52582,'000 tonnes
+2026-11,ONGC group (incl. MRPL),1435.435449999999,'000 tonnes
 2010-04,Reliance (RIL),5593.755,'000 tonnes
 2010-05,Reliance (RIL),5798.155000000001,'000 tonnes
 2010-06,Reliance (RIL),5548.87,'000 tonnes
@@ -1715,3 +1787,11 @@ month,series,value,unit
 2026-01,Reliance (RIL),5766.47834,'000 tonnes
 2026-02,Reliance (RIL),5375.848312,'000 tonnes
 2026-03,Reliance (RIL),5416.92102,'000 tonnes
+2026-04,Reliance (RIL),5380.347939000005,'000 tonnes
+2026-05,Reliance (RIL),5477.801403000001,'000 tonnes
+2026-06,Reliance (RIL),5236.412037999997,'000 tonnes
+2026-07,Reliance (RIL),6317.150937000006,'000 tonnes
+2026-08,Reliance (RIL),6292.681602999997,'000 tonnes
+2026-09,Reliance (RIL),6096.856032,'000 tonnes
+2026-10,Reliance (RIL),6357.2498980000055,'000 tonnes
+2026-11,Reliance (RIL),6271.822482,'000 tonnes

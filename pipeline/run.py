@@ -112,7 +112,7 @@ def main(argv=None):
             print(f"      warning: {w}")
 
         meta = {k: cfg.get(k) for k in ["id", "title", "category", "unit", "frequency", "source",
-                                          "source_url", "description", "how_to_update", "chart"]}
+                                          "source_url", "description", "how_to_update", "chart", "notes", "partial_latest"]}
         meta.update(status=status, rows=len(df), warnings=warnings, csv=f"data/{cfg['id']}.csv", **summary)
         catalogue.append(meta)
         payload[cfg["id"]] = {
