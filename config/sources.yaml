@@ -166,7 +166,7 @@ sections:
 
       - name: UN Comtrade
         publisher: United Nations Statistics Division
-        url: https://comtradeplus.un.org/
+        url: https://comtrade.un.org/
         covers: Trade by HS code for almost every country - for comparing India with other markets
         frequency: Monthly / annual
         format: Web + API
@@ -206,7 +206,7 @@ sections:
 
       - name: RBI Database on Indian Economy (DBIE)
         publisher: Reserve Bank of India
-        url: https://dbie.rbi.org.in/
+        url: https://data.rbi.org.in/DBIE/
         covers: Rupee-dollar exchange rate (needed to convert $ prices to rupees), inflation, trade and other macro series
         frequency: Daily / monthly
         format: Web + Excel

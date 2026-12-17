@@ -202,7 +202,7 @@
           {
             "name": "UN Comtrade",
             "publisher": "United Nations Statistics Division",
-            "url": "https://comtradeplus.un.org/",
+            "url": "https://comtrade.un.org/",
             "covers": "Trade by HS code for almost every country - for comparing India with other markets",
             "frequency": "Monthly / annual",
             "format": "Web + API",
@@ -249,7 +249,7 @@
           {
             "name": "RBI Database on Indian Economy (DBIE)",
             "publisher": "Reserve Bank of India",
-            "url": "https://dbie.rbi.org.in/",
+            "url": "https://data.rbi.org.in/DBIE/",
             "covers": "Rupee-dollar exchange rate (needed to convert $ prices to rupees), inflation, trade and other macro series",
             "frequency": "Daily / monthly",
             "format": "Web + Excel",
@@ -353,7 +353,7 @@
         ]
       }
     ],
-    "generated_at": "2026-12-17 13:22 UTC",
+    "generated_at": "2026-12-17 13:32 UTC",
     "is_sample": false
   },
   "datasets": [
@@ -498,7 +498,7 @@
         {
           "series": "Bitumen",
           "month": "2026-11",
-          "value": 597.14,
+          "value": 597.13,
           "mom_pct": -13.8,
           "yoy_pct": -32.5
         },
@@ -512,7 +512,7 @@
         {
           "series": "Naphtha",
           "month": "2026-11",
-          "value": 756.64,
+          "value": 756.63,
           "mom_pct": -18.7,
           "yoy_pct": -17.5
         },
@@ -632,7 +632,7 @@
         {
           "series": "ONGC group (incl. MRPL)",
           "month": "2026-11",
-          "value": 1435.44,
+          "value": 1435.43,
           "mom_pct": -3.7,
           "yoy_pct": -3.1
         },

@@ -64,7 +64,7 @@
         })),
       },
       options: {
-        responsive: true, maintainAspectRatio: false, animation: labels.length > 120 ? false : { duration: 250 },
+        responsive: true, maintainAspectRatio: false, animation: labels.length > 60 ? false : { duration: 250 },
         interaction: { mode: "index", intersect: false },
         plugins: {
           legend: { display: false },
@@ -121,6 +121,13 @@
       <span class="btn">See all sources →</span></a>`;
   }
 
+  /* Latest COMPLETE month of a series (skips a month-to-date figure), with y/y change */
+  function completeMonth(ds, series) {
+    const d = HUB.data[ds.id], m = d.months[d.months.length - 2];
+    const ly = `${+m.slice(0, 4) - 1}${m.slice(4)}`, v = d.series[series][m], b = d.series[series][ly];
+    return { series, month: m, value: v, yoy_pct: b ? +((v / b - 1) * 100).toFixed(1) : null };
+  }
+
   /* Sum of every series in the latest month, with year-on-year change */
   function totalLatest(ds) {
     const d = HUB.data[ds.id], m = d.months[d.months.length - 1];
@@ -151,7 +158,7 @@
   function home() {
     const tiles = [
       ["crude_oil_prices", null, "Indian Basket crude"],
-      ["domestic_gas_price", "Domestic gas (APM)", "Domestic gas price"],
+      ["domestic_gas_price", "Domestic gas (APM)", "APM gas price (capped)"],
       ["petroleum_consumption", "HSD (Diesel)", "Diesel consumption"],
       ["polymer_trade", "PE imports $/t", "PE import unit value"],
       ["crude_processing", null, "Refinery crude processed"],
@@ -167,7 +174,9 @@
     }).join("");
 
     // Headline: lead with the finding, as a newspaper would.
-    const crude = byId.crude_oil_prices && byId.crude_oil_prices.series[0];
+    const crudeLatest = byId.crude_oil_prices && byId.crude_oil_prices.series[0];
+    const crude = byId.crude_oil_prices && byId.crude_oil_prices.partial_latest
+      ? completeMonth(byId.crude_oil_prices, crudeLatest.series) : crudeLatest;
     const headline = crude && crude.yoy_pct != null
       ? `India's crude import price is ${Math.abs(crude.yoy_pct).toFixed(0)}% ${crude.yoy_pct < 0 ? "lower" : "higher"} than a year ago`
       : esc(HUB.site.tagline);
@@ -192,7 +201,7 @@
           <div class="hero-copy">
             <div class="eyebrow">Open data on India's oil, gas and petrochemicals</div>
             <h1>${headline}</h1>
-            <p class="lede">${crude ? `The Indian Basket averaged $${fmt(crude.value, "$/bbl")} a barrel in ${asOf(byId.crude_oil_prices, crude.month)}. ` : ""}${HUB.datasets.length} monthly datasets covering crude and gas prices, fuel demand, refinery output
+            <p class="lede">${crude ? `The Indian Basket averaged $${fmt(crude.value, "$/bbl")} a barrel in ${monthLabel(crude.month)}. ` : ""}${HUB.datasets.length} monthly datasets covering crude and gas prices, fuel demand, refinery output
             and polymer trade. Cleaned from scattered government reports, free to chart and download.</p>
             <div class="hero-actions">
               <a class="btn primary" href="#datasets">Browse datasets</a>
@@ -486,7 +495,7 @@
       <p>The cleaning code is open, so every number can be traced back to its source file.</p>
       <h2>Sources</h2>
       <p>The datasets below are built today. For the full directory of public sources, including those planned next, see the <a href="#sources">Sources page</a>.</p>
-      <table class="data"><thead><tr><th>Dataset</th><th>Source</th><th>Updated</th></tr></thead><tbody>
+      <table class="data"><thead><tr><th>Dataset</th><th>Source</th><th>Frequency</th></tr></thead><tbody>
       ${HUB.datasets.map(d => `<tr><td><a href="#dataset-${d.id}">${esc(d.title)}</a></td>
         <td><a href="${esc(d.source_url)}" target="_blank" rel="noopener">${esc(d.source)}</a></td><td>${esc(d.frequency)}</td></tr>`).join("")}
       </tbody></table>
@@ -518,6 +527,9 @@
     else if (page === "about") about();
     else if (page === "sources") sourcesPage();
     else home();
+    const titles = { "value-chain": "Value chain", sources: "Sources", about: "About & method" };
+    const dsTitle = page === "dataset" && byId[arg] ? byId[arg].title : null;
+    document.title = (dsTitle || titles[page]) ? `${dsTitle || titles[page]} · ${HUB.site.name}` : HUB.site.name;
     if (page !== "datasets") window.scrollTo(0, 0);
   }
 

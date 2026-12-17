@@ -129,6 +129,8 @@ def main(argv=None):
         try:
             df = PARSERS[cfg["parser"]](data_root, cfg)
             df = df.sort_values(["series", "month"]).reset_index(drop=True)
+            # Drop floating-point noise from source files (e.g. 22118.840415645733, -0.0002).
+            df["value"] = df["value"].round(3).replace(-0.0, 0.0)
             df.assign(unit=cfg["unit"]).to_csv(csv_path, index=False)
         except ParseError as err:
             problems += 1
