@@ -184,7 +184,7 @@ table.data tbody tr:hover td { background: var(--surface-2); }
 .prose code { overflow-wrap: anywhere; font-size: 13.5px; background: var(--surface-2); border: 1px solid var(--line); padding: 1px 5px; border-radius: 5px; }
 
 /* Sources directory */
-.src-bar { display: flex; flex-direction: column; gap: 12px; position: sticky; top: 64px; z-index: 5; background: var(--bg); padding: 12px 0; border-bottom: 1px solid var(--line); }
+.src-bar { display: flex; flex-direction: column; gap: 12px; position: sticky; top: 60px; z-index: 5; background: var(--bg); padding: 12px 0; border-bottom: 1px solid var(--line); }
 .src-jump { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; }
 .src-jump a { flex: none; font-size: 13.5px; text-decoration: none; color: var(--ink-2); border: 1px solid var(--line); background: var(--surface); padding: 6px 12px; border-radius: 999px; }
 .src-jump a:hover { color: var(--brand); border-color: var(--brand); }
@@ -352,3 +352,12 @@ table.data td .swatch { display: inline-block; vertical-align: middle; margin-ri
 #corr-panel[hidden] { display: none; }
 td.corr { font-weight: 600; white-space: nowrap; }
 @media (max-width: 640px) { .add-series { flex: 1 1 100%; } .presets-label { width: 100%; } .hide-sm { display: none; } #summary table.data th, #summary table.data td { padding-left: 5px; padding-right: 5px; font-size: 13px; } #summary .kpi-meta { font-size: 11.5px; } #summary .change { font-size: 12px; white-space: nowrap; } .presets .btn.small { font-size: 13px; } }
+
+/* Source cards: what / why / good for */
+.src-key { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 24px 0 4px; font-size: 13.5px; color: var(--ink-3); }
+.src-key > span { display: inline-flex; align-items: center; gap: 8px; }
+.src-block h4 { font: 600 13px var(--sans); color: var(--ink-3); margin: 0 0 3px; }
+.src-block p { margin: 0; color: var(--ink-2); font-size: 14.5px; }
+.src-block ul { margin: 0; padding-left: 18px; color: var(--ink-2); font-size: 14.5px; }
+.src-block li { margin: 2px 0; }
+.src-block li::marker { color: var(--brand); }

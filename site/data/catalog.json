@@ -25,6 +25,12 @@
             "format": "Web tables + Excel historical reports",
             "access": "free",
             "status": "in_hub",
+            "why": "The main official source for India's oil numbers. PPAC is the petroleum ministry's analysis cell, and its monthly figures are the ones analysts and newspapers quote.",
+            "good_for": [
+              "Track monthly fuel demand and refinery runs",
+              "Check the Indian Basket crude price",
+              "Find import and export volumes of crude and products"
+            ],
             "datasets": [
               "crude_oil_prices",
               "petroleum_consumption",
@@ -40,7 +46,13 @@
             "frequency": "Monthly",
             "format": "PDF",
             "access": "free",
-            "status": "next"
+            "status": "next",
+            "why": "A short monthly PDF that puts PPAC's key numbers on a few pages. The quickest way to see the whole sector for one month.",
+            "good_for": [
+              "Import dependency and the crude import bill",
+              "Refining margins",
+              "Growth of LPG, CNG and piped-gas connections"
+            ]
           },
           {
             "name": "PPAC Ready Reckoner (annual)",
@@ -50,7 +62,13 @@
             "frequency": "Annual",
             "format": "PDF",
             "access": "free",
-            "status": "reference"
+            "status": "reference",
+            "why": "PPAC's yearly reference book. Useful when you need financial-year totals and infrastructure figures in one place rather than month by month.",
+            "good_for": [
+              "Year-on-year comparisons for reports",
+              "Refining capacity and other infrastructure",
+              "One consistent annual table for the whole industry"
+            ]
           },
           {
             "name": "Indian Petroleum & Natural Gas Statistics",
@@ -60,7 +78,13 @@
             "frequency": "Annual",
             "format": "PDF",
             "access": "free",
-            "status": "next"
+            "status": "next",
+            "why": "The ministry's official yearly compendium, going back many years. The best place for long annual history and for the definitions used across government.",
+            "good_for": [
+              "Long-run yearly trends",
+              "Exploration and production history",
+              "India compared with other countries"
+            ]
           },
           {
             "name": "India's Hydrocarbon Outlook",
@@ -70,7 +94,13 @@
             "frequency": "Annual",
             "format": "PDF",
             "access": "free",
-            "status": "reference"
+            "status": "reference",
+            "why": "Covers the start of the chain: how much oil and gas India produces itself, and from where. It explains why India has to import most of its crude.",
+            "good_for": [
+              "Domestic production by operator and basin",
+              "New discoveries and reserves added",
+              "Areas offered for exploration"
+            ]
           },
           {
             "name": "Retail fuel prices",
@@ -80,7 +110,13 @@
             "frequency": "Daily / on revision",
             "format": "Web pages",
             "access": "free",
-            "status": "reference"
+            "status": "reference",
+            "why": "What people actually pay at the pump. Retail prices include central and state taxes, so they move differently from crude prices.",
+            "good_for": [
+              "Petrol and diesel prices by city",
+              "LPG cylinder price changes",
+              "Comparing pump prices with crude costs"
+            ]
           }
         ]
       },
@@ -98,6 +134,12 @@
             "format": "PDF notification",
             "access": "free",
             "status": "in_hub",
+            "why": "The government sets the price of most gas produced in India and revises it every month. It feeds into CNG, piped-gas, fertiliser and power costs.",
+            "good_for": [
+              "Explaining CNG and piped-gas price changes",
+              "Costing gas-based fertiliser and power",
+              "Comparing with imported LNG prices"
+            ],
             "datasets": [
               "domestic_gas_price"
             ]
@@ -110,7 +152,13 @@
             "frequency": "Monthly",
             "format": "Web tables + Excel historical reports",
             "access": "free",
-            "status": "next"
+            "status": "next",
+            "why": "Shows how much gas India produces, how much it imports as LNG, and which sectors use it.",
+            "good_for": [
+              "Gas use by sector: fertiliser, power, city gas, refineries",
+              "Domestic production against LNG imports",
+              "How dependent India is on imported gas"
+            ]
           },
           {
             "name": "Indian Gas Exchange (IGX)",
@@ -120,7 +168,13 @@
             "frequency": "Daily / monthly market updates",
             "format": "Web + PDF press releases",
             "access": "free",
-            "status": "next"
+            "status": "next",
+            "why": "India's gas exchange, where gas trades at market prices rather than government-set ones. Its GIXI index is the closest thing to an Indian market price for gas.",
+            "good_for": [
+              "Market gas prices in India",
+              "Traded prices against the government-set price",
+              "Trading volumes as a sign of how deep the market is"
+            ]
           },
           {
             "name": "Petroleum & Natural Gas Regulatory Board",
@@ -130,7 +184,13 @@
             "frequency": "Periodic",
             "format": "Web + PDF",
             "access": "free",
-            "status": "reference"
+            "status": "reference",
+            "why": "The regulator for pipelines and city gas. The place to see how far gas infrastructure reaches across India.",
+            "good_for": [
+              "City gas areas and the companies serving them",
+              "Counts of CNG stations and PNG connections",
+              "Pipeline network and tariffs"
+            ]
           }
         ]
       },
@@ -147,7 +207,13 @@
             "frequency": "Monthly",
             "format": "PDF",
             "access": "free",
-            "status": "next"
+            "status": "next",
+            "why": "Official monthly output of plastics and other petrochemicals made in India. Paired with trade data, it shows how much of India's polymer demand is met at home.",
+            "good_for": [
+              "Monthly PE, PP and PVC production",
+              "Estimating demand: production plus imports minus exports",
+              "Spotting new plants starting up"
+            ]
           },
           {
             "name": "Chemical & Petrochemical Statistics at a Glance",
@@ -157,7 +223,13 @@
             "frequency": "Annual",
             "format": "PDF + Excel",
             "access": "free",
-            "status": "next"
+            "status": "next",
+            "why": "The department's yearly summary. It adds capacity and utilisation, which the monthly data doesn't give.",
+            "good_for": [
+              "Installed capacity and how much of it is used",
+              "Consumption trends over about eight years",
+              "Import dependence by product"
+            ]
           },
           {
             "name": "Open Government Data - DCPC datasets",
@@ -167,7 +239,12 @@
             "frequency": "Annual",
             "format": "CSV / API",
             "access": "free",
-            "status": "reference"
+            "status": "reference",
+            "why": "The same official production figures as downloadable CSV files, so you don't have to copy numbers out of PDFs.",
+            "good_for": [
+              "Loading petrochemical production straight into Excel or Python",
+              "Totals by group: polymers, synthetic fibres, intermediates"
+            ]
           }
         ]
       },
@@ -185,6 +262,12 @@
             "format": "Web query + download",
             "access": "free",
             "status": "in_hub",
+            "why": "The free official trade database. Any product with an HS code can be looked up by month, quantity, value and partner country.",
+            "good_for": [
+              "Polymer, crude and LNG import volumes",
+              "Average import price per tonne",
+              "Which countries India buys from and sells to"
+            ],
             "datasets": [
               "polymer_trade"
             ]
@@ -197,7 +280,12 @@
             "frequency": "Monthly",
             "format": "Web + data products",
             "access": "partly paid",
-            "status": "reference"
+            "status": "reference",
+            "why": "The official source behind TradeStat, with more detail, such as data by port. Some detailed tables are paid.",
+            "good_for": [
+              "Imports and exports by port",
+              "Detail beyond what TradeStat shows"
+            ]
           },
           {
             "name": "UN Comtrade",
@@ -207,7 +295,13 @@
             "frequency": "Monthly / annual",
             "format": "Web + API",
             "access": "free (registration)",
-            "status": "reference"
+            "status": "reference",
+            "why": "Puts India's trade next to every other country's, using the same product codes.",
+            "good_for": [
+              "Comparing India's polymer imports with other Asian markets",
+              "Finding who else supplies a product worldwide",
+              "Trade between other countries that affects India"
+            ]
           }
         ]
       },
@@ -224,7 +318,12 @@
             "frequency": "Monthly",
             "format": "PDF + Excel",
             "access": "free",
-            "status": "next"
+            "status": "next",
+            "why": "A fast monthly index, released before most other output data. Crude oil, natural gas and refinery products are three of its eight industries.",
+            "good_for": [
+              "A quick read on monthly production growth",
+              "Comparing oil and gas with coal, steel, cement and power"
+            ]
           },
           {
             "name": "Wholesale Price Index (WPI)",
@@ -234,7 +333,13 @@
             "frequency": "Monthly",
             "format": "Excel",
             "access": "free",
-            "status": "next"
+            "status": "next",
+            "why": "Tracks wholesale prices in rupees, so it shows how oil and chemical costs move inside India once the exchange rate is included.",
+            "good_for": [
+              "Rupee price trends for fuels and petrochemicals",
+              "Comparing domestic and world price moves",
+              "Adjusting contracts for inflation"
+            ]
           },
           {
             "name": "Energy Statistics India",
@@ -244,7 +349,12 @@
             "frequency": "Annual",
             "format": "PDF + Excel",
             "access": "free",
-            "status": "reference"
+            "status": "reference",
+            "why": "The official yearly energy balance: every source of energy, from coal to renewables, in one consistent table. Shows how big oil and gas are in India's energy mix.",
+            "good_for": [
+              "Share of oil and gas in total energy use",
+              "Long-term energy use by sector"
+            ]
           },
           {
             "name": "RBI Database on Indian Economy (DBIE)",
@@ -254,7 +364,13 @@
             "frequency": "Daily / monthly",
             "format": "Web + Excel",
             "access": "free",
-            "status": "next"
+            "status": "next",
+            "why": "Most oil and gas prices are quoted in US dollars. The rupee exchange rate turns them into what India actually pays.",
+            "good_for": [
+              "Converting $/bbl crude prices into rupees",
+              "Inflation context for fuel prices",
+              "Economic indicators alongside energy data"
+            ]
           },
           {
             "name": "Open Government Data Platform",
@@ -264,7 +380,12 @@
             "frequency": "Varies",
             "format": "CSV / API",
             "access": "free",
-            "status": "reference"
+            "status": "reference",
+            "why": "The government's central catalogue of open datasets, many with CSV downloads and an API.",
+            "good_for": [
+              "Finding state-level or older tables",
+              "Automated downloads through the API"
+            ]
           }
         ]
       },
@@ -282,6 +403,12 @@
             "format": "Excel",
             "access": "free",
             "status": "in_hub",
+            "why": "The longest free monthly record of world commodity prices. It shows the global prices that India's own prices follow.",
+            "good_for": [
+              "Brent, Dubai and WTI back to 1960",
+              "World gas and LNG prices",
+              "Fertiliser and coal prices for related industries"
+            ],
             "datasets": [
               "global_crude_benchmarks",
               "global_gas_benchmarks"
@@ -295,7 +422,13 @@
             "frequency": "Daily / monthly",
             "format": "Web + Excel + API",
             "access": "free",
-            "status": "reference"
+            "status": "reference",
+            "why": "The US energy agency publishes daily benchmark prices and clear explanations of how oil markets work.",
+            "good_for": [
+              "Daily Brent and WTI prices",
+              "Country energy profiles, including India",
+              "Short-term oil market forecasts"
+            ]
           },
           {
             "name": "Statistical Review of World Energy",
@@ -305,7 +438,13 @@
             "frequency": "Annual",
             "format": "Excel",
             "access": "free",
-            "status": "reference"
+            "status": "reference",
+            "why": "The standard yearly reference for comparing countries' energy production and use, widely used in reports and teaching.",
+            "good_for": [
+              "India's oil demand compared with China, the US and others",
+              "World refining capacity and trade flows",
+              "Long yearly series for many countries"
+            ]
           },
           {
             "name": "OPEC Annual Statistical Bulletin",
@@ -315,7 +454,13 @@
             "frequency": "Annual",
             "format": "Web + Excel",
             "access": "free",
-            "status": "reference"
+            "status": "reference",
+            "why": "Detailed yearly figures from the producers that supply most of India's crude.",
+            "good_for": [
+              "Reserves and production of India's main suppliers",
+              "Where OPEC countries export their crude",
+              "Prices of individual crude grades"
+            ]
           }
         ]
       },
@@ -332,7 +477,12 @@
             "frequency": "Varies",
             "format": "Web + download",
             "access": "free",
-            "status": "reference"
+            "status": "reference",
+            "why": "NITI Aayog's dashboard puts power, energy and climate data together, so oil and gas can be seen alongside electricity and emissions.",
+            "good_for": [
+              "Energy and emissions trends since 2005",
+              "State-level power and distribution company data"
+            ]
           },
           {
             "name": "Ember - India electricity data",
@@ -342,7 +492,12 @@
             "frequency": "Monthly",
             "format": "Web + CSV (CC BY 4.0)",
             "access": "free",
-            "status": "reference"
+            "status": "reference",
+            "why": "Clear, frequently updated data on how India makes its electricity. Useful context as electricity starts to compete with oil, for example in transport.",
+            "good_for": [
+              "Coal against renewables in power generation",
+              "State-level generation and emissions"
+            ]
           },
           {
             "name": "Central Electricity Authority (CEA)",
@@ -352,7 +507,13 @@
             "frequency": "Monthly",
             "format": "PDF + Excel",
             "access": "free",
-            "status": "reference"
+            "status": "reference",
+            "why": "The official source for India's power sector. Gas-fired power plants and the fuel they burn show up here.",
+            "good_for": [
+              "Gas-based power capacity and generation",
+              "Fuel use in power stations",
+              "Power plant performance"
+            ]
           }
         ]
       }
@@ -779,7 +940,7 @@
         "These are rules of thumb. Densities vary by grade and temperature."
       ]
     },
-    "generated_at": "2026-12-17 16:28 UTC",
+    "generated_at": "2026-12-17 16:33 UTC",
     "is_sample": false
   },
   "datasets": [
