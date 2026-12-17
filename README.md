@@ -30,6 +30,7 @@ Every page shows an orange banner while the site is built from sample data.
 | Refinery crude processing | [PPAC page](https://ppac.gov.in/production/crude-processing), **Download Historical Report** | `data/raw/crude_processing/` |
 | Product production | [PPAC page](https://ppac.gov.in/production/petroleum-products), **Download Historical Report** | `data/raw/petroleum_production/` |
 | Domestic gas price | Read the monthly notification on the [PPAC gas price page](https://ppac.gov.in/natural-gas/gas-price) and add rows | `data/manual/domestic_gas_price.csv` |
+| Global crude and gas benchmarks | Nothing: the monthly update downloads the World Bank Pink Sheet file itself. If that fails, download **Monthly prices** from the [World Bank page](https://www.worldbank.org/en/research/commodity-markets) and save it as `CMO-Historical-Data-Monthly.xlsx` | `data/raw/world_bank/` |
 | Polymer trade | Look up HS 3901 (PE), 3902 (PP), 3904 (PVC) monthly imports and exports on [TradeStat](https://tradestat.commerce.gov.in/) and add rows | `data/manual/polymer_trade.csv` |
 
 **Keep PPAC's original file names.** They start with an upload timestamp
@@ -115,6 +116,7 @@ pipeline/parsers.py       source files → month, series, value
 pipeline/run.py           runs parsers, quality checks, writes site/data/
 pipeline/sample.py        invented sample inputs (for the prototype and tests)
 pipeline/fetch_ppac.py    optional automatic PPAC downloader
+pipeline/fetch_worldbank.py  automatic World Bank Pink Sheet download
 data/raw/<dataset>/       drop downloaded source files here
 data/manual/              hand-maintained CSVs
 site/                     the website (HTML, CSS, JS; Chart.js from a CDN)

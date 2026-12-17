@@ -43,6 +43,10 @@ jobs:
           python -m playwright install --with-deps chromium
           python -m pipeline.fetch_ppac
 
+      - name: Download World Bank prices
+        continue-on-error: true          # if the World Bank site is unreachable, the saved file is used
+        run: python -m pipeline.fetch_worldbank
+
       - name: Build data
         id: build
         # Real data only. If nothing can be built, the run fails and GitHub emails you,

@@ -230,9 +230,49 @@ def parse_polymer_trade_csv(path: Path, cfg: dict) -> pd.DataFrame:
     return out
 
 
+WB_MONTH = re.compile(r"^(\d{4})M(\d{2})$")
+
+
+def parse_worldbank_monthly(raw_dir: Path, cfg: dict) -> pd.DataFrame:
+    """Parse the World Bank Pink Sheet ('CMO-Historical-Data-Monthly.xlsx').
+
+    Sheet 'Monthly Prices': a header row with series names (e.g. 'Crude oil, Brent'),
+    then a units row, then one row per month labelled like '2026M11'. Missing values
+    are shown as '…'. cfg['columns'] maps the World Bank names to the names we show.
+    """
+    files = sorted(raw_dir.glob("*.xlsx"), key=file_order)
+    if not files:
+        raise ParseError(f"No World Bank .xlsx file in {raw_dir}")
+    grid = pd.read_excel(files[-1], sheet_name="Monthly Prices", header=None, dtype=object)
+    wanted = cfg["columns"]
+    header_row = next((r for r in range(min(len(grid), 20))
+                       if any(clean_label(v) in wanted for v in grid.iloc[r] if pd.notna(v))), None)
+    if header_row is None:
+        raise ParseError(f"None of {list(wanted)} found in the 'Monthly Prices' sheet")
+    cols = {c: wanted[clean_label(v)] for c, v in grid.iloc[header_row].items()
+            if pd.notna(v) and clean_label(v) in wanted}
+    missing = set(wanted.values()) - set(cols.values())
+    if missing:
+        raise ParseError(f"World Bank file is missing columns: {', '.join(sorted(missing))}")
+    records = []
+    for r in range(header_row + 1, len(grid)):
+        m = WB_MONTH.match(str(grid.iat[r, 0]).strip())
+        if not m:
+            continue
+        month = f"{m.group(1)}-{m.group(2)}"
+        for c, name in cols.items():
+            v = _to_number(grid.iat[r, grid.columns.get_loc(c)])
+            if v is not None:
+                records.append((month, name, v))
+    if not records:
+        raise ParseError("World Bank file has no monthly rows")
+    return pd.DataFrame(records, columns=STANDARD_COLUMNS)
+
+
 PARSERS = {
     # data_root is the folder holding raw/ and manual/ (data/ or sample_data/)
     "ppac_fy_table": lambda data_root, cfg: parse_ppac_fy_table(data_root / "raw" / cfg["id"], cfg),
     "manual_csv": lambda data_root, cfg: parse_manual_csv(data_root / cfg["file"], cfg),
     "polymer_trade_csv": lambda data_root, cfg: parse_polymer_trade_csv(data_root / cfg["file"], cfg),
+    "worldbank_monthly": lambda data_root, cfg: parse_worldbank_monthly(data_root / "raw" / cfg.get("raw_dir", cfg["id"]), cfg),
 }

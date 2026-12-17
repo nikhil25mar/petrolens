@@ -1,0 +1,2949 @@
+month,series,value,unit
+1960-01,Brent,1.6,$/bbl
+1960-02,Brent,1.6,$/bbl
+1960-03,Brent,1.6,$/bbl
+1960-04,Brent,1.6,$/bbl
+1960-05,Brent,1.6,$/bbl
+1960-06,Brent,1.6,$/bbl
+1960-07,Brent,1.6,$/bbl
+1960-08,Brent,1.6,$/bbl
+1960-09,Brent,1.6,$/bbl
+1960-10,Brent,1.6,$/bbl
+1960-11,Brent,1.6,$/bbl
+1960-12,Brent,1.6,$/bbl
+1961-01,Brent,1.6,$/bbl
+1961-02,Brent,1.6,$/bbl
+1961-03,Brent,1.6,$/bbl
+1961-04,Brent,1.6,$/bbl
+1961-05,Brent,1.6,$/bbl
+1961-06,Brent,1.6,$/bbl
+1961-07,Brent,1.6,$/bbl
+1961-08,Brent,1.6,$/bbl
+1961-09,Brent,1.6,$/bbl
+1961-10,Brent,1.6,$/bbl
+1961-11,Brent,1.6,$/bbl
+1961-12,Brent,1.6,$/bbl
+1962-01,Brent,1.5,$/bbl
+1962-02,Brent,1.5,$/bbl
+1962-03,Brent,1.5,$/bbl
+1962-04,Brent,1.5,$/bbl
+1962-05,Brent,1.5,$/bbl
+1962-06,Brent,1.5,$/bbl
+1962-07,Brent,1.5,$/bbl
+1962-08,Brent,1.5,$/bbl
+1962-09,Brent,1.5,$/bbl
+1962-10,Brent,1.5,$/bbl
+1962-11,Brent,1.5,$/bbl
+1962-12,Brent,1.5,$/bbl
+1963-01,Brent,1.5,$/bbl
+1963-02,Brent,1.5,$/bbl
+1963-03,Brent,1.5,$/bbl
+1963-04,Brent,1.5,$/bbl
+1963-05,Brent,1.5,$/bbl
+1963-06,Brent,1.5,$/bbl
+1963-07,Brent,1.5,$/bbl
+1963-08,Brent,1.5,$/bbl
+1963-09,Brent,1.5,$/bbl
+1963-10,Brent,1.5,$/bbl
+1963-11,Brent,1.5,$/bbl
+1963-12,Brent,1.5,$/bbl
+1964-01,Brent,1.5,$/bbl
+1964-02,Brent,1.5,$/bbl
+1964-03,Brent,1.5,$/bbl
+1964-04,Brent,1.5,$/bbl
+1964-05,Brent,1.5,$/bbl
+1964-06,Brent,1.5,$/bbl
+1964-07,Brent,1.5,$/bbl
+1964-08,Brent,1.5,$/bbl
+1964-09,Brent,1.5,$/bbl
+1964-10,Brent,1.5,$/bbl
+1964-11,Brent,1.5,$/bbl
+1964-12,Brent,1.5,$/bbl
+1965-01,Brent,1.4,$/bbl
+1965-02,Brent,1.4,$/bbl
+1965-03,Brent,1.4,$/bbl
+1965-04,Brent,1.4,$/bbl
+1965-05,Brent,1.4,$/bbl
+1965-06,Brent,1.4,$/bbl
+1965-07,Brent,1.4,$/bbl
+1965-08,Brent,1.4,$/bbl
+1965-09,Brent,1.4,$/bbl
+1965-10,Brent,1.4,$/bbl
+1965-11,Brent,1.4,$/bbl
+1965-12,Brent,1.4,$/bbl
+1966-01,Brent,1.4,$/bbl
+1966-02,Brent,1.4,$/bbl
+1966-03,Brent,1.4,$/bbl
+1966-04,Brent,1.4,$/bbl
+1966-05,Brent,1.4,$/bbl
+1966-06,Brent,1.4,$/bbl
+1966-07,Brent,1.4,$/bbl
+1966-08,Brent,1.4,$/bbl
+1966-09,Brent,1.4,$/bbl
+1966-10,Brent,1.4,$/bbl
+1966-11,Brent,1.4,$/bbl
+1966-12,Brent,1.4,$/bbl
+1967-01,Brent,1.3,$/bbl
+1967-02,Brent,1.3,$/bbl
+1967-03,Brent,1.3,$/bbl
+1967-04,Brent,1.3,$/bbl
+1967-05,Brent,1.3,$/bbl
+1967-06,Brent,1.3,$/bbl
+1967-07,Brent,1.3,$/bbl
+1967-08,Brent,1.3,$/bbl
+1967-09,Brent,1.3,$/bbl
+1967-10,Brent,1.3,$/bbl
+1967-11,Brent,1.3,$/bbl
+1967-12,Brent,1.3,$/bbl
+1968-01,Brent,1.3,$/bbl
+1968-02,Brent,1.3,$/bbl
+1968-03,Brent,1.3,$/bbl
+1968-04,Brent,1.3,$/bbl
+1968-05,Brent,1.3,$/bbl
+1968-06,Brent,1.3,$/bbl
+1968-07,Brent,1.3,$/bbl
+1968-08,Brent,1.3,$/bbl
+1968-09,Brent,1.3,$/bbl
+1968-10,Brent,1.3,$/bbl
+1968-11,Brent,1.3,$/bbl
+1968-12,Brent,1.3,$/bbl
+1969-01,Brent,1.3,$/bbl
+1969-02,Brent,1.3,$/bbl
+1969-03,Brent,1.3,$/bbl
+1969-04,Brent,1.3,$/bbl
+1969-05,Brent,1.3,$/bbl
+1969-06,Brent,1.3,$/bbl
+1969-07,Brent,1.3,$/bbl
+1969-08,Brent,1.3,$/bbl
+1969-09,Brent,1.3,$/bbl
+1969-10,Brent,1.3,$/bbl
+1969-11,Brent,1.3,$/bbl
+1969-12,Brent,1.3,$/bbl
+1970-01,Brent,1.2,$/bbl
+1970-02,Brent,1.2,$/bbl
+1970-03,Brent,1.2,$/bbl
+1970-04,Brent,1.2,$/bbl
+1970-05,Brent,1.2,$/bbl
+1970-06,Brent,1.2,$/bbl
+1970-07,Brent,1.2,$/bbl
+1970-08,Brent,1.2,$/bbl
+1970-09,Brent,1.2,$/bbl
+1970-10,Brent,1.2,$/bbl
+1970-11,Brent,1.2,$/bbl
+1970-12,Brent,1.2,$/bbl
+1971-01,Brent,1.6,$/bbl
+1971-02,Brent,1.6,$/bbl
+1971-03,Brent,1.6,$/bbl
+1971-04,Brent,1.6,$/bbl
+1971-05,Brent,1.6,$/bbl
+1971-06,Brent,1.6,$/bbl
+1971-07,Brent,1.7,$/bbl
+1971-08,Brent,1.7,$/bbl
+1971-09,Brent,1.7,$/bbl
+1971-10,Brent,1.7,$/bbl
+1971-11,Brent,1.7,$/bbl
+1971-12,Brent,1.7,$/bbl
+1972-01,Brent,1.8,$/bbl
+1972-02,Brent,1.8,$/bbl
+1972-03,Brent,1.8,$/bbl
+1972-04,Brent,1.8,$/bbl
+1972-05,Brent,1.8,$/bbl
+1972-06,Brent,1.8,$/bbl
+1972-07,Brent,1.9,$/bbl
+1972-08,Brent,1.9,$/bbl
+1972-09,Brent,1.9,$/bbl
+1972-10,Brent,1.9,$/bbl
+1972-11,Brent,1.9,$/bbl
+1972-12,Brent,1.9,$/bbl
+1973-01,Brent,2.1,$/bbl
+1973-02,Brent,2.1,$/bbl
+1973-03,Brent,2.1,$/bbl
+1973-04,Brent,2.4,$/bbl
+1973-05,Brent,2.4,$/bbl
+1973-06,Brent,2.4,$/bbl
+1973-07,Brent,2.7,$/bbl
+1973-08,Brent,2.7,$/bbl
+1973-09,Brent,2.7,$/bbl
+1973-10,Brent,4.1,$/bbl
+1973-11,Brent,4.1,$/bbl
+1973-12,Brent,4.1,$/bbl
+1974-01,Brent,13.0,$/bbl
+1974-02,Brent,13.0,$/bbl
+1974-03,Brent,13.0,$/bbl
+1974-04,Brent,10.6,$/bbl
+1974-05,Brent,10.6,$/bbl
+1974-06,Brent,10.6,$/bbl
+1974-07,Brent,10.0,$/bbl
+1974-08,Brent,10.0,$/bbl
+1974-09,Brent,10.0,$/bbl
+1974-10,Brent,10.3,$/bbl
+1974-11,Brent,10.3,$/bbl
+1974-12,Brent,10.3,$/bbl
+1975-01,Brent,10.4,$/bbl
+1975-02,Brent,10.4,$/bbl
+1975-03,Brent,10.4,$/bbl
+1975-04,Brent,10.4,$/bbl
+1975-05,Brent,10.4,$/bbl
+1975-06,Brent,10.4,$/bbl
+1975-07,Brent,10.4,$/bbl
+1975-08,Brent,10.4,$/bbl
+1975-09,Brent,10.4,$/bbl
+1975-10,Brent,10.5,$/bbl
+1975-11,Brent,10.5,$/bbl
+1975-12,Brent,10.5,$/bbl
+1976-01,Brent,11.5,$/bbl
+1976-02,Brent,11.5,$/bbl
+1976-03,Brent,11.5,$/bbl
+1976-04,Brent,11.5,$/bbl
+1976-05,Brent,11.5,$/bbl
+1976-06,Brent,11.5,$/bbl
+1976-07,Brent,11.6,$/bbl
+1976-08,Brent,11.6,$/bbl
+1976-09,Brent,11.6,$/bbl
+1976-10,Brent,11.9,$/bbl
+1976-11,Brent,11.9,$/bbl
+1976-12,Brent,11.9,$/bbl
+1977-01,Brent,12.5,$/bbl
+1977-02,Brent,12.5,$/bbl
+1977-03,Brent,12.5,$/bbl
+1977-04,Brent,12.4,$/bbl
+1977-05,Brent,12.4,$/bbl
+1977-06,Brent,12.4,$/bbl
+1977-07,Brent,12.6,$/bbl
+1977-08,Brent,12.6,$/bbl
+1977-09,Brent,12.6,$/bbl
+1977-10,Brent,12.7,$/bbl
+1977-11,Brent,12.7,$/bbl
+1977-12,Brent,12.7,$/bbl
+1978-01,Brent,12.7,$/bbl
+1978-02,Brent,12.7,$/bbl
+1978-03,Brent,12.7,$/bbl
+1978-04,Brent,12.7,$/bbl
+1978-05,Brent,12.7,$/bbl
+1978-06,Brent,12.7,$/bbl
+1978-07,Brent,12.8,$/bbl
+1978-08,Brent,12.8,$/bbl
+1978-09,Brent,12.8,$/bbl
+1978-10,Brent,12.9,$/bbl
+1978-11,Brent,13.2,$/bbl
+1978-12,Brent,14.5,$/bbl
+1979-01,Brent,19.0,$/bbl
+1979-02,Brent,22.0,$/bbl
+1979-03,Brent,23.3,$/bbl
+1979-04,Brent,23.6,$/bbl
+1979-05,Brent,32.8,$/bbl
+1979-06,Brent,36.5,$/bbl
+1979-07,Brent,35.0,$/bbl
+1979-08,Brent,35.8,$/bbl
+1979-09,Brent,36.5,$/bbl
+1979-10,Brent,38.5,$/bbl
+1979-11,Brent,42.0,$/bbl
+1979-12,Brent,40.5,$/bbl
+1980-01,Brent,40.0,$/bbl
+1980-02,Brent,38.5,$/bbl
+1980-03,Brent,38.3,$/bbl
+1980-04,Brent,38.2,$/bbl
+1980-05,Brent,38.5,$/bbl
+1980-06,Brent,38.0,$/bbl
+1980-07,Brent,37.4,$/bbl
+1980-08,Brent,33.6,$/bbl
+1980-09,Brent,33.4,$/bbl
+1980-10,Brent,37.9,$/bbl
+1980-11,Brent,40.8,$/bbl
+1980-12,Brent,40.2,$/bbl
+1981-01,Brent,40.3,$/bbl
+1981-02,Brent,38.7,$/bbl
+1981-03,Brent,38.3,$/bbl
+1981-04,Brent,37.2,$/bbl
+1981-05,Brent,35.2,$/bbl
+1981-06,Brent,33.3,$/bbl
+1981-07,Brent,35.1,$/bbl
+1981-08,Brent,35.8,$/bbl
+1981-09,Brent,35.9,$/bbl
+1981-10,Brent,36.5,$/bbl
+1981-11,Brent,37.1,$/bbl
+1981-12,Brent,36.7,$/bbl
+1982-01,Brent,35.8,$/bbl
+1982-02,Brent,31.6,$/bbl
+1982-03,Brent,29.3,$/bbl
+1982-04,Brent,33.1,$/bbl
+1982-05,Brent,35.2,$/bbl
+1982-06,Brent,34.6,$/bbl
+1982-07,Brent,33.7,$/bbl
+1982-08,Brent,32.8,$/bbl
+1982-09,Brent,34.3,$/bbl
+1982-10,Brent,35.0,$/bbl
+1982-11,Brent,33.8,$/bbl
+1982-12,Brent,31.8,$/bbl
+1983-01,Brent,30.9,$/bbl
+1983-02,Brent,29.1,$/bbl
+1983-03,Brent,28.2,$/bbl
+1983-04,Brent,29.8,$/bbl
+1983-05,Brent,29.6,$/bbl
+1983-06,Brent,30.2,$/bbl
+1983-07,Brent,30.8,$/bbl
+1983-08,Brent,31.1,$/bbl
+1983-09,Brent,30.4,$/bbl
+1983-10,Brent,29.9,$/bbl
+1983-11,Brent,29.2,$/bbl
+1983-12,Brent,29.0,$/bbl
+1984-01,Brent,29.6,$/bbl
+1984-02,Brent,29.9,$/bbl
+1984-03,Brent,30.1,$/bbl
+1984-04,Brent,30.1,$/bbl
+1984-05,Brent,29.9,$/bbl
+1984-06,Brent,29.2,$/bbl
+1984-07,Brent,27.9,$/bbl
+1984-08,Brent,28.1,$/bbl
+1984-09,Brent,28.4,$/bbl
+1984-10,Brent,27.8,$/bbl
+1984-11,Brent,27.7,$/bbl
+1984-12,Brent,27.0,$/bbl
+1985-01,Brent,27.0,$/bbl
+1985-02,Brent,28.2,$/bbl
+1985-03,Brent,28.1,$/bbl
+1985-04,Brent,27.9,$/bbl
+1985-05,Brent,26.7,$/bbl
+1985-06,Brent,26.5,$/bbl
+1985-07,Brent,26.6,$/bbl
+1985-08,Brent,27.2,$/bbl
+1985-09,Brent,27.2,$/bbl
+1985-10,Brent,27.9,$/bbl
+1985-11,Brent,29.1,$/bbl
+1985-12,Brent,25.9,$/bbl
+1986-01,Brent,25.8,$/bbl
+1986-02,Brent,17.6,$/bbl
+1986-03,Brent,13.9,$/bbl
+1986-04,Brent,12.5,$/bbl
+1986-05,Brent,14.2,$/bbl
+1986-06,Brent,11.9,$/bbl
+1986-07,Brent,9.5,$/bbl
+1986-08,Brent,13.7,$/bbl
+1986-09,Brent,14.2,$/bbl
+1986-10,Brent,13.8,$/bbl
+1986-11,Brent,14.6,$/bbl
+1986-12,Brent,15.9,$/bbl
+1987-01,Brent,18.4,$/bbl
+1987-02,Brent,17.3,$/bbl
+1987-03,Brent,17.9,$/bbl
+1987-04,Brent,18.1,$/bbl
+1987-05,Brent,18.8,$/bbl
+1987-06,Brent,18.9,$/bbl
+1987-07,Brent,19.8,$/bbl
+1987-08,Brent,19.0,$/bbl
+1987-09,Brent,18.4,$/bbl
+1987-10,Brent,18.8,$/bbl
+1987-11,Brent,17.8,$/bbl
+1987-12,Brent,17.1,$/bbl
+1988-01,Brent,16.9,$/bbl
+1988-02,Brent,15.8,$/bbl
+1988-03,Brent,14.8,$/bbl
+1988-04,Brent,16.6,$/bbl
+1988-05,Brent,16.4,$/bbl
+1988-06,Brent,15.6,$/bbl
+1988-07,Brent,14.9,$/bbl
+1988-08,Brent,15.0,$/bbl
+1988-09,Brent,13.3,$/bbl
+1988-10,Brent,12.5,$/bbl
+1988-11,Brent,13.0,$/bbl
+1988-12,Brent,15.2,$/bbl
+1989-01,Brent,17.0,$/bbl
+1989-02,Brent,16.7,$/bbl
+1989-03,Brent,18.7,$/bbl
+1989-04,Brent,19.8,$/bbl
+1989-05,Brent,18.4,$/bbl
+1989-06,Brent,17.5,$/bbl
+1989-07,Brent,17.8,$/bbl
+1989-08,Brent,17.1,$/bbl
+1989-09,Brent,17.8,$/bbl
+1989-10,Brent,19.0,$/bbl
+1989-11,Brent,19.2,$/bbl
+1989-12,Brent,19.9,$/bbl
+1990-01,Brent,21.0,$/bbl
+1990-02,Brent,19.9,$/bbl
+1990-03,Brent,18.5,$/bbl
+1990-04,Brent,16.8,$/bbl
+1990-05,Brent,16.7,$/bbl
+1990-06,Brent,15.7,$/bbl
+1990-07,Brent,17.6,$/bbl
+1990-08,Brent,27.1,$/bbl
+1990-09,Brent,34.1,$/bbl
+1990-10,Brent,36.1,$/bbl
+1990-11,Brent,33.0,$/bbl
+1990-12,Brent,28.0,$/bbl
+1991-01,Brent,23.7,$/bbl
+1991-02,Brent,19.4,$/bbl
+1991-03,Brent,19.5,$/bbl
+1991-04,Brent,19.3,$/bbl
+1991-05,Brent,19.3,$/bbl
+1991-06,Brent,18.2,$/bbl
+1991-07,Brent,19.5,$/bbl
+1991-08,Brent,19.8,$/bbl
+1991-09,Brent,20.5,$/bbl
+1991-10,Brent,22.2,$/bbl
+1991-11,Brent,21.3,$/bbl
+1991-12,Brent,18.4,$/bbl
+1992-01,Brent,18.2,$/bbl
+1992-02,Brent,18.1,$/bbl
+1992-03,Brent,17.6,$/bbl
+1992-04,Brent,19.0,$/bbl
+1992-05,Brent,19.9,$/bbl
+1992-06,Brent,21.2,$/bbl
+1992-07,Brent,20.3,$/bbl
+1992-08,Brent,19.8,$/bbl
+1992-09,Brent,20.3,$/bbl
+1992-10,Brent,20.3,$/bbl
+1992-11,Brent,19.2,$/bbl
+1992-12,Brent,18.2,$/bbl
+1993-01,Brent,17.4,$/bbl
+1993-02,Brent,18.5,$/bbl
+1993-03,Brent,18.8,$/bbl
+1993-04,Brent,18.7,$/bbl
+1993-05,Brent,18.5,$/bbl
+1993-06,Brent,17.7,$/bbl
+1993-07,Brent,16.8,$/bbl
+1993-08,Brent,16.7,$/bbl
+1993-09,Brent,16.0,$/bbl
+1993-10,Brent,16.6,$/bbl
+1993-11,Brent,15.2,$/bbl
+1993-12,Brent,13.6,$/bbl
+1994-01,Brent,14.3,$/bbl
+1994-02,Brent,13.8,$/bbl
+1994-03,Brent,14.0,$/bbl
+1994-04,Brent,15.2,$/bbl
+1994-05,Brent,16.2,$/bbl
+1994-06,Brent,16.8,$/bbl
+1994-07,Brent,17.6,$/bbl
+1994-08,Brent,16.8,$/bbl
+1994-09,Brent,15.9,$/bbl
+1994-10,Brent,16.4,$/bbl
+1994-11,Brent,17.2,$/bbl
+1994-12,Brent,16.0,$/bbl
+1995-01,Brent,16.6,$/bbl
+1995-02,Brent,17.1,$/bbl
+1995-03,Brent,17.0,$/bbl
+1995-04,Brent,18.7,$/bbl
+1995-05,Brent,18.4,$/bbl
+1995-06,Brent,17.4,$/bbl
+1995-07,Brent,15.9,$/bbl
+1995-08,Brent,16.1,$/bbl
+1995-09,Brent,16.8,$/bbl
+1995-10,Brent,16.1,$/bbl
+1995-11,Brent,16.9,$/bbl
+1995-12,Brent,18.0,$/bbl
+1996-01,Brent,17.9,$/bbl
+1996-02,Brent,18.0,$/bbl
+1996-03,Brent,20.0,$/bbl
+1996-04,Brent,21.0,$/bbl
+1996-05,Brent,19.1,$/bbl
+1996-06,Brent,18.3,$/bbl
+1996-07,Brent,19.6,$/bbl
+1996-08,Brent,20.6,$/bbl
+1996-09,Brent,22.6,$/bbl
+1996-10,Brent,24.2,$/bbl
+1996-11,Brent,22.6,$/bbl
+1996-12,Brent,23.9,$/bbl
+1997-01,Brent,23.5,$/bbl
+1997-02,Brent,20.8,$/bbl
+1997-03,Brent,19.2,$/bbl
+1997-04,Brent,17.5,$/bbl
+1997-05,Brent,19.1,$/bbl
+1997-06,Brent,17.6,$/bbl
+1997-07,Brent,18.4,$/bbl
+1997-08,Brent,18.7,$/bbl
+1997-09,Brent,18.5,$/bbl
+1997-10,Brent,19.9,$/bbl
+1997-11,Brent,19.0,$/bbl
+1997-12,Brent,17.0,$/bbl
+1998-01,Brent,15.1,$/bbl
+1998-02,Brent,14.1,$/bbl
+1998-03,Brent,13.1,$/bbl
+1998-04,Brent,13.4,$/bbl
+1998-05,Brent,14.4,$/bbl
+1998-06,Brent,12.1,$/bbl
+1998-07,Brent,12.0,$/bbl
+1998-08,Brent,11.9,$/bbl
+1998-09,Brent,13.4,$/bbl
+1998-10,Brent,12.6,$/bbl
+1998-11,Brent,10.9,$/bbl
+1998-12,Brent,9.8,$/bbl
+1999-01,Brent,11.1,$/bbl
+1999-02,Brent,10.2,$/bbl
+1999-03,Brent,12.5,$/bbl
+1999-04,Brent,15.3,$/bbl
+1999-05,Brent,15.1,$/bbl
+1999-06,Brent,15.8,$/bbl
+1999-07,Brent,19.0,$/bbl
+1999-08,Brent,20.2,$/bbl
+1999-09,Brent,22.4,$/bbl
+1999-10,Brent,22.0,$/bbl
+1999-11,Brent,24.6,$/bbl
+1999-12,Brent,25.6,$/bbl
+2000-01,Brent,25.4,$/bbl
+2000-02,Brent,27.7,$/bbl
+2000-03,Brent,27.5,$/bbl
+2000-04,Brent,22.5,$/bbl
+2000-05,Brent,27.3,$/bbl
+2000-06,Brent,29.7,$/bbl
+2000-07,Brent,28.5,$/bbl
+2000-08,Brent,29.4,$/bbl
+2000-09,Brent,32.6,$/bbl
+2000-10,Brent,30.9,$/bbl
+2000-11,Brent,32.5,$/bbl
+2000-12,Brent,25.1,$/bbl
+2001-01,Brent,25.6,$/bbl
+2001-02,Brent,27.4,$/bbl
+2001-03,Brent,24.4,$/bbl
+2001-04,Brent,25.6,$/bbl
+2001-05,Brent,28.5,$/bbl
+2001-06,Brent,27.7,$/bbl
+2001-07,Brent,24.5,$/bbl
+2001-08,Brent,25.7,$/bbl
+2001-09,Brent,25.5,$/bbl
+2001-10,Brent,20.5,$/bbl
+2001-11,Brent,18.9,$/bbl
+2001-12,Brent,18.6,$/bbl
+2002-01,Brent,19.5,$/bbl
+2002-02,Brent,20.3,$/bbl
+2002-03,Brent,23.7,$/bbl
+2002-04,Brent,25.7,$/bbl
+2002-05,Brent,25.4,$/bbl
+2002-06,Brent,24.1,$/bbl
+2002-07,Brent,25.8,$/bbl
+2002-08,Brent,26.6,$/bbl
+2002-09,Brent,28.3,$/bbl
+2002-10,Brent,27.5,$/bbl
+2002-11,Brent,24.2,$/bbl
+2002-12,Brent,28.5,$/bbl
+2003-01,Brent,31.2,$/bbl
+2003-02,Brent,32.6,$/bbl
+2003-03,Brent,30.3,$/bbl
+2003-04,Brent,25.0,$/bbl
+2003-05,Brent,25.8,$/bbl
+2003-06,Brent,27.5,$/bbl
+2003-07,Brent,28.4,$/bbl
+2003-08,Brent,29.8,$/bbl
+2003-09,Brent,27.1,$/bbl
+2003-10,Brent,29.6,$/bbl
+2003-11,Brent,28.8,$/bbl
+2003-12,Brent,29.9,$/bbl
+2004-01,Brent,31.2,$/bbl
+2004-02,Brent,30.9,$/bbl
+2004-03,Brent,33.8,$/bbl
+2004-04,Brent,33.4,$/bbl
+2004-05,Brent,37.9,$/bbl
+2004-06,Brent,35.2,$/bbl
+2004-07,Brent,38.4,$/bbl
+2004-08,Brent,43.0,$/bbl
+2004-09,Brent,43.4,$/bbl
+2004-10,Brent,49.8,$/bbl
+2004-11,Brent,43.1,$/bbl
+2004-12,Brent,39.6,$/bbl
+2005-01,Brent,44.3,$/bbl
+2005-02,Brent,45.6,$/bbl
+2005-03,Brent,53.1,$/bbl
+2005-04,Brent,51.9,$/bbl
+2005-05,Brent,48.7,$/bbl
+2005-06,Brent,54.3,$/bbl
+2005-07,Brent,57.6,$/bbl
+2005-08,Brent,64.1,$/bbl
+2005-09,Brent,63.0,$/bbl
+2005-10,Brent,58.5,$/bbl
+2005-11,Brent,55.5,$/bbl
+2005-12,Brent,56.7,$/bbl
+2006-01,Brent,63.6,$/bbl
+2006-02,Brent,59.9,$/bbl
+2006-03,Brent,62.3,$/bbl
+2006-04,Brent,70.4,$/bbl
+2006-05,Brent,70.2,$/bbl
+2006-06,Brent,68.9,$/bbl
+2006-07,Brent,73.9,$/bbl
+2006-08,Brent,73.6,$/bbl
+2006-09,Brent,62.8,$/bbl
+2006-10,Brent,58.4,$/bbl
+2006-11,Brent,58.5,$/bbl
+2006-12,Brent,62.3,$/bbl
+2007-01,Brent,54.3,$/bbl
+2007-02,Brent,57.8,$/bbl
+2007-03,Brent,62.1,$/bbl
+2007-04,Brent,67.4,$/bbl
+2007-05,Brent,67.5,$/bbl
+2007-06,Brent,71.3,$/bbl
+2007-07,Brent,77.2,$/bbl
+2007-08,Brent,70.8,$/bbl
+2007-09,Brent,77.1,$/bbl
+2007-10,Brent,82.9,$/bbl
+2007-11,Brent,92.5,$/bbl
+2007-12,Brent,91.5,$/bbl
+2008-01,Brent,91.9,$/bbl
+2008-02,Brent,94.8,$/bbl
+2008-03,Brent,103.3,$/bbl
+2008-04,Brent,110.2,$/bbl
+2008-05,Brent,123.9,$/bbl
+2008-06,Brent,133.0,$/bbl
+2008-07,Brent,133.9,$/bbl
+2008-08,Brent,113.8,$/bbl
+2008-09,Brent,99.1,$/bbl
+2008-10,Brent,72.8,$/bbl
+2008-11,Brent,53.2,$/bbl
+2008-12,Brent,41.6,$/bbl
+2009-01,Brent,44.9,$/bbl
+2009-02,Brent,43.2,$/bbl
+2009-03,Brent,46.8,$/bbl
+2009-04,Brent,50.8,$/bbl
+2009-05,Brent,57.9,$/bbl
+2009-06,Brent,68.6,$/bbl
+2009-07,Brent,64.9,$/bbl
+2009-08,Brent,72.5,$/bbl
+2009-09,Brent,67.7,$/bbl
+2009-10,Brent,73.2,$/bbl
+2009-11,Brent,77.0,$/bbl
+2009-12,Brent,74.7,$/bbl
+2010-01,Brent,76.4,$/bbl
+2010-02,Brent,74.3,$/bbl
+2010-03,Brent,79.3,$/bbl
+2010-04,Brent,85.0,$/bbl
+2010-05,Brent,76.3,$/bbl
+2010-06,Brent,74.8,$/bbl
+2010-07,Brent,74.7,$/bbl
+2010-08,Brent,76.7,$/bbl
+2010-09,Brent,77.8,$/bbl
+2010-10,Brent,82.9,$/bbl
+2010-11,Brent,85.7,$/bbl
+2010-12,Brent,91.8,$/bbl
+2011-01,Brent,96.3,$/bbl
+2011-02,Brent,104.0,$/bbl
+2011-03,Brent,114.4,$/bbl
+2011-04,Brent,123.1,$/bbl
+2011-05,Brent,114.5,$/bbl
+2011-06,Brent,113.8,$/bbl
+2011-07,Brent,116.5,$/bbl
+2011-08,Brent,110.1,$/bbl
+2011-09,Brent,110.9,$/bbl
+2011-10,Brent,109.5,$/bbl
+2011-11,Brent,110.5,$/bbl
+2011-12,Brent,107.9,$/bbl
+2012-01,Brent,111.2,$/bbl
+2012-02,Brent,119.7,$/bbl
+2012-03,Brent,124.9,$/bbl
+2012-04,Brent,120.5,$/bbl
+2012-05,Brent,110.5,$/bbl
+2012-06,Brent,95.6,$/bbl
+2012-07,Brent,103.1,$/bbl
+2012-08,Brent,113.3,$/bbl
+2012-09,Brent,113.4,$/bbl
+2012-10,Brent,112.0,$/bbl
+2012-11,Brent,109.7,$/bbl
+2012-12,Brent,109.7,$/bbl
+2013-01,Brent,113.0,$/bbl
+2013-02,Brent,116.5,$/bbl
+2013-03,Brent,109.2,$/bbl
+2013-04,Brent,102.9,$/bbl
+2013-05,Brent,103.0,$/bbl
+2013-06,Brent,103.1,$/bbl
+2013-07,Brent,107.7,$/bbl
+2013-08,Brent,111.0,$/bbl
+2013-09,Brent,111.6,$/bbl
+2013-10,Brent,109.5,$/bbl
+2013-11,Brent,108.1,$/bbl
+2013-12,Brent,110.7,$/bbl
+2014-01,Brent,107.4,$/bbl
+2014-02,Brent,108.8,$/bbl
+2014-03,Brent,107.4,$/bbl
+2014-04,Brent,107.8,$/bbl
+2014-05,Brent,109.7,$/bbl
+2014-06,Brent,111.9,$/bbl
+2014-07,Brent,107.0,$/bbl
+2014-08,Brent,101.9,$/bbl
+2014-09,Brent,97.3,$/bbl
+2014-10,Brent,87.3,$/bbl
+2014-11,Brent,78.4,$/bbl
+2014-12,Brent,62.3,$/bbl
+2015-01,Brent,48.1,$/bbl
+2015-02,Brent,57.9,$/bbl
+2015-03,Brent,55.8,$/bbl
+2015-04,Brent,59.4,$/bbl
+2015-05,Brent,64.6,$/bbl
+2015-06,Brent,62.3,$/bbl
+2015-07,Brent,55.9,$/bbl
+2015-08,Brent,47.0,$/bbl
+2015-09,Brent,47.2,$/bbl
+2015-10,Brent,48.1,$/bbl
+2015-11,Brent,44.4,$/bbl
+2015-12,Brent,37.7,$/bbl
+2016-01,Brent,30.8,$/bbl
+2016-02,Brent,33.2,$/bbl
+2016-03,Brent,39.1,$/bbl
+2016-04,Brent,42.3,$/bbl
+2016-05,Brent,47.1,$/bbl
+2016-06,Brent,48.5,$/bbl
+2016-07,Brent,45.1,$/bbl
+2016-08,Brent,46.1,$/bbl
+2016-09,Brent,46.2,$/bbl
+2016-10,Brent,49.7,$/bbl
+2016-11,Brent,46.4,$/bbl
+2016-12,Brent,54.1,$/bbl
+2017-01,Brent,54.9,$/bbl
+2017-02,Brent,55.5,$/bbl
+2017-03,Brent,52.0,$/bbl
+2017-04,Brent,53.0,$/bbl
+2017-05,Brent,50.9,$/bbl
+2017-06,Brent,46.9,$/bbl
+2017-07,Brent,48.7,$/bbl
+2017-08,Brent,51.4,$/bbl
+2017-09,Brent,55.2,$/bbl
+2017-10,Brent,57.6,$/bbl
+2017-11,Brent,62.6,$/bbl
+2017-12,Brent,64.2,$/bbl
+2018-01,Brent,69.0,$/bbl
+2018-02,Brent,65.4,$/bbl
+2018-03,Brent,66.5,$/bbl
+2018-04,Brent,71.6,$/bbl
+2018-05,Brent,76.7,$/bbl
+2018-06,Brent,75.2,$/bbl
+2018-07,Brent,74.4,$/bbl
+2018-08,Brent,73.1,$/bbl
+2018-09,Brent,78.9,$/bbl
+2018-10,Brent,80.5,$/bbl
+2018-11,Brent,65.2,$/bbl
+2018-12,Brent,56.5,$/bbl
+2019-01,Brent,59.3,$/bbl
+2019-02,Brent,64.1,$/bbl
+2019-03,Brent,66.4,$/bbl
+2019-04,Brent,71.2,$/bbl
+2019-05,Brent,70.5,$/bbl
+2019-06,Brent,63.3,$/bbl
+2019-07,Brent,64.0,$/bbl
+2019-08,Brent,59.3,$/bbl
+2019-09,Brent,62.3,$/bbl
+2019-10,Brent,59.4,$/bbl
+2019-11,Brent,62.7,$/bbl
+2019-12,Brent,65.9,$/bbl
+2020-01,Brent,63.6,$/bbl
+2020-02,Brent,55.0,$/bbl
+2020-03,Brent,33.0,$/bbl
+2020-04,Brent,23.3,$/bbl
+2020-05,Brent,31.0,$/bbl
+2020-06,Brent,39.9,$/bbl
+2020-07,Brent,42.8,$/bbl
+2020-08,Brent,44.3,$/bbl
+2020-09,Brent,41.1,$/bbl
+2020-10,Brent,40.5,$/bbl
+2020-11,Brent,43.2,$/bbl
+2020-12,Brent,49.9,$/bbl
+2021-01,Brent,54.6,$/bbl
+2021-02,Brent,62.0,$/bbl
+2021-03,Brent,65.2,$/bbl
+2021-04,Brent,64.8,$/bbl
+2021-05,Brent,68.0,$/bbl
+2021-06,Brent,73.1,$/bbl
+2021-07,Brent,74.4,$/bbl
+2021-08,Brent,70.0,$/bbl
+2021-09,Brent,74.6,$/bbl
+2021-10,Brent,83.7,$/bbl
+2021-11,Brent,80.8,$/bbl
+2021-12,Brent,74.3,$/bbl
+2022-01,Brent,85.5,$/bbl
+2022-02,Brent,95.8,$/bbl
+2022-03,Brent,115.6,$/bbl
+2022-04,Brent,105.8,$/bbl
+2022-05,Brent,112.4,$/bbl
+2022-06,Brent,120.1,$/bbl
+2022-07,Brent,108.9,$/bbl
+2022-08,Brent,98.6,$/bbl
+2022-09,Brent,90.2,$/bbl
+2022-10,Brent,93.1,$/bbl
+2022-11,Brent,91.1,$/bbl
+2022-12,Brent,80.9,$/bbl
+2023-01,Brent,83.1,$/bbl
+2023-02,Brent,82.7,$/bbl
+2023-03,Brent,78.5,$/bbl
+2023-04,Brent,84.1,$/bbl
+2023-05,Brent,75.7,$/bbl
+2023-06,Brent,74.9,$/bbl
+2023-07,Brent,80.1,$/bbl
+2023-08,Brent,86.2,$/bbl
+2023-09,Brent,94.0,$/bbl
+2023-10,Brent,91.1,$/bbl
+2023-11,Brent,83.2,$/bbl
+2023-12,Brent,77.9,$/bbl
+2024-01,Brent,80.2,$/bbl
+2024-02,Brent,83.8,$/bbl
+2024-03,Brent,85.4,$/bbl
+2024-04,Brent,90.1,$/bbl
+2024-05,Brent,82.0,$/bbl
+2024-06,Brent,82.6,$/bbl
+2024-07,Brent,85.3,$/bbl
+2024-08,Brent,80.9,$/bbl
+2024-09,Brent,74.3,$/bbl
+2024-10,Brent,75.7,$/bbl
+2024-11,Brent,74.4,$/bbl
+2024-12,Brent,73.8,$/bbl
+2025-01,Brent,79.2,$/bbl
+2025-02,Brent,75.2,$/bbl
+2025-03,Brent,72.6,$/bbl
+2025-04,Brent,67.7,$/bbl
+2025-05,Brent,64.2,$/bbl
+2025-06,Brent,71.5,$/bbl
+2025-07,Brent,71.0,$/bbl
+2025-08,Brent,68.2,$/bbl
+2025-09,Brent,68.0,$/bbl
+2025-10,Brent,64.7,$/bbl
+2025-11,Brent,63.6,$/bbl
+2025-12,Brent,62.7,$/bbl
+2026-01,Brent,66.8,$/bbl
+2026-02,Brent,71.1,$/bbl
+2026-03,Brent,103.7,$/bbl
+2026-04,Brent,120.4,$/bbl
+2026-05,Brent,107.5,$/bbl
+2026-06,Brent,85.4,$/bbl
+2026-07,Brent,83.4,$/bbl
+2026-08,Brent,90.9,$/bbl
+2026-09,Brent,116.8,$/bbl
+2026-10,Brent,125.0,$/bbl
+2026-11,Brent,95.3,$/bbl
+1960-01,Dubai,1.6,$/bbl
+1960-02,Dubai,1.6,$/bbl
+1960-03,Dubai,1.6,$/bbl
+1960-04,Dubai,1.6,$/bbl
+1960-05,Dubai,1.6,$/bbl
+1960-06,Dubai,1.6,$/bbl
+1960-07,Dubai,1.6,$/bbl
+1960-08,Dubai,1.6,$/bbl
+1960-09,Dubai,1.6,$/bbl
+1960-10,Dubai,1.6,$/bbl
+1960-11,Dubai,1.6,$/bbl
+1960-12,Dubai,1.6,$/bbl
+1961-01,Dubai,1.6,$/bbl
+1961-02,Dubai,1.6,$/bbl
+1961-03,Dubai,1.6,$/bbl
+1961-04,Dubai,1.6,$/bbl
+1961-05,Dubai,1.6,$/bbl
+1961-06,Dubai,1.6,$/bbl
+1961-07,Dubai,1.6,$/bbl
+1961-08,Dubai,1.6,$/bbl
+1961-09,Dubai,1.6,$/bbl
+1961-10,Dubai,1.6,$/bbl
+1961-11,Dubai,1.6,$/bbl
+1961-12,Dubai,1.6,$/bbl
+1962-01,Dubai,1.5,$/bbl
+1962-02,Dubai,1.5,$/bbl
+1962-03,Dubai,1.5,$/bbl
+1962-04,Dubai,1.5,$/bbl
+1962-05,Dubai,1.5,$/bbl
+1962-06,Dubai,1.5,$/bbl
+1962-07,Dubai,1.5,$/bbl
+1962-08,Dubai,1.5,$/bbl
+1962-09,Dubai,1.5,$/bbl
+1962-10,Dubai,1.5,$/bbl
+1962-11,Dubai,1.5,$/bbl
+1962-12,Dubai,1.5,$/bbl
+1963-01,Dubai,1.5,$/bbl
+1963-02,Dubai,1.5,$/bbl
+1963-03,Dubai,1.5,$/bbl
+1963-04,Dubai,1.5,$/bbl
+1963-05,Dubai,1.5,$/bbl
+1963-06,Dubai,1.5,$/bbl
+1963-07,Dubai,1.5,$/bbl
+1963-08,Dubai,1.5,$/bbl
+1963-09,Dubai,1.5,$/bbl
+1963-10,Dubai,1.5,$/bbl
+1963-11,Dubai,1.5,$/bbl
+1963-12,Dubai,1.5,$/bbl
+1964-01,Dubai,1.5,$/bbl
+1964-02,Dubai,1.5,$/bbl
+1964-03,Dubai,1.5,$/bbl
+1964-04,Dubai,1.5,$/bbl
+1964-05,Dubai,1.5,$/bbl
+1964-06,Dubai,1.5,$/bbl
+1964-07,Dubai,1.5,$/bbl
+1964-08,Dubai,1.5,$/bbl
+1964-09,Dubai,1.5,$/bbl
+1964-10,Dubai,1.5,$/bbl
+1964-11,Dubai,1.5,$/bbl
+1964-12,Dubai,1.5,$/bbl
+1965-01,Dubai,1.4,$/bbl
+1965-02,Dubai,1.4,$/bbl
+1965-03,Dubai,1.4,$/bbl
+1965-04,Dubai,1.4,$/bbl
+1965-05,Dubai,1.4,$/bbl
+1965-06,Dubai,1.4,$/bbl
+1965-07,Dubai,1.4,$/bbl
+1965-08,Dubai,1.4,$/bbl
+1965-09,Dubai,1.4,$/bbl
+1965-10,Dubai,1.4,$/bbl
+1965-11,Dubai,1.4,$/bbl
+1965-12,Dubai,1.4,$/bbl
+1966-01,Dubai,1.4,$/bbl
+1966-02,Dubai,1.4,$/bbl
+1966-03,Dubai,1.4,$/bbl
+1966-04,Dubai,1.4,$/bbl
+1966-05,Dubai,1.4,$/bbl
+1966-06,Dubai,1.4,$/bbl
+1966-07,Dubai,1.4,$/bbl
+1966-08,Dubai,1.4,$/bbl
+1966-09,Dubai,1.4,$/bbl
+1966-10,Dubai,1.4,$/bbl
+1966-11,Dubai,1.4,$/bbl
+1966-12,Dubai,1.4,$/bbl
+1967-01,Dubai,1.3,$/bbl
+1967-02,Dubai,1.3,$/bbl
+1967-03,Dubai,1.3,$/bbl
+1967-04,Dubai,1.3,$/bbl
+1967-05,Dubai,1.3,$/bbl
+1967-06,Dubai,1.3,$/bbl
+1967-07,Dubai,1.3,$/bbl
+1967-08,Dubai,1.3,$/bbl
+1967-09,Dubai,1.3,$/bbl
+1967-10,Dubai,1.3,$/bbl
+1967-11,Dubai,1.3,$/bbl
+1967-12,Dubai,1.3,$/bbl
+1968-01,Dubai,1.3,$/bbl
+1968-02,Dubai,1.3,$/bbl
+1968-03,Dubai,1.3,$/bbl
+1968-04,Dubai,1.3,$/bbl
+1968-05,Dubai,1.3,$/bbl
+1968-06,Dubai,1.3,$/bbl
+1968-07,Dubai,1.3,$/bbl
+1968-08,Dubai,1.3,$/bbl
+1968-09,Dubai,1.3,$/bbl
+1968-10,Dubai,1.3,$/bbl
+1968-11,Dubai,1.3,$/bbl
+1968-12,Dubai,1.3,$/bbl
+1969-01,Dubai,1.3,$/bbl
+1969-02,Dubai,1.3,$/bbl
+1969-03,Dubai,1.3,$/bbl
+1969-04,Dubai,1.3,$/bbl
+1969-05,Dubai,1.3,$/bbl
+1969-06,Dubai,1.3,$/bbl
+1969-07,Dubai,1.3,$/bbl
+1969-08,Dubai,1.3,$/bbl
+1969-09,Dubai,1.3,$/bbl
+1969-10,Dubai,1.3,$/bbl
+1969-11,Dubai,1.3,$/bbl
+1969-12,Dubai,1.3,$/bbl
+1970-01,Dubai,1.2,$/bbl
+1970-02,Dubai,1.2,$/bbl
+1970-03,Dubai,1.2,$/bbl
+1970-04,Dubai,1.2,$/bbl
+1970-05,Dubai,1.2,$/bbl
+1970-06,Dubai,1.2,$/bbl
+1970-07,Dubai,1.2,$/bbl
+1970-08,Dubai,1.2,$/bbl
+1970-09,Dubai,1.2,$/bbl
+1970-10,Dubai,1.2,$/bbl
+1970-11,Dubai,1.2,$/bbl
+1970-12,Dubai,1.2,$/bbl
+1971-01,Dubai,1.6,$/bbl
+1971-02,Dubai,1.6,$/bbl
+1971-03,Dubai,1.6,$/bbl
+1971-04,Dubai,1.6,$/bbl
+1971-05,Dubai,1.6,$/bbl
+1971-06,Dubai,1.6,$/bbl
+1971-07,Dubai,1.7,$/bbl
+1971-08,Dubai,1.7,$/bbl
+1971-09,Dubai,1.7,$/bbl
+1971-10,Dubai,1.7,$/bbl
+1971-11,Dubai,1.7,$/bbl
+1971-12,Dubai,1.7,$/bbl
+1972-01,Dubai,1.8,$/bbl
+1972-02,Dubai,1.8,$/bbl
+1972-03,Dubai,1.8,$/bbl
+1972-04,Dubai,1.8,$/bbl
+1972-05,Dubai,1.8,$/bbl
+1972-06,Dubai,1.8,$/bbl
+1972-07,Dubai,1.9,$/bbl
+1972-08,Dubai,1.9,$/bbl
+1972-09,Dubai,1.9,$/bbl
+1972-10,Dubai,1.9,$/bbl
+1972-11,Dubai,1.9,$/bbl
+1972-12,Dubai,1.9,$/bbl
+1973-01,Dubai,2.1,$/bbl
+1973-02,Dubai,2.1,$/bbl
+1973-03,Dubai,2.1,$/bbl
+1973-04,Dubai,2.4,$/bbl
+1973-05,Dubai,2.4,$/bbl
+1973-06,Dubai,2.4,$/bbl
+1973-07,Dubai,2.7,$/bbl
+1973-08,Dubai,2.7,$/bbl
+1973-09,Dubai,2.7,$/bbl
+1973-10,Dubai,4.1,$/bbl
+1973-11,Dubai,4.1,$/bbl
+1973-12,Dubai,4.1,$/bbl
+1974-01,Dubai,13.0,$/bbl
+1974-02,Dubai,13.0,$/bbl
+1974-03,Dubai,13.0,$/bbl
+1974-04,Dubai,10.6,$/bbl
+1974-05,Dubai,10.6,$/bbl
+1974-06,Dubai,10.6,$/bbl
+1974-07,Dubai,10.0,$/bbl
+1974-08,Dubai,10.0,$/bbl
+1974-09,Dubai,10.0,$/bbl
+1974-10,Dubai,10.3,$/bbl
+1974-11,Dubai,10.3,$/bbl
+1974-12,Dubai,10.3,$/bbl
+1975-01,Dubai,10.4,$/bbl
+1975-02,Dubai,10.4,$/bbl
+1975-03,Dubai,10.4,$/bbl
+1975-04,Dubai,10.4,$/bbl
+1975-05,Dubai,10.4,$/bbl
+1975-06,Dubai,10.4,$/bbl
+1975-07,Dubai,10.4,$/bbl
+1975-08,Dubai,10.4,$/bbl
+1975-09,Dubai,10.4,$/bbl
+1975-10,Dubai,10.5,$/bbl
+1975-11,Dubai,10.5,$/bbl
+1975-12,Dubai,10.5,$/bbl
+1976-01,Dubai,11.5,$/bbl
+1976-02,Dubai,11.5,$/bbl
+1976-03,Dubai,11.5,$/bbl
+1976-04,Dubai,11.5,$/bbl
+1976-05,Dubai,11.5,$/bbl
+1976-06,Dubai,11.5,$/bbl
+1976-07,Dubai,11.6,$/bbl
+1976-08,Dubai,11.6,$/bbl
+1976-09,Dubai,11.6,$/bbl
+1976-10,Dubai,11.9,$/bbl
+1976-11,Dubai,11.9,$/bbl
+1976-12,Dubai,11.9,$/bbl
+1977-01,Dubai,12.5,$/bbl
+1977-02,Dubai,12.5,$/bbl
+1977-03,Dubai,12.5,$/bbl
+1977-04,Dubai,12.4,$/bbl
+1977-05,Dubai,12.4,$/bbl
+1977-06,Dubai,12.4,$/bbl
+1977-07,Dubai,12.6,$/bbl
+1977-08,Dubai,12.6,$/bbl
+1977-09,Dubai,12.6,$/bbl
+1977-10,Dubai,12.7,$/bbl
+1977-11,Dubai,12.7,$/bbl
+1977-12,Dubai,12.7,$/bbl
+1978-01,Dubai,12.7,$/bbl
+1978-02,Dubai,12.7,$/bbl
+1978-03,Dubai,12.7,$/bbl
+1978-04,Dubai,12.7,$/bbl
+1978-05,Dubai,12.7,$/bbl
+1978-06,Dubai,12.7,$/bbl
+1978-07,Dubai,12.8,$/bbl
+1978-08,Dubai,12.8,$/bbl
+1978-09,Dubai,12.8,$/bbl
+1978-10,Dubai,12.9,$/bbl
+1978-11,Dubai,13.2,$/bbl
+1978-12,Dubai,14.5,$/bbl
+1979-01,Dubai,15.9,$/bbl
+1979-02,Dubai,19.5,$/bbl
+1979-03,Dubai,20.8,$/bbl
+1979-04,Dubai,21.2,$/bbl
+1979-05,Dubai,34.3,$/bbl
+1979-06,Dubai,32.8,$/bbl
+1979-07,Dubai,32.0,$/bbl
+1979-08,Dubai,32.3,$/bbl
+1979-09,Dubai,34.5,$/bbl
+1979-10,Dubai,36.0,$/bbl
+1979-11,Dubai,39.5,$/bbl
+1979-12,Dubai,39.0,$/bbl
+1980-01,Dubai,38.0,$/bbl
+1980-02,Dubai,36.0,$/bbl
+1980-03,Dubai,35.8,$/bbl
+1980-04,Dubai,35.0,$/bbl
+1980-05,Dubai,35.6,$/bbl
+1980-06,Dubai,36.0,$/bbl
+1980-07,Dubai,33.3,$/bbl
+1980-08,Dubai,32.3,$/bbl
+1980-09,Dubai,32.3,$/bbl
+1980-10,Dubai,36.8,$/bbl
+1980-11,Dubai,39.8,$/bbl
+1980-12,Dubai,39.3,$/bbl
+1981-01,Dubai,39.3,$/bbl
+1981-02,Dubai,37.1,$/bbl
+1981-03,Dubai,36.8,$/bbl
+1981-04,Dubai,35.5,$/bbl
+1981-05,Dubai,33.4,$/bbl
+1981-06,Dubai,32.2,$/bbl
+1981-07,Dubai,32.0,$/bbl
+1981-08,Dubai,32.2,$/bbl
+1981-09,Dubai,32.1,$/bbl
+1981-10,Dubai,32.7,$/bbl
+1981-11,Dubai,34.2,$/bbl
+1981-12,Dubai,34.1,$/bbl
+1982-01,Dubai,34.0,$/bbl
+1982-02,Dubai,30.4,$/bbl
+1982-03,Dubai,28.6,$/bbl
+1982-04,Dubai,30.9,$/bbl
+1982-05,Dubai,33.3,$/bbl
+1982-06,Dubai,32.7,$/bbl
+1982-07,Dubai,31.7,$/bbl
+1982-08,Dubai,31.2,$/bbl
+1982-09,Dubai,33.0,$/bbl
+1982-10,Dubai,33.4,$/bbl
+1982-11,Dubai,31.8,$/bbl
+1982-12,Dubai,30.1,$/bbl
+1983-01,Dubai,30.0,$/bbl
+1983-02,Dubai,29.0,$/bbl
+1983-03,Dubai,28.1,$/bbl
+1983-04,Dubai,28.7,$/bbl
+1983-05,Dubai,28.5,$/bbl
+1983-06,Dubai,28.8,$/bbl
+1983-07,Dubai,29.0,$/bbl
+1983-08,Dubai,28.9,$/bbl
+1983-09,Dubai,28.6,$/bbl
+1983-10,Dubai,28.6,$/bbl
+1983-11,Dubai,28.3,$/bbl
+1983-12,Dubai,28.3,$/bbl
+1984-01,Dubai,27.7,$/bbl
+1984-02,Dubai,27.6,$/bbl
+1984-03,Dubai,27.8,$/bbl
+1984-04,Dubai,28.0,$/bbl
+1984-05,Dubai,28.0,$/bbl
+1984-06,Dubai,27.9,$/bbl
+1984-07,Dubai,27.3,$/bbl
+1984-08,Dubai,27.2,$/bbl
+1984-09,Dubai,27.4,$/bbl
+1984-10,Dubai,27.1,$/bbl
+1984-11,Dubai,27.1,$/bbl
+1984-12,Dubai,26.8,$/bbl
+1985-01,Dubai,27.3,$/bbl
+1985-02,Dubai,27.3,$/bbl
+1985-03,Dubai,27.2,$/bbl
+1985-04,Dubai,26.7,$/bbl
+1985-05,Dubai,25.7,$/bbl
+1985-06,Dubai,25.5,$/bbl
+1985-07,Dubai,25.7,$/bbl
+1985-08,Dubai,26.3,$/bbl
+1985-09,Dubai,26.2,$/bbl
+1985-10,Dubai,26.7,$/bbl
+1985-11,Dubai,26.9,$/bbl
+1985-12,Dubai,26.3,$/bbl
+1986-01,Dubai,25.4,$/bbl
+1986-02,Dubai,14.8,$/bbl
+1986-03,Dubai,11.5,$/bbl
+1986-04,Dubai,10.3,$/bbl
+1986-05,Dubai,11.5,$/bbl
+1986-06,Dubai,10.2,$/bbl
+1986-07,Dubai,7.9,$/bbl
+1986-08,Dubai,12.2,$/bbl
+1986-09,Dubai,13.1,$/bbl
+1986-10,Dubai,13.2,$/bbl
+1986-11,Dubai,13.6,$/bbl
+1986-12,Dubai,14.9,$/bbl
+1987-01,Dubai,17.2,$/bbl
+1987-02,Dubai,16.7,$/bbl
+1987-03,Dubai,16.9,$/bbl
+1987-04,Dubai,17.0,$/bbl
+1987-05,Dubai,17.1,$/bbl
+1987-06,Dubai,17.3,$/bbl
+1987-07,Dubai,17.8,$/bbl
+1987-08,Dubai,17.3,$/bbl
+1987-09,Dubai,17.0,$/bbl
+1987-10,Dubai,17.1,$/bbl
+1987-11,Dubai,16.6,$/bbl
+1987-12,Dubai,15.5,$/bbl
+1988-01,Dubai,15.4,$/bbl
+1988-02,Dubai,15.1,$/bbl
+1988-03,Dubai,13.4,$/bbl
+1988-04,Dubai,15.0,$/bbl
+1988-05,Dubai,14.9,$/bbl
+1988-06,Dubai,13.8,$/bbl
+1988-07,Dubai,13.1,$/bbl
+1988-08,Dubai,13.2,$/bbl
+1988-09,Dubai,11.6,$/bbl
+1988-10,Dubai,10.3,$/bbl
+1988-11,Dubai,10.6,$/bbl
+1988-12,Dubai,12.5,$/bbl
+1989-01,Dubai,14.5,$/bbl
+1989-02,Dubai,14.6,$/bbl
+1989-03,Dubai,16.0,$/bbl
+1989-04,Dubai,16.9,$/bbl
+1989-05,Dubai,15.7,$/bbl
+1989-06,Dubai,15.4,$/bbl
+1989-07,Dubai,15.5,$/bbl
+1989-08,Dubai,15.0,$/bbl
+1989-09,Dubai,15.6,$/bbl
+1989-10,Dubai,16.2,$/bbl
+1989-11,Dubai,16.2,$/bbl
+1989-12,Dubai,17.1,$/bbl
+1990-01,Dubai,17.5,$/bbl
+1990-02,Dubai,16.8,$/bbl
+1990-03,Dubai,15.8,$/bbl
+1990-04,Dubai,14.3,$/bbl
+1990-05,Dubai,14.6,$/bbl
+1990-06,Dubai,13.3,$/bbl
+1990-07,Dubai,15.3,$/bbl
+1990-08,Dubai,25.0,$/bbl
+1990-09,Dubai,30.3,$/bbl
+1990-10,Dubai,31.6,$/bbl
+1990-11,Dubai,28.0,$/bbl
+1990-12,Dubai,23.3,$/bbl
+1991-01,Dubai,19.4,$/bbl
+1991-02,Dubai,14.5,$/bbl
+1991-03,Dubai,14.9,$/bbl
+1991-04,Dubai,15.4,$/bbl
+1991-05,Dubai,15.9,$/bbl
+1991-06,Dubai,15.4,$/bbl
+1991-07,Dubai,16.3,$/bbl
+1991-08,Dubai,16.7,$/bbl
+1991-09,Dubai,17.8,$/bbl
+1991-10,Dubai,19.0,$/bbl
+1991-11,Dubai,18.5,$/bbl
+1991-12,Dubai,15.3,$/bbl
+1992-01,Dubai,15.2,$/bbl
+1992-02,Dubai,15.8,$/bbl
+1992-03,Dubai,15.8,$/bbl
+1992-04,Dubai,16.7,$/bbl
+1992-05,Dubai,17.6,$/bbl
+1992-06,Dubai,19.0,$/bbl
+1992-07,Dubai,18.5,$/bbl
+1992-08,Dubai,17.8,$/bbl
+1992-09,Dubai,18.3,$/bbl
+1992-10,Dubai,18.3,$/bbl
+1992-11,Dubai,17.1,$/bbl
+1992-12,Dubai,16.3,$/bbl
+1993-01,Dubai,15.2,$/bbl
+1993-02,Dubai,16.0,$/bbl
+1993-03,Dubai,16.3,$/bbl
+1993-04,Dubai,16.4,$/bbl
+1993-05,Dubai,16.0,$/bbl
+1993-06,Dubai,15.6,$/bbl
+1993-07,Dubai,14.3,$/bbl
+1993-08,Dubai,14.8,$/bbl
+1993-09,Dubai,14.2,$/bbl
+1993-10,Dubai,14.8,$/bbl
+1993-11,Dubai,13.7,$/bbl
+1993-12,Dubai,12.2,$/bbl
+1994-01,Dubai,13.2,$/bbl
+1994-02,Dubai,12.8,$/bbl
+1994-03,Dubai,12.3,$/bbl
+1994-04,Dubai,13.8,$/bbl
+1994-05,Dubai,14.8,$/bbl
+1994-06,Dubai,15.7,$/bbl
+1994-07,Dubai,16.4,$/bbl
+1994-08,Dubai,15.9,$/bbl
+1994-09,Dubai,15.3,$/bbl
+1994-10,Dubai,15.4,$/bbl
+1994-11,Dubai,16.0,$/bbl
+1994-12,Dubai,14.7,$/bbl
+1995-01,Dubai,16.1,$/bbl
+1995-02,Dubai,16.6,$/bbl
+1995-03,Dubai,16.5,$/bbl
+1995-04,Dubai,17.4,$/bbl
+1995-05,Dubai,17.3,$/bbl
+1995-06,Dubai,16.2,$/bbl
+1995-07,Dubai,15.0,$/bbl
+1995-08,Dubai,15.4,$/bbl
+1995-09,Dubai,15.7,$/bbl
+1995-10,Dubai,14.9,$/bbl
+1995-11,Dubai,15.6,$/bbl
+1995-12,Dubai,16.8,$/bbl
+1996-01,Dubai,16.6,$/bbl
+1996-02,Dubai,16.1,$/bbl
+1996-03,Dubai,17.1,$/bbl
+1996-04,Dubai,17.8,$/bbl
+1996-05,Dubai,17.0,$/bbl
+1996-06,Dubai,17.0,$/bbl
+1996-07,Dubai,17.8,$/bbl
+1996-08,Dubai,18.8,$/bbl
+1996-09,Dubai,20.3,$/bbl
+1996-10,Dubai,21.7,$/bbl
+1996-11,Dubai,20.9,$/bbl
+1996-12,Dubai,21.7,$/bbl
+1997-01,Dubai,21.3,$/bbl
+1997-02,Dubai,18.6,$/bbl
+1997-03,Dubai,18.1,$/bbl
+1997-04,Dubai,16.8,$/bbl
+1997-05,Dubai,18.5,$/bbl
+1997-06,Dubai,17.3,$/bbl
+1997-07,Dubai,17.3,$/bbl
+1997-08,Dubai,17.8,$/bbl
+1997-09,Dubai,18.0,$/bbl
+1997-10,Dubai,19.1,$/bbl
+1997-11,Dubai,18.4,$/bbl
+1997-12,Dubai,16.2,$/bbl
+1998-01,Dubai,13.4,$/bbl
+1998-02,Dubai,12.4,$/bbl
+1998-03,Dubai,11.5,$/bbl
+1998-04,Dubai,11.8,$/bbl
+1998-05,Dubai,12.8,$/bbl
+1998-06,Dubai,11.7,$/bbl
+1998-07,Dubai,12.0,$/bbl
+1998-08,Dubai,12.2,$/bbl
+1998-09,Dubai,13.1,$/bbl
+1998-10,Dubai,12.8,$/bbl
+1998-11,Dubai,11.8,$/bbl
+1998-12,Dubai,10.1,$/bbl
+1999-01,Dubai,10.8,$/bbl
+1999-02,Dubai,10.1,$/bbl
+1999-03,Dubai,12.4,$/bbl
+1999-04,Dubai,15.0,$/bbl
+1999-05,Dubai,15.3,$/bbl
+1999-06,Dubai,15.5,$/bbl
+1999-07,Dubai,17.9,$/bbl
+1999-08,Dubai,19.3,$/bbl
+1999-09,Dubai,21.8,$/bbl
+1999-10,Dubai,21.3,$/bbl
+1999-11,Dubai,23.1,$/bbl
+1999-12,Dubai,23.6,$/bbl
+2000-01,Dubai,23.3,$/bbl
+2000-02,Dubai,24.7,$/bbl
+2000-03,Dubai,25.1,$/bbl
+2000-04,Dubai,22.0,$/bbl
+2000-05,Dubai,25.4,$/bbl
+2000-06,Dubai,27.3,$/bbl
+2000-07,Dubai,26.0,$/bbl
+2000-08,Dubai,27.1,$/bbl
+2000-09,Dubai,29.7,$/bbl
+2000-10,Dubai,30.2,$/bbl
+2000-11,Dubai,30.1,$/bbl
+2000-12,Dubai,22.1,$/bbl
+2001-01,Dubai,22.7,$/bbl
+2001-02,Dubai,24.7,$/bbl
+2001-03,Dubai,23.4,$/bbl
+2001-04,Dubai,24.1,$/bbl
+2001-05,Dubai,25.6,$/bbl
+2001-06,Dubai,25.6,$/bbl
+2001-07,Dubai,23.4,$/bbl
+2001-08,Dubai,24.3,$/bbl
+2001-09,Dubai,24.0,$/bbl
+2001-10,Dubai,19.5,$/bbl
+2001-11,Dubai,17.5,$/bbl
+2001-12,Dubai,17.6,$/bbl
+2002-01,Dubai,18.3,$/bbl
+2002-02,Dubai,18.9,$/bbl
+2002-03,Dubai,22.9,$/bbl
+2002-04,Dubai,24.4,$/bbl
+2002-05,Dubai,24.6,$/bbl
+2002-06,Dubai,23.8,$/bbl
+2002-07,Dubai,24.6,$/bbl
+2002-08,Dubai,25.3,$/bbl
+2002-09,Dubai,26.8,$/bbl
+2002-10,Dubai,26.2,$/bbl
+2002-11,Dubai,23.2,$/bbl
+2002-12,Dubai,25.7,$/bbl
+2003-01,Dubai,28.1,$/bbl
+2003-02,Dubai,30.2,$/bbl
+2003-03,Dubai,27.4,$/bbl
+2003-04,Dubai,23.4,$/bbl
+2003-05,Dubai,24.3,$/bbl
+2003-06,Dubai,25.5,$/bbl
+2003-07,Dubai,26.6,$/bbl
+2003-08,Dubai,27.6,$/bbl
+2003-09,Dubai,25.3,$/bbl
+2003-10,Dubai,27.1,$/bbl
+2003-11,Dubai,27.5,$/bbl
+2003-12,Dubai,27.9,$/bbl
+2004-01,Dubai,28.7,$/bbl
+2004-02,Dubai,28.4,$/bbl
+2004-03,Dubai,30.5,$/bbl
+2004-04,Dubai,31.1,$/bbl
+2004-05,Dubai,34.5,$/bbl
+2004-06,Dubai,33.4,$/bbl
+2004-07,Dubai,34.5,$/bbl
+2004-08,Dubai,38.3,$/bbl
+2004-09,Dubai,35.5,$/bbl
+2004-10,Dubai,37.6,$/bbl
+2004-11,Dubai,34.9,$/bbl
+2004-12,Dubai,34.3,$/bbl
+2005-01,Dubai,37.8,$/bbl
+2005-02,Dubai,40.9,$/bbl
+2005-03,Dubai,45.6,$/bbl
+2005-04,Dubai,47.1,$/bbl
+2005-05,Dubai,45.0,$/bbl
+2005-06,Dubai,51.0,$/bbl
+2005-07,Dubai,52.9,$/bbl
+2005-08,Dubai,56.6,$/bbl
+2005-09,Dubai,56.5,$/bbl
+2005-10,Dubai,53.7,$/bbl
+2005-11,Dubai,51.3,$/bbl
+2005-12,Dubai,53.1,$/bbl
+2006-01,Dubai,58.3,$/bbl
+2006-02,Dubai,57.6,$/bbl
+2006-03,Dubai,57.6,$/bbl
+2006-04,Dubai,64.1,$/bbl
+2006-05,Dubai,64.9,$/bbl
+2006-06,Dubai,65.1,$/bbl
+2006-07,Dubai,69.0,$/bbl
+2006-08,Dubai,68.8,$/bbl
+2006-09,Dubai,59.8,$/bbl
+2006-10,Dubai,56.5,$/bbl
+2006-11,Dubai,56.8,$/bbl
+2006-12,Dubai,58.7,$/bbl
+2007-01,Dubai,52.0,$/bbl
+2007-02,Dubai,55.7,$/bbl
+2007-03,Dubai,59.1,$/bbl
+2007-04,Dubai,63.8,$/bbl
+2007-05,Dubai,64.5,$/bbl
+2007-06,Dubai,65.8,$/bbl
+2007-07,Dubai,69.5,$/bbl
+2007-08,Dubai,67.2,$/bbl
+2007-09,Dubai,73.3,$/bbl
+2007-10,Dubai,77.1,$/bbl
+2007-11,Dubai,86.7,$/bbl
+2007-12,Dubai,85.8,$/bbl
+2008-01,Dubai,87.2,$/bbl
+2008-02,Dubai,90.0,$/bbl
+2008-03,Dubai,96.8,$/bbl
+2008-04,Dubai,103.5,$/bbl
+2008-05,Dubai,118.9,$/bbl
+2008-06,Dubai,127.6,$/bbl
+2008-07,Dubai,131.2,$/bbl
+2008-08,Dubai,113.2,$/bbl
+2008-09,Dubai,96.0,$/bbl
+2008-10,Dubai,68.6,$/bbl
+2008-11,Dubai,51.4,$/bbl
+2008-12,Dubai,41.0,$/bbl
+2009-01,Dubai,45.0,$/bbl
+2009-02,Dubai,43.1,$/bbl
+2009-03,Dubai,45.6,$/bbl
+2009-04,Dubai,50.2,$/bbl
+2009-05,Dubai,57.4,$/bbl
+2009-06,Dubai,69.2,$/bbl
+2009-07,Dubai,65.0,$/bbl
+2009-08,Dubai,71.3,$/bbl
+2009-09,Dubai,67.9,$/bbl
+2009-10,Dubai,73.3,$/bbl
+2009-11,Dubai,77.6,$/bbl
+2009-12,Dubai,75.5,$/bbl
+2010-01,Dubai,76.6,$/bbl
+2010-02,Dubai,73.6,$/bbl
+2010-03,Dubai,77.4,$/bbl
+2010-04,Dubai,83.1,$/bbl
+2010-05,Dubai,76.9,$/bbl
+2010-06,Dubai,74.0,$/bbl
+2010-07,Dubai,72.7,$/bbl
+2010-08,Dubai,74.2,$/bbl
+2010-09,Dubai,75.3,$/bbl
+2010-10,Dubai,80.3,$/bbl
+2010-11,Dubai,83.7,$/bbl
+2010-12,Dubai,89.1,$/bbl
+2011-01,Dubai,92.4,$/bbl
+2011-02,Dubai,100.3,$/bbl
+2011-03,Dubai,108.6,$/bbl
+2011-04,Dubai,115.7,$/bbl
+2011-05,Dubai,108.5,$/bbl
+2011-06,Dubai,107.5,$/bbl
+2011-07,Dubai,110.0,$/bbl
+2011-08,Dubai,105.1,$/bbl
+2011-09,Dubai,106.0,$/bbl
+2011-10,Dubai,103.7,$/bbl
+2011-11,Dubai,108.6,$/bbl
+2011-12,Dubai,106.2,$/bbl
+2012-01,Dubai,109.8,$/bbl
+2012-02,Dubai,116.1,$/bbl
+2012-03,Dubai,122.3,$/bbl
+2012-04,Dubai,117.3,$/bbl
+2012-05,Dubai,107.1,$/bbl
+2012-06,Dubai,94.2,$/bbl
+2012-07,Dubai,99.2,$/bbl
+2012-08,Dubai,108.4,$/bbl
+2012-09,Dubai,111.0,$/bbl
+2012-10,Dubai,108.7,$/bbl
+2012-11,Dubai,107.1,$/bbl
+2012-12,Dubai,105.7,$/bbl
+2013-01,Dubai,107.6,$/bbl
+2013-02,Dubai,111.1,$/bbl
+2013-03,Dubai,105.4,$/bbl
+2013-04,Dubai,101.7,$/bbl
+2013-05,Dubai,100.3,$/bbl
+2013-06,Dubai,100.3,$/bbl
+2013-07,Dubai,103.4,$/bbl
+2013-08,Dubai,107.0,$/bbl
+2013-09,Dubai,108.4,$/bbl
+2013-10,Dubai,106.3,$/bbl
+2013-11,Dubai,105.9,$/bbl
+2013-12,Dubai,107.9,$/bbl
+2014-01,Dubai,104.0,$/bbl
+2014-02,Dubai,104.9,$/bbl
+2014-03,Dubai,104.2,$/bbl
+2014-04,Dubai,104.7,$/bbl
+2014-05,Dubai,105.6,$/bbl
+2014-06,Dubai,108.0,$/bbl
+2014-07,Dubai,105.8,$/bbl
+2014-08,Dubai,101.9,$/bbl
+2014-09,Dubai,97.0,$/bbl
+2014-10,Dubai,86.6,$/bbl
+2014-11,Dubai,76.7,$/bbl
+2014-12,Dubai,60.5,$/bbl
+2015-01,Dubai,46.0,$/bbl
+2015-02,Dubai,55.8,$/bbl
+2015-03,Dubai,54.9,$/bbl
+2015-04,Dubai,58.8,$/bbl
+2015-05,Dubai,63.7,$/bbl
+2015-06,Dubai,61.8,$/bbl
+2015-07,Dubai,56.3,$/bbl
+2015-08,Dubai,47.2,$/bbl
+2015-09,Dubai,46.2,$/bbl
+2015-10,Dubai,46.6,$/bbl
+2015-11,Dubai,42.2,$/bbl
+2015-12,Dubai,34.8,$/bbl
+2016-01,Dubai,27.0,$/bbl
+2016-02,Dubai,29.5,$/bbl
+2016-03,Dubai,35.2,$/bbl
+2016-04,Dubai,39.0,$/bbl
+2016-05,Dubai,44.0,$/bbl
+2016-06,Dubai,45.8,$/bbl
+2016-07,Dubai,42.6,$/bbl
+2016-08,Dubai,43.7,$/bbl
+2016-09,Dubai,43.7,$/bbl
+2016-10,Dubai,48.3,$/bbl
+2016-11,Dubai,43.8,$/bbl
+2016-12,Dubai,51.8,$/bbl
+2017-01,Dubai,53.4,$/bbl
+2017-02,Dubai,54.2,$/bbl
+2017-03,Dubai,51.2,$/bbl
+2017-04,Dubai,52.5,$/bbl
+2017-05,Dubai,50.3,$/bbl
+2017-06,Dubai,46.4,$/bbl
+2017-07,Dubai,47.6,$/bbl
+2017-08,Dubai,50.4,$/bbl
+2017-09,Dubai,53.9,$/bbl
+2017-10,Dubai,55.6,$/bbl
+2017-11,Dubai,60.6,$/bbl
+2017-12,Dubai,61.4,$/bbl
+2018-01,Dubai,66.0,$/bbl
+2018-02,Dubai,62.8,$/bbl
+2018-03,Dubai,63.3,$/bbl
+2018-04,Dubai,68.4,$/bbl
+2018-05,Dubai,73.7,$/bbl
+2018-06,Dubai,73.2,$/bbl
+2018-07,Dubai,72.7,$/bbl
+2018-08,Dubai,72.1,$/bbl
+2018-09,Dubai,77.0,$/bbl
+2018-10,Dubai,79.0,$/bbl
+2018-11,Dubai,65.1,$/bbl
+2018-12,Dubai,56.5,$/bbl
+2019-01,Dubai,59.0,$/bbl
+2019-02,Dubai,64.3,$/bbl
+2019-03,Dubai,66.8,$/bbl
+2019-04,Dubai,70.7,$/bbl
+2019-05,Dubai,69.1,$/bbl
+2019-06,Dubai,61.3,$/bbl
+2019-07,Dubai,62.9,$/bbl
+2019-08,Dubai,58.9,$/bbl
+2019-09,Dubai,60.8,$/bbl
+2019-10,Dubai,58.5,$/bbl
+2019-11,Dubai,61.4,$/bbl
+2019-12,Dubai,64.4,$/bbl
+2020-01,Dubai,63.8,$/bbl
+2020-02,Dubai,54.5,$/bbl
+2020-03,Dubai,33.8,$/bbl
+2020-04,Dubai,23.3,$/bbl
+2020-05,Dubai,31.6,$/bbl
+2020-06,Dubai,40.1,$/bbl
+2020-07,Dubai,42.6,$/bbl
+2020-08,Dubai,43.7,$/bbl
+2020-09,Dubai,41.1,$/bbl
+2020-10,Dubai,39.7,$/bbl
+2020-11,Dubai,42.6,$/bbl
+2020-12,Dubai,49.3,$/bbl
+2021-01,Dubai,54.2,$/bbl
+2021-02,Dubai,60.4,$/bbl
+2021-03,Dubai,64.0,$/bbl
+2021-04,Dubai,62.4,$/bbl
+2021-05,Dubai,66.0,$/bbl
+2021-06,Dubai,71.0,$/bbl
+2021-07,Dubai,73.0,$/bbl
+2021-08,Dubai,68.9,$/bbl
+2021-09,Dubai,72.2,$/bbl
+2021-10,Dubai,81.2,$/bbl
+2021-11,Dubai,79.8,$/bbl
+2021-12,Dubai,72.8,$/bbl
+2022-01,Dubai,83.1,$/bbl
+2022-02,Dubai,93.1,$/bbl
+2022-03,Dubai,113.1,$/bbl
+2022-04,Dubai,102.7,$/bbl
+2022-05,Dubai,108.3,$/bbl
+2022-06,Dubai,115.7,$/bbl
+2022-07,Dubai,106.5,$/bbl
+2022-08,Dubai,97.8,$/bbl
+2022-09,Dubai,90.6,$/bbl
+2022-10,Dubai,90.6,$/bbl
+2022-11,Dubai,86.3,$/bbl
+2022-12,Dubai,76.8,$/bbl
+2023-01,Dubai,80.0,$/bbl
+2023-02,Dubai,81.2,$/bbl
+2023-03,Dubai,77.5,$/bbl
+2023-04,Dubai,83.8,$/bbl
+2023-05,Dubai,75.1,$/bbl
+2023-06,Dubai,74.7,$/bbl
+2023-07,Dubai,80.5,$/bbl
+2023-08,Dubai,86.6,$/bbl
+2023-09,Dubai,93.1,$/bbl
+2023-10,Dubai,90.6,$/bbl
+2023-11,Dubai,83.5,$/bbl
+2023-12,Dubai,77.2,$/bbl
+2024-01,Dubai,78.9,$/bbl
+2024-02,Dubai,81.2,$/bbl
+2024-03,Dubai,84.7,$/bbl
+2024-04,Dubai,89.4,$/bbl
+2024-05,Dubai,83.5,$/bbl
+2024-06,Dubai,82.2,$/bbl
+2024-07,Dubai,83.9,$/bbl
+2024-08,Dubai,78.0,$/bbl
+2024-09,Dubai,73.4,$/bbl
+2024-10,Dubai,74.7,$/bbl
+2024-11,Dubai,72.8,$/bbl
+2024-12,Dubai,73.3,$/bbl
+2025-01,Dubai,80.1,$/bbl
+2025-02,Dubai,75.0,$/bbl
+2025-03,Dubai,71.7,$/bbl
+2025-04,Dubai,66.9,$/bbl
+2025-05,Dubai,63.0,$/bbl
+2025-06,Dubai,68.5,$/bbl
+2025-07,Dubai,69.2,$/bbl
+2025-08,Dubai,67.9,$/bbl
+2025-09,Dubai,67.8,$/bbl
+2025-10,Dubai,64.3,$/bbl
+2025-11,Dubai,63.8,$/bbl
+2025-12,Dubai,62.0,$/bbl
+2026-01,Dubai,63.9,$/bbl
+2026-02,Dubai,68.4,$/bbl
+2026-03,Dubai,91.9,$/bbl
+2026-04,Dubai,92.7,$/bbl
+2026-05,Dubai,94.7,$/bbl
+2026-06,Dubai,77.7,$/bbl
+2026-07,Dubai,76.7,$/bbl
+2026-08,Dubai,79.7,$/bbl
+2026-09,Dubai,93.3,$/bbl
+2026-10,Dubai,102.7,$/bbl
+2026-11,Dubai,90.2,$/bbl
+1982-01,WTI,35.3,$/bbl
+1982-02,WTI,34.8,$/bbl
+1982-03,WTI,32.6,$/bbl
+1982-04,WTI,30.7,$/bbl
+1982-05,WTI,30.6,$/bbl
+1982-06,WTI,31.1,$/bbl
+1982-07,WTI,33.4,$/bbl
+1982-08,WTI,33.2,$/bbl
+1982-09,WTI,33.1,$/bbl
+1982-10,WTI,33.0,$/bbl
+1982-11,WTI,33.0,$/bbl
+1982-12,WTI,32.6,$/bbl
+1983-01,WTI,31.1,$/bbl
+1983-02,WTI,29.2,$/bbl
+1983-03,WTI,28.7,$/bbl
+1983-04,WTI,30.6,$/bbl
+1983-05,WTI,30.0,$/bbl
+1983-06,WTI,31.0,$/bbl
+1983-07,WTI,31.6,$/bbl
+1983-08,WTI,32.0,$/bbl
+1983-09,WTI,31.3,$/bbl
+1983-10,WTI,30.4,$/bbl
+1983-11,WTI,30.0,$/bbl
+1983-12,WTI,29.2,$/bbl
+1984-01,WTI,29.8,$/bbl
+1984-02,WTI,30.1,$/bbl
+1984-03,WTI,30.7,$/bbl
+1984-04,WTI,30.6,$/bbl
+1984-05,WTI,30.5,$/bbl
+1984-06,WTI,30.0,$/bbl
+1984-07,WTI,28.8,$/bbl
+1984-08,WTI,29.2,$/bbl
+1984-09,WTI,29.3,$/bbl
+1984-10,WTI,28.6,$/bbl
+1984-11,WTI,28.2,$/bbl
+1984-12,WTI,26.7,$/bbl
+1985-01,WTI,25.7,$/bbl
+1985-02,WTI,27.4,$/bbl
+1985-03,WTI,28.3,$/bbl
+1985-04,WTI,28.9,$/bbl
+1985-05,WTI,27.7,$/bbl
+1985-06,WTI,27.2,$/bbl
+1985-07,WTI,26.9,$/bbl
+1985-08,WTI,27.6,$/bbl
+1985-09,WTI,27.7,$/bbl
+1985-10,WTI,28.9,$/bbl
+1985-11,WTI,29.9,$/bbl
+1985-12,WTI,27.4,$/bbl
+1986-01,WTI,22.9,$/bbl
+1986-02,WTI,15.4,$/bbl
+1986-03,WTI,12.7,$/bbl
+1986-04,WTI,12.9,$/bbl
+1986-05,WTI,15.5,$/bbl
+1986-06,WTI,13.5,$/bbl
+1986-07,WTI,11.6,$/bbl
+1986-08,WTI,15.3,$/bbl
+1986-09,WTI,15.0,$/bbl
+1986-10,WTI,14.9,$/bbl
+1986-11,WTI,15.3,$/bbl
+1986-12,WTI,16.3,$/bbl
+1987-01,WTI,18.6,$/bbl
+1987-02,WTI,17.8,$/bbl
+1987-03,WTI,18.5,$/bbl
+1987-04,WTI,18.7,$/bbl
+1987-05,WTI,19.4,$/bbl
+1987-06,WTI,20.1,$/bbl
+1987-07,WTI,21.3,$/bbl
+1987-08,WTI,20.2,$/bbl
+1987-09,WTI,19.5,$/bbl
+1987-10,WTI,19.9,$/bbl
+1987-11,WTI,18.9,$/bbl
+1987-12,WTI,17.3,$/bbl
+1988-01,WTI,17.2,$/bbl
+1988-02,WTI,16.8,$/bbl
+1988-03,WTI,16.2,$/bbl
+1988-04,WTI,17.9,$/bbl
+1988-05,WTI,17.4,$/bbl
+1988-06,WTI,16.7,$/bbl
+1988-07,WTI,15.5,$/bbl
+1988-08,WTI,15.6,$/bbl
+1988-09,WTI,14.5,$/bbl
+1988-10,WTI,13.8,$/bbl
+1988-11,WTI,14.0,$/bbl
+1988-12,WTI,16.3,$/bbl
+1989-01,WTI,18.0,$/bbl
+1989-02,WTI,17.8,$/bbl
+1989-03,WTI,19.5,$/bbl
+1989-04,WTI,21.0,$/bbl
+1989-05,WTI,20.1,$/bbl
+1989-06,WTI,20.0,$/bbl
+1989-07,WTI,19.8,$/bbl
+1989-08,WTI,18.6,$/bbl
+1989-09,WTI,19.6,$/bbl
+1989-10,WTI,20.1,$/bbl
+1989-11,WTI,19.8,$/bbl
+1989-12,WTI,21.1,$/bbl
+1990-01,WTI,22.7,$/bbl
+1990-02,WTI,22.1,$/bbl
+1990-03,WTI,20.4,$/bbl
+1990-04,WTI,18.6,$/bbl
+1990-05,WTI,18.5,$/bbl
+1990-06,WTI,16.9,$/bbl
+1990-07,WTI,18.7,$/bbl
+1990-08,WTI,27.2,$/bbl
+1990-09,WTI,33.7,$/bbl
+1990-10,WTI,35.9,$/bbl
+1990-11,WTI,32.3,$/bbl
+1990-12,WTI,27.2,$/bbl
+1991-01,WTI,24.7,$/bbl
+1991-02,WTI,20.6,$/bbl
+1991-03,WTI,19.9,$/bbl
+1991-04,WTI,20.8,$/bbl
+1991-05,WTI,21.3,$/bbl
+1991-06,WTI,20.2,$/bbl
+1991-07,WTI,21.5,$/bbl
+1991-08,WTI,21.7,$/bbl
+1991-09,WTI,21.9,$/bbl
+1991-10,WTI,23.3,$/bbl
+1991-11,WTI,22.6,$/bbl
+1991-12,WTI,19.6,$/bbl
+1992-01,WTI,18.8,$/bbl
+1992-02,WTI,19.0,$/bbl
+1992-03,WTI,19.0,$/bbl
+1992-04,WTI,20.3,$/bbl
+1992-05,WTI,21.0,$/bbl
+1992-06,WTI,22.4,$/bbl
+1992-07,WTI,21.8,$/bbl
+1992-08,WTI,21.3,$/bbl
+1992-09,WTI,21.9,$/bbl
+1992-10,WTI,21.7,$/bbl
+1992-11,WTI,20.4,$/bbl
+1992-12,WTI,19.4,$/bbl
+1993-01,WTI,19.1,$/bbl
+1993-02,WTI,20.1,$/bbl
+1993-03,WTI,20.4,$/bbl
+1993-04,WTI,20.3,$/bbl
+1993-05,WTI,20.0,$/bbl
+1993-06,WTI,19.2,$/bbl
+1993-07,WTI,17.9,$/bbl
+1993-08,WTI,18.0,$/bbl
+1993-09,WTI,17.5,$/bbl
+1993-10,WTI,18.2,$/bbl
+1993-11,WTI,16.8,$/bbl
+1993-12,WTI,15.6,$/bbl
+1994-01,WTI,15.0,$/bbl
+1994-02,WTI,14.8,$/bbl
+1994-03,WTI,14.7,$/bbl
+1994-04,WTI,16.3,$/bbl
+1994-05,WTI,17.9,$/bbl
+1994-06,WTI,19.1,$/bbl
+1994-07,WTI,19.7,$/bbl
+1994-08,WTI,18.4,$/bbl
+1994-09,WTI,17.5,$/bbl
+1994-10,WTI,17.7,$/bbl
+1994-11,WTI,18.1,$/bbl
+1994-12,WTI,17.2,$/bbl
+1995-01,WTI,18.0,$/bbl
+1995-02,WTI,18.5,$/bbl
+1995-03,WTI,18.5,$/bbl
+1995-04,WTI,19.9,$/bbl
+1995-05,WTI,19.6,$/bbl
+1995-06,WTI,18.5,$/bbl
+1995-07,WTI,17.4,$/bbl
+1995-08,WTI,18.0,$/bbl
+1995-09,WTI,18.0,$/bbl
+1995-10,WTI,17.3,$/bbl
+1995-11,WTI,17.8,$/bbl
+1995-12,WTI,18.8,$/bbl
+1996-01,WTI,18.9,$/bbl
+1996-02,WTI,19.1,$/bbl
+1996-03,WTI,21.2,$/bbl
+1996-04,WTI,23.2,$/bbl
+1996-05,WTI,21.1,$/bbl
+1996-06,WTI,20.3,$/bbl
+1996-07,WTI,21.4,$/bbl
+1996-08,WTI,22.0,$/bbl
+1996-09,WTI,23.9,$/bbl
+1996-10,WTI,24.9,$/bbl
+1996-11,WTI,23.7,$/bbl
+1996-12,WTI,25.3,$/bbl
+1997-01,WTI,24.9,$/bbl
+1997-02,WTI,21.8,$/bbl
+1997-03,WTI,20.7,$/bbl
+1997-04,WTI,19.4,$/bbl
+1997-05,WTI,20.5,$/bbl
+1997-06,WTI,18.9,$/bbl
+1997-07,WTI,19.3,$/bbl
+1997-08,WTI,19.6,$/bbl
+1997-09,WTI,19.6,$/bbl
+1997-10,WTI,21.2,$/bbl
+1997-11,WTI,19.9,$/bbl
+1997-12,WTI,18.1,$/bbl
+1998-01,WTI,16.5,$/bbl
+1998-02,WTI,15.8,$/bbl
+1998-03,WTI,14.8,$/bbl
+1998-04,WTI,15.3,$/bbl
+1998-05,WTI,14.9,$/bbl
+1998-06,WTI,13.7,$/bbl
+1998-07,WTI,14.1,$/bbl
+1998-08,WTI,13.4,$/bbl
+1998-09,WTI,15.0,$/bbl
+1998-10,WTI,14.4,$/bbl
+1998-11,WTI,13.0,$/bbl
+1998-12,WTI,11.3,$/bbl
+1999-01,WTI,12.5,$/bbl
+1999-02,WTI,12.0,$/bbl
+1999-03,WTI,14.7,$/bbl
+1999-04,WTI,17.3,$/bbl
+1999-05,WTI,17.8,$/bbl
+1999-06,WTI,17.9,$/bbl
+1999-07,WTI,20.1,$/bbl
+1999-08,WTI,21.3,$/bbl
+1999-09,WTI,23.9,$/bbl
+1999-10,WTI,22.6,$/bbl
+1999-11,WTI,24.9,$/bbl
+1999-12,WTI,26.1,$/bbl
+2000-01,WTI,27.3,$/bbl
+2000-02,WTI,29.3,$/bbl
+2000-03,WTI,29.9,$/bbl
+2000-04,WTI,25.8,$/bbl
+2000-05,WTI,28.8,$/bbl
+2000-06,WTI,31.9,$/bbl
+2000-07,WTI,30.0,$/bbl
+2000-08,WTI,31.3,$/bbl
+2000-09,WTI,33.9,$/bbl
+2000-10,WTI,33.0,$/bbl
+2000-11,WTI,34.4,$/bbl
+2000-12,WTI,28.4,$/bbl
+2001-01,WTI,29.6,$/bbl
+2001-02,WTI,29.6,$/bbl
+2001-03,WTI,27.2,$/bbl
+2001-04,WTI,27.4,$/bbl
+2001-05,WTI,28.6,$/bbl
+2001-06,WTI,27.6,$/bbl
+2001-07,WTI,26.4,$/bbl
+2001-08,WTI,27.4,$/bbl
+2001-09,WTI,26.1,$/bbl
+2001-10,WTI,22.2,$/bbl
+2001-11,WTI,19.6,$/bbl
+2001-12,WTI,19.3,$/bbl
+2002-01,WTI,19.7,$/bbl
+2002-02,WTI,20.7,$/bbl
+2002-03,WTI,24.4,$/bbl
+2002-04,WTI,26.2,$/bbl
+2002-05,WTI,27.0,$/bbl
+2002-06,WTI,25.5,$/bbl
+2002-07,WTI,26.9,$/bbl
+2002-08,WTI,28.4,$/bbl
+2002-09,WTI,29.7,$/bbl
+2002-10,WTI,28.9,$/bbl
+2002-11,WTI,26.3,$/bbl
+2002-12,WTI,29.4,$/bbl
+2003-01,WTI,32.9,$/bbl
+2003-02,WTI,35.8,$/bbl
+2003-03,WTI,33.3,$/bbl
+2003-04,WTI,28.2,$/bbl
+2003-05,WTI,28.1,$/bbl
+2003-06,WTI,30.7,$/bbl
+2003-07,WTI,30.7,$/bbl
+2003-08,WTI,31.6,$/bbl
+2003-09,WTI,28.3,$/bbl
+2003-10,WTI,30.3,$/bbl
+2003-11,WTI,31.1,$/bbl
+2003-12,WTI,32.1,$/bbl
+2004-01,WTI,34.2,$/bbl
+2004-02,WTI,34.7,$/bbl
+2004-03,WTI,36.7,$/bbl
+2004-04,WTI,36.7,$/bbl
+2004-05,WTI,40.3,$/bbl
+2004-06,WTI,38.0,$/bbl
+2004-07,WTI,40.8,$/bbl
+2004-08,WTI,44.9,$/bbl
+2004-09,WTI,45.9,$/bbl
+2004-10,WTI,53.2,$/bbl
+2004-11,WTI,48.4,$/bbl
+2004-12,WTI,43.2,$/bbl
+2005-01,WTI,46.8,$/bbl
+2005-02,WTI,48.0,$/bbl
+2005-03,WTI,54.2,$/bbl
+2005-04,WTI,53.0,$/bbl
+2005-05,WTI,49.8,$/bbl
+2005-06,WTI,56.4,$/bbl
+2005-07,WTI,58.7,$/bbl
+2005-08,WTI,65.0,$/bbl
+2005-09,WTI,65.5,$/bbl
+2005-10,WTI,62.4,$/bbl
+2005-11,WTI,58.3,$/bbl
+2005-12,WTI,59.4,$/bbl
+2006-01,WTI,65.5,$/bbl
+2006-02,WTI,61.6,$/bbl
+2006-03,WTI,62.9,$/bbl
+2006-04,WTI,69.4,$/bbl
+2006-05,WTI,70.9,$/bbl
+2006-06,WTI,70.9,$/bbl
+2006-07,WTI,74.4,$/bbl
+2006-08,WTI,73.0,$/bbl
+2006-09,WTI,63.8,$/bbl
+2006-10,WTI,58.9,$/bbl
+2006-11,WTI,59.1,$/bbl
+2006-12,WTI,62.0,$/bbl
+2007-01,WTI,54.2,$/bbl
+2007-02,WTI,59.3,$/bbl
+2007-03,WTI,60.6,$/bbl
+2007-04,WTI,63.9,$/bbl
+2007-05,WTI,63.5,$/bbl
+2007-06,WTI,67.5,$/bbl
+2007-07,WTI,74.1,$/bbl
+2007-08,WTI,72.4,$/bbl
+2007-09,WTI,79.9,$/bbl
+2007-10,WTI,85.9,$/bbl
+2007-11,WTI,94.8,$/bbl
+2007-12,WTI,91.4,$/bbl
+2008-01,WTI,93.0,$/bbl
+2008-02,WTI,95.4,$/bbl
+2008-03,WTI,105.5,$/bbl
+2008-04,WTI,112.6,$/bbl
+2008-05,WTI,125.0,$/bbl
+2008-06,WTI,133.9,$/bbl
+2008-07,WTI,133.4,$/bbl
+2008-08,WTI,116.6,$/bbl
+2008-09,WTI,103.9,$/bbl
+2008-10,WTI,76.6,$/bbl
+2008-11,WTI,57.3,$/bbl
+2008-12,WTI,41.4,$/bbl
+2009-01,WTI,41.7,$/bbl
+2009-02,WTI,39.2,$/bbl
+2009-03,WTI,47.5,$/bbl
+2009-04,WTI,49.8,$/bbl
+2009-05,WTI,59.1,$/bbl
+2009-06,WTI,69.6,$/bbl
+2009-07,WTI,64.1,$/bbl
+2009-08,WTI,71.1,$/bbl
+2009-09,WTI,69.4,$/bbl
+2009-10,WTI,75.8,$/bbl
+2009-11,WTI,78.0,$/bbl
+2009-12,WTI,74.5,$/bbl
+2010-01,WTI,78.4,$/bbl
+2010-02,WTI,76.4,$/bbl
+2010-03,WTI,81.3,$/bbl
+2010-04,WTI,84.5,$/bbl
+2010-05,WTI,73.7,$/bbl
+2010-06,WTI,75.4,$/bbl
+2010-07,WTI,76.4,$/bbl
+2010-08,WTI,76.6,$/bbl
+2010-09,WTI,75.3,$/bbl
+2010-10,WTI,81.9,$/bbl
+2010-11,WTI,84.2,$/bbl
+2010-12,WTI,89.1,$/bbl
+2011-01,WTI,89.4,$/bbl
+2011-02,WTI,89.5,$/bbl
+2011-03,WTI,102.9,$/bbl
+2011-04,WTI,110.0,$/bbl
+2011-05,WTI,101.3,$/bbl
+2011-06,WTI,96.3,$/bbl
+2011-07,WTI,97.3,$/bbl
+2011-08,WTI,86.3,$/bbl
+2011-09,WTI,85.6,$/bbl
+2011-10,WTI,86.4,$/bbl
+2011-11,WTI,97.1,$/bbl
+2011-12,WTI,98.6,$/bbl
+2012-01,WTI,100.3,$/bbl
+2012-02,WTI,102.2,$/bbl
+2012-03,WTI,106.2,$/bbl
+2012-04,WTI,103.3,$/bbl
+2012-05,WTI,94.7,$/bbl
+2012-06,WTI,82.4,$/bbl
+2012-07,WTI,87.9,$/bbl
+2012-08,WTI,94.1,$/bbl
+2012-09,WTI,94.5,$/bbl
+2012-10,WTI,89.5,$/bbl
+2012-11,WTI,86.7,$/bbl
+2012-12,WTI,88.2,$/bbl
+2013-01,WTI,94.7,$/bbl
+2013-02,WTI,95.3,$/bbl
+2013-03,WTI,92.9,$/bbl
+2013-04,WTI,92.0,$/bbl
+2013-05,WTI,94.8,$/bbl
+2013-06,WTI,95.8,$/bbl
+2013-07,WTI,104.7,$/bbl
+2013-08,WTI,106.5,$/bbl
+2013-09,WTI,106.2,$/bbl
+2013-10,WTI,100.5,$/bbl
+2013-11,WTI,93.9,$/bbl
+2013-12,WTI,97.9,$/bbl
+2014-01,WTI,94.9,$/bbl
+2014-02,WTI,100.7,$/bbl
+2014-03,WTI,100.6,$/bbl
+2014-04,WTI,102.1,$/bbl
+2014-05,WTI,101.9,$/bbl
+2014-06,WTI,105.2,$/bbl
+2014-07,WTI,102.9,$/bbl
+2014-08,WTI,96.4,$/bbl
+2014-09,WTI,93.2,$/bbl
+2014-10,WTI,84.4,$/bbl
+2014-11,WTI,75.8,$/bbl
+2014-12,WTI,59.3,$/bbl
+2015-01,WTI,47.3,$/bbl
+2015-02,WTI,50.6,$/bbl
+2015-03,WTI,47.8,$/bbl
+2015-04,WTI,54.4,$/bbl
+2015-05,WTI,59.3,$/bbl
+2015-06,WTI,59.8,$/bbl
+2015-07,WTI,50.9,$/bbl
+2015-08,WTI,42.9,$/bbl
+2015-09,WTI,45.5,$/bbl
+2015-10,WTI,46.2,$/bbl
+2015-11,WTI,42.7,$/bbl
+2015-12,WTI,37.2,$/bbl
+2016-01,WTI,31.5,$/bbl
+2016-02,WTI,30.4,$/bbl
+2016-03,WTI,37.8,$/bbl
+2016-04,WTI,41.0,$/bbl
+2016-05,WTI,46.7,$/bbl
+2016-06,WTI,48.8,$/bbl
+2016-07,WTI,44.7,$/bbl
+2016-08,WTI,44.8,$/bbl
+2016-09,WTI,45.2,$/bbl
+2016-10,WTI,49.9,$/bbl
+2016-11,WTI,45.6,$/bbl
+2016-12,WTI,52.0,$/bbl
+2017-01,WTI,52.5,$/bbl
+2017-02,WTI,53.4,$/bbl
+2017-03,WTI,49.6,$/bbl
+2017-04,WTI,51.1,$/bbl
+2017-05,WTI,48.5,$/bbl
+2017-06,WTI,45.2,$/bbl
+2017-07,WTI,46.7,$/bbl
+2017-08,WTI,48.0,$/bbl
+2017-09,WTI,49.8,$/bbl
+2017-10,WTI,51.6,$/bbl
+2017-11,WTI,56.7,$/bbl
+2017-12,WTI,57.9,$/bbl
+2018-01,WTI,63.7,$/bbl
+2018-02,WTI,62.2,$/bbl
+2018-03,WTI,62.8,$/bbl
+2018-04,WTI,66.3,$/bbl
+2018-05,WTI,70.0,$/bbl
+2018-06,WTI,67.5,$/bbl
+2018-07,WTI,70.8,$/bbl
+2018-08,WTI,68.0,$/bbl
+2018-09,WTI,70.2,$/bbl
+2018-10,WTI,70.8,$/bbl
+2018-11,WTI,56.7,$/bbl
+2018-12,WTI,49.0,$/bbl
+2019-01,WTI,51.5,$/bbl
+2019-02,WTI,55.0,$/bbl
+2019-03,WTI,58.2,$/bbl
+2019-04,WTI,63.9,$/bbl
+2019-05,WTI,60.8,$/bbl
+2019-06,WTI,54.7,$/bbl
+2019-07,WTI,57.5,$/bbl
+2019-08,WTI,54.8,$/bbl
+2019-09,WTI,57.0,$/bbl
+2019-10,WTI,54.0,$/bbl
+2019-11,WTI,57.1,$/bbl
+2019-12,WTI,59.8,$/bbl
+2020-01,WTI,57.5,$/bbl
+2020-02,WTI,50.5,$/bbl
+2020-03,WTI,29.9,$/bbl
+2020-04,WTI,16.5,$/bbl
+2020-05,WTI,28.6,$/bbl
+2020-06,WTI,38.3,$/bbl
+2020-07,WTI,40.8,$/bbl
+2020-08,WTI,42.4,$/bbl
+2020-09,WTI,39.6,$/bbl
+2020-10,WTI,39.5,$/bbl
+2020-11,WTI,41.1,$/bbl
+2020-12,WTI,47.1,$/bbl
+2021-01,WTI,52.1,$/bbl
+2021-02,WTI,59.1,$/bbl
+2021-03,WTI,62.4,$/bbl
+2021-04,WTI,61.7,$/bbl
+2021-05,WTI,65.2,$/bbl
+2021-06,WTI,71.4,$/bbl
+2021-07,WTI,72.5,$/bbl
+2021-08,WTI,67.7,$/bbl
+2021-09,WTI,71.6,$/bbl
+2021-10,WTI,81.3,$/bbl
+2021-11,WTI,79.2,$/bbl
+2021-12,WTI,71.5,$/bbl
+2022-01,WTI,83.1,$/bbl
+2022-02,WTI,91.7,$/bbl
+2022-03,WTI,108.5,$/bbl
+2022-04,WTI,101.8,$/bbl
+2022-05,WTI,109.6,$/bbl
+2022-06,WTI,114.6,$/bbl
+2022-07,WTI,99.9,$/bbl
+2022-08,WTI,91.6,$/bbl
+2022-09,WTI,83.9,$/bbl
+2022-10,WTI,87.3,$/bbl
+2022-11,WTI,84.8,$/bbl
+2022-12,WTI,76.5,$/bbl
+2023-01,WTI,78.1,$/bbl
+2023-02,WTI,76.8,$/bbl
+2023-03,WTI,73.4,$/bbl
+2023-04,WTI,79.4,$/bbl
+2023-05,WTI,71.6,$/bbl
+2023-06,WTI,70.2,$/bbl
+2023-07,WTI,76.4,$/bbl
+2023-08,WTI,81.4,$/bbl
+2023-09,WTI,89.6,$/bbl
+2023-10,WTI,85.6,$/bbl
+2023-11,WTI,77.4,$/bbl
+2023-12,WTI,72.1,$/bbl
+2024-01,WTI,73.9,$/bbl
+2024-02,WTI,76.7,$/bbl
+2024-03,WTI,80.5,$/bbl
+2024-04,WTI,84.6,$/bbl
+2024-05,WTI,78.8,$/bbl
+2024-06,WTI,78.9,$/bbl
+2024-07,WTI,80.5,$/bbl
+2024-08,WTI,75.6,$/bbl
+2024-09,WTI,69.6,$/bbl
+2024-10,WTI,71.6,$/bbl
+2024-11,WTI,69.7,$/bbl
+2024-12,WTI,69.8,$/bbl
+2025-01,WTI,75.1,$/bbl
+2025-02,WTI,71.3,$/bbl
+2025-03,WTI,67.8,$/bbl
+2025-04,WTI,63.1,$/bbl
+2025-05,WTI,61.0,$/bbl
+2025-06,WTI,67.5,$/bbl
+2025-07,WTI,67.4,$/bbl
+2025-08,WTI,64.1,$/bbl
+2025-09,WTI,63.7,$/bbl
+2025-10,WTI,60.2,$/bbl
+2025-11,WTI,59.6,$/bbl
+2025-12,WTI,57.9,$/bbl
+2026-01,WTI,60.3,$/bbl
+2026-02,WTI,64.6,$/bbl
+2026-03,WTI,91.2,$/bbl
+2026-04,WTI,98.6,$/bbl
+2026-05,WTI,99.1,$/bbl
+2026-06,WTI,81.9,$/bbl
+2026-07,WTI,79.4,$/bbl
+2026-08,WTI,82.7,$/bbl
+2026-09,WTI,96.9,$/bbl
+2026-10,WTI,97.7,$/bbl
+2026-11,WTI,86.9,$/bbl
+1960-01,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1960-02,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1960-03,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1960-04,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1960-05,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1960-06,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1960-07,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1960-08,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1960-09,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1960-10,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1960-11,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1960-12,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1961-01,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1961-02,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1961-03,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1961-04,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1961-05,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1961-06,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1961-07,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1961-08,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1961-09,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1961-10,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1961-11,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1961-12,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1962-01,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1962-02,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1962-03,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1962-04,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1962-05,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1962-06,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1962-07,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1962-08,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1962-09,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1962-10,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1962-11,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1962-12,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1963-01,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1963-02,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1963-03,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1963-04,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1963-05,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1963-06,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1963-07,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1963-08,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1963-09,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1963-10,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1963-11,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1963-12,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1964-01,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1964-02,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1964-03,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1964-04,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1964-05,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1964-06,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1964-07,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1964-08,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1964-09,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1964-10,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1964-11,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1964-12,"World average (Brent, Dubai, WTI)",1.5,$/bbl
+1965-01,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1965-02,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1965-03,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1965-04,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1965-05,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1965-06,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1965-07,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1965-08,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1965-09,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1965-10,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1965-11,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1965-12,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1966-01,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1966-02,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1966-03,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1966-04,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1966-05,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1966-06,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1966-07,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1966-08,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1966-09,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1966-10,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1966-11,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1966-12,"World average (Brent, Dubai, WTI)",1.4,$/bbl
+1967-01,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1967-02,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1967-03,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1967-04,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1967-05,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1967-06,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1967-07,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1967-08,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1967-09,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1967-10,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1967-11,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1967-12,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1968-01,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1968-02,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1968-03,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1968-04,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1968-05,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1968-06,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1968-07,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1968-08,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1968-09,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1968-10,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1968-11,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1968-12,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1969-01,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1969-02,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1969-03,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1969-04,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1969-05,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1969-06,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1969-07,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1969-08,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1969-09,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1969-10,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1969-11,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1969-12,"World average (Brent, Dubai, WTI)",1.3,$/bbl
+1970-01,"World average (Brent, Dubai, WTI)",1.2,$/bbl
+1970-02,"World average (Brent, Dubai, WTI)",1.2,$/bbl
+1970-03,"World average (Brent, Dubai, WTI)",1.2,$/bbl
+1970-04,"World average (Brent, Dubai, WTI)",1.2,$/bbl
+1970-05,"World average (Brent, Dubai, WTI)",1.2,$/bbl
+1970-06,"World average (Brent, Dubai, WTI)",1.2,$/bbl
+1970-07,"World average (Brent, Dubai, WTI)",1.2,$/bbl
+1970-08,"World average (Brent, Dubai, WTI)",1.2,$/bbl
+1970-09,"World average (Brent, Dubai, WTI)",1.2,$/bbl
+1970-10,"World average (Brent, Dubai, WTI)",1.2,$/bbl
+1970-11,"World average (Brent, Dubai, WTI)",1.2,$/bbl
+1970-12,"World average (Brent, Dubai, WTI)",1.2,$/bbl
+1971-01,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1971-02,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1971-03,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1971-04,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1971-05,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1971-06,"World average (Brent, Dubai, WTI)",1.6,$/bbl
+1971-07,"World average (Brent, Dubai, WTI)",1.7,$/bbl
+1971-08,"World average (Brent, Dubai, WTI)",1.7,$/bbl
+1971-09,"World average (Brent, Dubai, WTI)",1.7,$/bbl
+1971-10,"World average (Brent, Dubai, WTI)",1.7,$/bbl
+1971-11,"World average (Brent, Dubai, WTI)",1.7,$/bbl
+1971-12,"World average (Brent, Dubai, WTI)",1.7,$/bbl
+1972-01,"World average (Brent, Dubai, WTI)",1.8,$/bbl
+1972-02,"World average (Brent, Dubai, WTI)",1.8,$/bbl
+1972-03,"World average (Brent, Dubai, WTI)",1.8,$/bbl
+1972-04,"World average (Brent, Dubai, WTI)",1.8,$/bbl
+1972-05,"World average (Brent, Dubai, WTI)",1.8,$/bbl
+1972-06,"World average (Brent, Dubai, WTI)",1.8,$/bbl
+1972-07,"World average (Brent, Dubai, WTI)",1.9,$/bbl
+1972-08,"World average (Brent, Dubai, WTI)",1.9,$/bbl
+1972-09,"World average (Brent, Dubai, WTI)",1.9,$/bbl
+1972-10,"World average (Brent, Dubai, WTI)",1.9,$/bbl
+1972-11,"World average (Brent, Dubai, WTI)",1.9,$/bbl
+1972-12,"World average (Brent, Dubai, WTI)",1.9,$/bbl
+1973-01,"World average (Brent, Dubai, WTI)",2.1,$/bbl
+1973-02,"World average (Brent, Dubai, WTI)",2.1,$/bbl
+1973-03,"World average (Brent, Dubai, WTI)",2.1,$/bbl
+1973-04,"World average (Brent, Dubai, WTI)",2.4,$/bbl
+1973-05,"World average (Brent, Dubai, WTI)",2.4,$/bbl
+1973-06,"World average (Brent, Dubai, WTI)",2.4,$/bbl
+1973-07,"World average (Brent, Dubai, WTI)",2.7,$/bbl
+1973-08,"World average (Brent, Dubai, WTI)",2.7,$/bbl
+1973-09,"World average (Brent, Dubai, WTI)",2.7,$/bbl
+1973-10,"World average (Brent, Dubai, WTI)",4.1,$/bbl
+1973-11,"World average (Brent, Dubai, WTI)",4.1,$/bbl
+1973-12,"World average (Brent, Dubai, WTI)",4.1,$/bbl
+1974-01,"World average (Brent, Dubai, WTI)",13.0,$/bbl
+1974-02,"World average (Brent, Dubai, WTI)",13.0,$/bbl
+1974-03,"World average (Brent, Dubai, WTI)",13.0,$/bbl
+1974-04,"World average (Brent, Dubai, WTI)",10.6,$/bbl
+1974-05,"World average (Brent, Dubai, WTI)",10.6,$/bbl
+1974-06,"World average (Brent, Dubai, WTI)",10.6,$/bbl
+1974-07,"World average (Brent, Dubai, WTI)",10.0,$/bbl
+1974-08,"World average (Brent, Dubai, WTI)",10.0,$/bbl
+1974-09,"World average (Brent, Dubai, WTI)",10.0,$/bbl
+1974-10,"World average (Brent, Dubai, WTI)",10.3,$/bbl
+1974-11,"World average (Brent, Dubai, WTI)",10.3,$/bbl
+1974-12,"World average (Brent, Dubai, WTI)",10.3,$/bbl
+1975-01,"World average (Brent, Dubai, WTI)",10.4,$/bbl
+1975-02,"World average (Brent, Dubai, WTI)",10.4,$/bbl
+1975-03,"World average (Brent, Dubai, WTI)",10.4,$/bbl
+1975-04,"World average (Brent, Dubai, WTI)",10.4,$/bbl
+1975-05,"World average (Brent, Dubai, WTI)",10.4,$/bbl
+1975-06,"World average (Brent, Dubai, WTI)",10.4,$/bbl
+1975-07,"World average (Brent, Dubai, WTI)",10.4,$/bbl
+1975-08,"World average (Brent, Dubai, WTI)",10.4,$/bbl
+1975-09,"World average (Brent, Dubai, WTI)",10.4,$/bbl
+1975-10,"World average (Brent, Dubai, WTI)",10.5,$/bbl
+1975-11,"World average (Brent, Dubai, WTI)",10.5,$/bbl
+1975-12,"World average (Brent, Dubai, WTI)",10.5,$/bbl
+1976-01,"World average (Brent, Dubai, WTI)",11.5,$/bbl
+1976-02,"World average (Brent, Dubai, WTI)",11.5,$/bbl
+1976-03,"World average (Brent, Dubai, WTI)",11.5,$/bbl
+1976-04,"World average (Brent, Dubai, WTI)",11.5,$/bbl
+1976-05,"World average (Brent, Dubai, WTI)",11.5,$/bbl
+1976-06,"World average (Brent, Dubai, WTI)",11.5,$/bbl
+1976-07,"World average (Brent, Dubai, WTI)",11.6,$/bbl
+1976-08,"World average (Brent, Dubai, WTI)",11.6,$/bbl
+1976-09,"World average (Brent, Dubai, WTI)",11.6,$/bbl
+1976-10,"World average (Brent, Dubai, WTI)",11.9,$/bbl
+1976-11,"World average (Brent, Dubai, WTI)",11.9,$/bbl
+1976-12,"World average (Brent, Dubai, WTI)",11.9,$/bbl
+1977-01,"World average (Brent, Dubai, WTI)",12.5,$/bbl
+1977-02,"World average (Brent, Dubai, WTI)",12.5,$/bbl
+1977-03,"World average (Brent, Dubai, WTI)",12.5,$/bbl
+1977-04,"World average (Brent, Dubai, WTI)",12.4,$/bbl
+1977-05,"World average (Brent, Dubai, WTI)",12.4,$/bbl
+1977-06,"World average (Brent, Dubai, WTI)",12.4,$/bbl
+1977-07,"World average (Brent, Dubai, WTI)",12.6,$/bbl
+1977-08,"World average (Brent, Dubai, WTI)",12.6,$/bbl
+1977-09,"World average (Brent, Dubai, WTI)",12.6,$/bbl
+1977-10,"World average (Brent, Dubai, WTI)",12.7,$/bbl
+1977-11,"World average (Brent, Dubai, WTI)",12.7,$/bbl
+1977-12,"World average (Brent, Dubai, WTI)",12.7,$/bbl
+1978-01,"World average (Brent, Dubai, WTI)",12.7,$/bbl
+1978-02,"World average (Brent, Dubai, WTI)",12.7,$/bbl
+1978-03,"World average (Brent, Dubai, WTI)",12.7,$/bbl
+1978-04,"World average (Brent, Dubai, WTI)",12.7,$/bbl
+1978-05,"World average (Brent, Dubai, WTI)",12.7,$/bbl
+1978-06,"World average (Brent, Dubai, WTI)",12.7,$/bbl
+1978-07,"World average (Brent, Dubai, WTI)",12.8,$/bbl
+1978-08,"World average (Brent, Dubai, WTI)",12.8,$/bbl
+1978-09,"World average (Brent, Dubai, WTI)",12.8,$/bbl
+1978-10,"World average (Brent, Dubai, WTI)",12.9,$/bbl
+1978-11,"World average (Brent, Dubai, WTI)",13.2,$/bbl
+1978-12,"World average (Brent, Dubai, WTI)",14.5,$/bbl
+1979-01,"World average (Brent, Dubai, WTI)",17.5,$/bbl
+1979-02,"World average (Brent, Dubai, WTI)",20.8,$/bbl
+1979-03,"World average (Brent, Dubai, WTI)",22.0,$/bbl
+1979-04,"World average (Brent, Dubai, WTI)",22.4,$/bbl
+1979-05,"World average (Brent, Dubai, WTI)",33.5,$/bbl
+1979-06,"World average (Brent, Dubai, WTI)",34.7,$/bbl
+1979-07,"World average (Brent, Dubai, WTI)",33.5,$/bbl
+1979-08,"World average (Brent, Dubai, WTI)",34.0,$/bbl
+1979-09,"World average (Brent, Dubai, WTI)",35.5,$/bbl
+1979-10,"World average (Brent, Dubai, WTI)",37.3,$/bbl
+1979-11,"World average (Brent, Dubai, WTI)",40.8,$/bbl
+1979-12,"World average (Brent, Dubai, WTI)",39.8,$/bbl
+1980-01,"World average (Brent, Dubai, WTI)",39.0,$/bbl
+1980-02,"World average (Brent, Dubai, WTI)",37.3,$/bbl
+1980-03,"World average (Brent, Dubai, WTI)",37.0,$/bbl
+1980-04,"World average (Brent, Dubai, WTI)",36.6,$/bbl
+1980-05,"World average (Brent, Dubai, WTI)",37.0,$/bbl
+1980-06,"World average (Brent, Dubai, WTI)",37.0,$/bbl
+1980-07,"World average (Brent, Dubai, WTI)",35.4,$/bbl
+1980-08,"World average (Brent, Dubai, WTI)",32.9,$/bbl
+1980-09,"World average (Brent, Dubai, WTI)",32.8,$/bbl
+1980-10,"World average (Brent, Dubai, WTI)",37.4,$/bbl
+1980-11,"World average (Brent, Dubai, WTI)",40.3,$/bbl
+1980-12,"World average (Brent, Dubai, WTI)",39.8,$/bbl
+1981-01,"World average (Brent, Dubai, WTI)",39.8,$/bbl
+1981-02,"World average (Brent, Dubai, WTI)",37.9,$/bbl
+1981-03,"World average (Brent, Dubai, WTI)",37.6,$/bbl
+1981-04,"World average (Brent, Dubai, WTI)",36.4,$/bbl
+1981-05,"World average (Brent, Dubai, WTI)",34.3,$/bbl
+1981-06,"World average (Brent, Dubai, WTI)",32.7,$/bbl
+1981-07,"World average (Brent, Dubai, WTI)",33.5,$/bbl
+1981-08,"World average (Brent, Dubai, WTI)",34.0,$/bbl
+1981-09,"World average (Brent, Dubai, WTI)",34.0,$/bbl
+1981-10,"World average (Brent, Dubai, WTI)",34.6,$/bbl
+1981-11,"World average (Brent, Dubai, WTI)",35.7,$/bbl
+1981-12,"World average (Brent, Dubai, WTI)",35.4,$/bbl
+1982-01,"World average (Brent, Dubai, WTI)",35.0,$/bbl
+1982-02,"World average (Brent, Dubai, WTI)",32.3,$/bbl
+1982-03,"World average (Brent, Dubai, WTI)",30.2,$/bbl
+1982-04,"World average (Brent, Dubai, WTI)",31.6,$/bbl
+1982-05,"World average (Brent, Dubai, WTI)",33.0,$/bbl
+1982-06,"World average (Brent, Dubai, WTI)",32.8,$/bbl
+1982-07,"World average (Brent, Dubai, WTI)",32.9,$/bbl
+1982-08,"World average (Brent, Dubai, WTI)",32.4,$/bbl
+1982-09,"World average (Brent, Dubai, WTI)",33.5,$/bbl
+1982-10,"World average (Brent, Dubai, WTI)",33.8,$/bbl
+1982-11,"World average (Brent, Dubai, WTI)",32.8,$/bbl
+1982-12,"World average (Brent, Dubai, WTI)",31.5,$/bbl
+1983-01,"World average (Brent, Dubai, WTI)",30.7,$/bbl
+1983-02,"World average (Brent, Dubai, WTI)",29.1,$/bbl
+1983-03,"World average (Brent, Dubai, WTI)",28.3,$/bbl
+1983-04,"World average (Brent, Dubai, WTI)",29.7,$/bbl
+1983-05,"World average (Brent, Dubai, WTI)",29.4,$/bbl
+1983-06,"World average (Brent, Dubai, WTI)",30.0,$/bbl
+1983-07,"World average (Brent, Dubai, WTI)",30.5,$/bbl
+1983-08,"World average (Brent, Dubai, WTI)",30.7,$/bbl
+1983-09,"World average (Brent, Dubai, WTI)",30.1,$/bbl
+1983-10,"World average (Brent, Dubai, WTI)",29.6,$/bbl
+1983-11,"World average (Brent, Dubai, WTI)",29.2,$/bbl
+1983-12,"World average (Brent, Dubai, WTI)",28.8,$/bbl
+1984-01,"World average (Brent, Dubai, WTI)",29.0,$/bbl
+1984-02,"World average (Brent, Dubai, WTI)",29.2,$/bbl
+1984-03,"World average (Brent, Dubai, WTI)",29.5,$/bbl
+1984-04,"World average (Brent, Dubai, WTI)",29.6,$/bbl
+1984-05,"World average (Brent, Dubai, WTI)",29.5,$/bbl
+1984-06,"World average (Brent, Dubai, WTI)",29.1,$/bbl
+1984-07,"World average (Brent, Dubai, WTI)",28.0,$/bbl
+1984-08,"World average (Brent, Dubai, WTI)",28.2,$/bbl
+1984-09,"World average (Brent, Dubai, WTI)",28.4,$/bbl
+1984-10,"World average (Brent, Dubai, WTI)",27.9,$/bbl
+1984-11,"World average (Brent, Dubai, WTI)",27.7,$/bbl
+1984-12,"World average (Brent, Dubai, WTI)",26.8,$/bbl
+1985-01,"World average (Brent, Dubai, WTI)",26.6,$/bbl
+1985-02,"World average (Brent, Dubai, WTI)",27.6,$/bbl
+1985-03,"World average (Brent, Dubai, WTI)",27.9,$/bbl
+1985-04,"World average (Brent, Dubai, WTI)",27.8,$/bbl
+1985-05,"World average (Brent, Dubai, WTI)",26.7,$/bbl
+1985-06,"World average (Brent, Dubai, WTI)",26.4,$/bbl
+1985-07,"World average (Brent, Dubai, WTI)",26.4,$/bbl
+1985-08,"World average (Brent, Dubai, WTI)",27.0,$/bbl
+1985-09,"World average (Brent, Dubai, WTI)",27.0,$/bbl
+1985-10,"World average (Brent, Dubai, WTI)",27.8,$/bbl
+1985-11,"World average (Brent, Dubai, WTI)",28.6,$/bbl
+1985-12,"World average (Brent, Dubai, WTI)",26.5,$/bbl
+1986-01,"World average (Brent, Dubai, WTI)",24.7,$/bbl
+1986-02,"World average (Brent, Dubai, WTI)",15.9,$/bbl
+1986-03,"World average (Brent, Dubai, WTI)",12.7,$/bbl
+1986-04,"World average (Brent, Dubai, WTI)",11.9,$/bbl
+1986-05,"World average (Brent, Dubai, WTI)",13.7,$/bbl
+1986-06,"World average (Brent, Dubai, WTI)",11.9,$/bbl
+1986-07,"World average (Brent, Dubai, WTI)",9.6,$/bbl
+1986-08,"World average (Brent, Dubai, WTI)",13.7,$/bbl
+1986-09,"World average (Brent, Dubai, WTI)",14.1,$/bbl
+1986-10,"World average (Brent, Dubai, WTI)",14.0,$/bbl
+1986-11,"World average (Brent, Dubai, WTI)",14.5,$/bbl
+1986-12,"World average (Brent, Dubai, WTI)",15.7,$/bbl
+1987-01,"World average (Brent, Dubai, WTI)",18.1,$/bbl
+1987-02,"World average (Brent, Dubai, WTI)",17.3,$/bbl
+1987-03,"World average (Brent, Dubai, WTI)",17.8,$/bbl
+1987-04,"World average (Brent, Dubai, WTI)",17.9,$/bbl
+1987-05,"World average (Brent, Dubai, WTI)",18.4,$/bbl
+1987-06,"World average (Brent, Dubai, WTI)",18.7,$/bbl
+1987-07,"World average (Brent, Dubai, WTI)",19.6,$/bbl
+1987-08,"World average (Brent, Dubai, WTI)",18.8,$/bbl
+1987-09,"World average (Brent, Dubai, WTI)",18.3,$/bbl
+1987-10,"World average (Brent, Dubai, WTI)",18.6,$/bbl
+1987-11,"World average (Brent, Dubai, WTI)",17.8,$/bbl
+1987-12,"World average (Brent, Dubai, WTI)",16.6,$/bbl
+1988-01,"World average (Brent, Dubai, WTI)",16.5,$/bbl
+1988-02,"World average (Brent, Dubai, WTI)",15.9,$/bbl
+1988-03,"World average (Brent, Dubai, WTI)",14.8,$/bbl
+1988-04,"World average (Brent, Dubai, WTI)",16.5,$/bbl
+1988-05,"World average (Brent, Dubai, WTI)",16.2,$/bbl
+1988-06,"World average (Brent, Dubai, WTI)",15.3,$/bbl
+1988-07,"World average (Brent, Dubai, WTI)",14.5,$/bbl
+1988-08,"World average (Brent, Dubai, WTI)",14.6,$/bbl
+1988-09,"World average (Brent, Dubai, WTI)",13.1,$/bbl
+1988-10,"World average (Brent, Dubai, WTI)",12.2,$/bbl
+1988-11,"World average (Brent, Dubai, WTI)",12.5,$/bbl
+1988-12,"World average (Brent, Dubai, WTI)",14.7,$/bbl
+1989-01,"World average (Brent, Dubai, WTI)",16.5,$/bbl
+1989-02,"World average (Brent, Dubai, WTI)",16.4,$/bbl
+1989-03,"World average (Brent, Dubai, WTI)",18.0,$/bbl
+1989-04,"World average (Brent, Dubai, WTI)",19.2,$/bbl
+1989-05,"World average (Brent, Dubai, WTI)",18.0,$/bbl
+1989-06,"World average (Brent, Dubai, WTI)",17.6,$/bbl
+1989-07,"World average (Brent, Dubai, WTI)",17.7,$/bbl
+1989-08,"World average (Brent, Dubai, WTI)",16.9,$/bbl
+1989-09,"World average (Brent, Dubai, WTI)",17.7,$/bbl
+1989-10,"World average (Brent, Dubai, WTI)",18.4,$/bbl
+1989-11,"World average (Brent, Dubai, WTI)",18.4,$/bbl
+1989-12,"World average (Brent, Dubai, WTI)",19.4,$/bbl
+1990-01,"World average (Brent, Dubai, WTI)",20.4,$/bbl
+1990-02,"World average (Brent, Dubai, WTI)",19.6,$/bbl
+1990-03,"World average (Brent, Dubai, WTI)",18.2,$/bbl
+1990-04,"World average (Brent, Dubai, WTI)",16.6,$/bbl
+1990-05,"World average (Brent, Dubai, WTI)",16.6,$/bbl
+1990-06,"World average (Brent, Dubai, WTI)",15.3,$/bbl
+1990-07,"World average (Brent, Dubai, WTI)",17.2,$/bbl
+1990-08,"World average (Brent, Dubai, WTI)",26.4,$/bbl
+1990-09,"World average (Brent, Dubai, WTI)",32.7,$/bbl
+1990-10,"World average (Brent, Dubai, WTI)",34.5,$/bbl
+1990-11,"World average (Brent, Dubai, WTI)",31.1,$/bbl
+1990-12,"World average (Brent, Dubai, WTI)",26.1,$/bbl
+1991-01,"World average (Brent, Dubai, WTI)",22.6,$/bbl
+1991-02,"World average (Brent, Dubai, WTI)",18.1,$/bbl
+1991-03,"World average (Brent, Dubai, WTI)",18.1,$/bbl
+1991-04,"World average (Brent, Dubai, WTI)",18.5,$/bbl
+1991-05,"World average (Brent, Dubai, WTI)",18.8,$/bbl
+1991-06,"World average (Brent, Dubai, WTI)",17.9,$/bbl
+1991-07,"World average (Brent, Dubai, WTI)",19.1,$/bbl
+1991-08,"World average (Brent, Dubai, WTI)",19.4,$/bbl
+1991-09,"World average (Brent, Dubai, WTI)",20.1,$/bbl
+1991-10,"World average (Brent, Dubai, WTI)",21.5,$/bbl
+1991-11,"World average (Brent, Dubai, WTI)",20.8,$/bbl
+1991-12,"World average (Brent, Dubai, WTI)",17.8,$/bbl
+1992-01,"World average (Brent, Dubai, WTI)",17.4,$/bbl
+1992-02,"World average (Brent, Dubai, WTI)",17.6,$/bbl
+1992-03,"World average (Brent, Dubai, WTI)",17.5,$/bbl
+1992-04,"World average (Brent, Dubai, WTI)",18.6,$/bbl
+1992-05,"World average (Brent, Dubai, WTI)",19.5,$/bbl
+1992-06,"World average (Brent, Dubai, WTI)",20.8,$/bbl
+1992-07,"World average (Brent, Dubai, WTI)",20.2,$/bbl
+1992-08,"World average (Brent, Dubai, WTI)",19.6,$/bbl
+1992-09,"World average (Brent, Dubai, WTI)",20.2,$/bbl
+1992-10,"World average (Brent, Dubai, WTI)",20.1,$/bbl
+1992-11,"World average (Brent, Dubai, WTI)",18.9,$/bbl
+1992-12,"World average (Brent, Dubai, WTI)",17.9,$/bbl
+1993-01,"World average (Brent, Dubai, WTI)",17.2,$/bbl
+1993-02,"World average (Brent, Dubai, WTI)",18.2,$/bbl
+1993-03,"World average (Brent, Dubai, WTI)",18.5,$/bbl
+1993-04,"World average (Brent, Dubai, WTI)",18.4,$/bbl
+1993-05,"World average (Brent, Dubai, WTI)",18.2,$/bbl
+1993-06,"World average (Brent, Dubai, WTI)",17.5,$/bbl
+1993-07,"World average (Brent, Dubai, WTI)",16.3,$/bbl
+1993-08,"World average (Brent, Dubai, WTI)",16.5,$/bbl
+1993-09,"World average (Brent, Dubai, WTI)",15.9,$/bbl
+1993-10,"World average (Brent, Dubai, WTI)",16.5,$/bbl
+1993-11,"World average (Brent, Dubai, WTI)",15.2,$/bbl
+1993-12,"World average (Brent, Dubai, WTI)",13.8,$/bbl
+1994-01,"World average (Brent, Dubai, WTI)",14.1,$/bbl
+1994-02,"World average (Brent, Dubai, WTI)",13.8,$/bbl
+1994-03,"World average (Brent, Dubai, WTI)",13.6,$/bbl
+1994-04,"World average (Brent, Dubai, WTI)",15.1,$/bbl
+1994-05,"World average (Brent, Dubai, WTI)",16.3,$/bbl
+1994-06,"World average (Brent, Dubai, WTI)",17.2,$/bbl
+1994-07,"World average (Brent, Dubai, WTI)",17.9,$/bbl
+1994-08,"World average (Brent, Dubai, WTI)",17.0,$/bbl
+1994-09,"World average (Brent, Dubai, WTI)",16.2,$/bbl
+1994-10,"World average (Brent, Dubai, WTI)",16.5,$/bbl
+1994-11,"World average (Brent, Dubai, WTI)",17.1,$/bbl
+1994-12,"World average (Brent, Dubai, WTI)",15.9,$/bbl
+1995-01,"World average (Brent, Dubai, WTI)",16.9,$/bbl
+1995-02,"World average (Brent, Dubai, WTI)",17.4,$/bbl
+1995-03,"World average (Brent, Dubai, WTI)",17.3,$/bbl
+1995-04,"World average (Brent, Dubai, WTI)",18.6,$/bbl
+1995-05,"World average (Brent, Dubai, WTI)",18.4,$/bbl
+1995-06,"World average (Brent, Dubai, WTI)",17.4,$/bbl
+1995-07,"World average (Brent, Dubai, WTI)",16.1,$/bbl
+1995-08,"World average (Brent, Dubai, WTI)",16.5,$/bbl
+1995-09,"World average (Brent, Dubai, WTI)",16.8,$/bbl
+1995-10,"World average (Brent, Dubai, WTI)",16.1,$/bbl
+1995-11,"World average (Brent, Dubai, WTI)",16.7,$/bbl
+1995-12,"World average (Brent, Dubai, WTI)",17.9,$/bbl
+1996-01,"World average (Brent, Dubai, WTI)",17.8,$/bbl
+1996-02,"World average (Brent, Dubai, WTI)",17.7,$/bbl
+1996-03,"World average (Brent, Dubai, WTI)",19.4,$/bbl
+1996-04,"World average (Brent, Dubai, WTI)",20.7,$/bbl
+1996-05,"World average (Brent, Dubai, WTI)",19.1,$/bbl
+1996-06,"World average (Brent, Dubai, WTI)",18.5,$/bbl
+1996-07,"World average (Brent, Dubai, WTI)",19.6,$/bbl
+1996-08,"World average (Brent, Dubai, WTI)",20.4,$/bbl
+1996-09,"World average (Brent, Dubai, WTI)",22.3,$/bbl
+1996-10,"World average (Brent, Dubai, WTI)",23.6,$/bbl
+1996-11,"World average (Brent, Dubai, WTI)",22.4,$/bbl
+1996-12,"World average (Brent, Dubai, WTI)",23.6,$/bbl
+1997-01,"World average (Brent, Dubai, WTI)",23.2,$/bbl
+1997-02,"World average (Brent, Dubai, WTI)",20.4,$/bbl
+1997-03,"World average (Brent, Dubai, WTI)",19.3,$/bbl
+1997-04,"World average (Brent, Dubai, WTI)",17.9,$/bbl
+1997-05,"World average (Brent, Dubai, WTI)",19.4,$/bbl
+1997-06,"World average (Brent, Dubai, WTI)",17.9,$/bbl
+1997-07,"World average (Brent, Dubai, WTI)",18.3,$/bbl
+1997-08,"World average (Brent, Dubai, WTI)",18.7,$/bbl
+1997-09,"World average (Brent, Dubai, WTI)",18.7,$/bbl
+1997-10,"World average (Brent, Dubai, WTI)",20.0,$/bbl
+1997-11,"World average (Brent, Dubai, WTI)",19.1,$/bbl
+1997-12,"World average (Brent, Dubai, WTI)",17.1,$/bbl
+1998-01,"World average (Brent, Dubai, WTI)",15.0,$/bbl
+1998-02,"World average (Brent, Dubai, WTI)",14.1,$/bbl
+1998-03,"World average (Brent, Dubai, WTI)",13.1,$/bbl
+1998-04,"World average (Brent, Dubai, WTI)",13.5,$/bbl
+1998-05,"World average (Brent, Dubai, WTI)",14.0,$/bbl
+1998-06,"World average (Brent, Dubai, WTI)",12.5,$/bbl
+1998-07,"World average (Brent, Dubai, WTI)",12.7,$/bbl
+1998-08,"World average (Brent, Dubai, WTI)",12.5,$/bbl
+1998-09,"World average (Brent, Dubai, WTI)",13.8,$/bbl
+1998-10,"World average (Brent, Dubai, WTI)",13.3,$/bbl
+1998-11,"World average (Brent, Dubai, WTI)",11.9,$/bbl
+1998-12,"World average (Brent, Dubai, WTI)",10.4,$/bbl
+1999-01,"World average (Brent, Dubai, WTI)",11.4,$/bbl
+1999-02,"World average (Brent, Dubai, WTI)",10.8,$/bbl
+1999-03,"World average (Brent, Dubai, WTI)",13.2,$/bbl
+1999-04,"World average (Brent, Dubai, WTI)",15.9,$/bbl
+1999-05,"World average (Brent, Dubai, WTI)",16.1,$/bbl
+1999-06,"World average (Brent, Dubai, WTI)",16.4,$/bbl
+1999-07,"World average (Brent, Dubai, WTI)",19.0,$/bbl
+1999-08,"World average (Brent, Dubai, WTI)",20.3,$/bbl
+1999-09,"World average (Brent, Dubai, WTI)",22.7,$/bbl
+1999-10,"World average (Brent, Dubai, WTI)",22.0,$/bbl
+1999-11,"World average (Brent, Dubai, WTI)",24.2,$/bbl
+1999-12,"World average (Brent, Dubai, WTI)",25.1,$/bbl
+2000-01,"World average (Brent, Dubai, WTI)",25.3,$/bbl
+2000-02,"World average (Brent, Dubai, WTI)",27.2,$/bbl
+2000-03,"World average (Brent, Dubai, WTI)",27.5,$/bbl
+2000-04,"World average (Brent, Dubai, WTI)",23.5,$/bbl
+2000-05,"World average (Brent, Dubai, WTI)",27.2,$/bbl
+2000-06,"World average (Brent, Dubai, WTI)",29.6,$/bbl
+2000-07,"World average (Brent, Dubai, WTI)",28.2,$/bbl
+2000-08,"World average (Brent, Dubai, WTI)",29.3,$/bbl
+2000-09,"World average (Brent, Dubai, WTI)",32.1,$/bbl
+2000-10,"World average (Brent, Dubai, WTI)",31.4,$/bbl
+2000-11,"World average (Brent, Dubai, WTI)",32.3,$/bbl
+2000-12,"World average (Brent, Dubai, WTI)",25.2,$/bbl
+2001-01,"World average (Brent, Dubai, WTI)",26.0,$/bbl
+2001-02,"World average (Brent, Dubai, WTI)",27.2,$/bbl
+2001-03,"World average (Brent, Dubai, WTI)",25.0,$/bbl
+2001-04,"World average (Brent, Dubai, WTI)",25.7,$/bbl
+2001-05,"World average (Brent, Dubai, WTI)",27.5,$/bbl
+2001-06,"World average (Brent, Dubai, WTI)",27.0,$/bbl
+2001-07,"World average (Brent, Dubai, WTI)",24.8,$/bbl
+2001-08,"World average (Brent, Dubai, WTI)",25.8,$/bbl
+2001-09,"World average (Brent, Dubai, WTI)",25.2,$/bbl
+2001-10,"World average (Brent, Dubai, WTI)",20.7,$/bbl
+2001-11,"World average (Brent, Dubai, WTI)",18.7,$/bbl
+2001-12,"World average (Brent, Dubai, WTI)",18.5,$/bbl
+2002-01,"World average (Brent, Dubai, WTI)",19.2,$/bbl
+2002-02,"World average (Brent, Dubai, WTI)",20.0,$/bbl
+2002-03,"World average (Brent, Dubai, WTI)",23.6,$/bbl
+2002-04,"World average (Brent, Dubai, WTI)",25.4,$/bbl
+2002-05,"World average (Brent, Dubai, WTI)",25.7,$/bbl
+2002-06,"World average (Brent, Dubai, WTI)",24.5,$/bbl
+2002-07,"World average (Brent, Dubai, WTI)",25.8,$/bbl
+2002-08,"World average (Brent, Dubai, WTI)",26.8,$/bbl
+2002-09,"World average (Brent, Dubai, WTI)",28.3,$/bbl
+2002-10,"World average (Brent, Dubai, WTI)",27.5,$/bbl
+2002-11,"World average (Brent, Dubai, WTI)",24.5,$/bbl
+2002-12,"World average (Brent, Dubai, WTI)",27.9,$/bbl
+2003-01,"World average (Brent, Dubai, WTI)",30.8,$/bbl
+2003-02,"World average (Brent, Dubai, WTI)",32.9,$/bbl
+2003-03,"World average (Brent, Dubai, WTI)",30.4,$/bbl
+2003-04,"World average (Brent, Dubai, WTI)",25.6,$/bbl
+2003-05,"World average (Brent, Dubai, WTI)",26.1,$/bbl
+2003-06,"World average (Brent, Dubai, WTI)",27.9,$/bbl
+2003-07,"World average (Brent, Dubai, WTI)",28.6,$/bbl
+2003-08,"World average (Brent, Dubai, WTI)",29.7,$/bbl
+2003-09,"World average (Brent, Dubai, WTI)",26.9,$/bbl
+2003-10,"World average (Brent, Dubai, WTI)",29.0,$/bbl
+2003-11,"World average (Brent, Dubai, WTI)",29.1,$/bbl
+2003-12,"World average (Brent, Dubai, WTI)",30.0,$/bbl
+2004-01,"World average (Brent, Dubai, WTI)",31.4,$/bbl
+2004-02,"World average (Brent, Dubai, WTI)",31.3,$/bbl
+2004-03,"World average (Brent, Dubai, WTI)",33.7,$/bbl
+2004-04,"World average (Brent, Dubai, WTI)",33.7,$/bbl
+2004-05,"World average (Brent, Dubai, WTI)",37.6,$/bbl
+2004-06,"World average (Brent, Dubai, WTI)",35.5,$/bbl
+2004-07,"World average (Brent, Dubai, WTI)",37.9,$/bbl
+2004-08,"World average (Brent, Dubai, WTI)",42.1,$/bbl
+2004-09,"World average (Brent, Dubai, WTI)",41.6,$/bbl
+2004-10,"World average (Brent, Dubai, WTI)",46.9,$/bbl
+2004-11,"World average (Brent, Dubai, WTI)",42.1,$/bbl
+2004-12,"World average (Brent, Dubai, WTI)",39.0,$/bbl
+2005-01,"World average (Brent, Dubai, WTI)",43.0,$/bbl
+2005-02,"World average (Brent, Dubai, WTI)",44.8,$/bbl
+2005-03,"World average (Brent, Dubai, WTI)",50.9,$/bbl
+2005-04,"World average (Brent, Dubai, WTI)",50.6,$/bbl
+2005-05,"World average (Brent, Dubai, WTI)",47.8,$/bbl
+2005-06,"World average (Brent, Dubai, WTI)",53.9,$/bbl
+2005-07,"World average (Brent, Dubai, WTI)",56.4,$/bbl
+2005-08,"World average (Brent, Dubai, WTI)",61.9,$/bbl
+2005-09,"World average (Brent, Dubai, WTI)",61.7,$/bbl
+2005-10,"World average (Brent, Dubai, WTI)",58.2,$/bbl
+2005-11,"World average (Brent, Dubai, WTI)",55.0,$/bbl
+2005-12,"World average (Brent, Dubai, WTI)",56.4,$/bbl
+2006-01,"World average (Brent, Dubai, WTI)",62.5,$/bbl
+2006-02,"World average (Brent, Dubai, WTI)",59.7,$/bbl
+2006-03,"World average (Brent, Dubai, WTI)",60.9,$/bbl
+2006-04,"World average (Brent, Dubai, WTI)",68.0,$/bbl
+2006-05,"World average (Brent, Dubai, WTI)",68.7,$/bbl
+2006-06,"World average (Brent, Dubai, WTI)",68.3,$/bbl
+2006-07,"World average (Brent, Dubai, WTI)",72.5,$/bbl
+2006-08,"World average (Brent, Dubai, WTI)",71.8,$/bbl
+2006-09,"World average (Brent, Dubai, WTI)",62.1,$/bbl
+2006-10,"World average (Brent, Dubai, WTI)",57.9,$/bbl
+2006-11,"World average (Brent, Dubai, WTI)",58.1,$/bbl
+2006-12,"World average (Brent, Dubai, WTI)",61.0,$/bbl
+2007-01,"World average (Brent, Dubai, WTI)",53.5,$/bbl
+2007-02,"World average (Brent, Dubai, WTI)",57.6,$/bbl
+2007-03,"World average (Brent, Dubai, WTI)",60.6,$/bbl
+2007-04,"World average (Brent, Dubai, WTI)",65.1,$/bbl
+2007-05,"World average (Brent, Dubai, WTI)",65.2,$/bbl
+2007-06,"World average (Brent, Dubai, WTI)",68.2,$/bbl
+2007-07,"World average (Brent, Dubai, WTI)",73.6,$/bbl
+2007-08,"World average (Brent, Dubai, WTI)",70.1,$/bbl
+2007-09,"World average (Brent, Dubai, WTI)",76.8,$/bbl
+2007-10,"World average (Brent, Dubai, WTI)",82.0,$/bbl
+2007-11,"World average (Brent, Dubai, WTI)",91.3,$/bbl
+2007-12,"World average (Brent, Dubai, WTI)",89.5,$/bbl
+2008-01,"World average (Brent, Dubai, WTI)",90.7,$/bbl
+2008-02,"World average (Brent, Dubai, WTI)",93.4,$/bbl
+2008-03,"World average (Brent, Dubai, WTI)",101.8,$/bbl
+2008-04,"World average (Brent, Dubai, WTI)",108.8,$/bbl
+2008-05,"World average (Brent, Dubai, WTI)",122.6,$/bbl
+2008-06,"World average (Brent, Dubai, WTI)",131.5,$/bbl
+2008-07,"World average (Brent, Dubai, WTI)",132.8,$/bbl
+2008-08,"World average (Brent, Dubai, WTI)",114.6,$/bbl
+2008-09,"World average (Brent, Dubai, WTI)",99.7,$/bbl
+2008-10,"World average (Brent, Dubai, WTI)",72.7,$/bbl
+2008-11,"World average (Brent, Dubai, WTI)",54.0,$/bbl
+2008-12,"World average (Brent, Dubai, WTI)",41.3,$/bbl
+2009-01,"World average (Brent, Dubai, WTI)",43.9,$/bbl
+2009-02,"World average (Brent, Dubai, WTI)",41.8,$/bbl
+2009-03,"World average (Brent, Dubai, WTI)",46.6,$/bbl
+2009-04,"World average (Brent, Dubai, WTI)",50.3,$/bbl
+2009-05,"World average (Brent, Dubai, WTI)",58.2,$/bbl
+2009-06,"World average (Brent, Dubai, WTI)",69.1,$/bbl
+2009-07,"World average (Brent, Dubai, WTI)",64.7,$/bbl
+2009-08,"World average (Brent, Dubai, WTI)",71.6,$/bbl
+2009-09,"World average (Brent, Dubai, WTI)",68.3,$/bbl
+2009-10,"World average (Brent, Dubai, WTI)",74.1,$/bbl
+2009-11,"World average (Brent, Dubai, WTI)",77.6,$/bbl
+2009-12,"World average (Brent, Dubai, WTI)",74.9,$/bbl
+2010-01,"World average (Brent, Dubai, WTI)",77.1,$/bbl
+2010-02,"World average (Brent, Dubai, WTI)",74.8,$/bbl
+2010-03,"World average (Brent, Dubai, WTI)",79.3,$/bbl
+2010-04,"World average (Brent, Dubai, WTI)",84.2,$/bbl
+2010-05,"World average (Brent, Dubai, WTI)",75.6,$/bbl
+2010-06,"World average (Brent, Dubai, WTI)",74.7,$/bbl
+2010-07,"World average (Brent, Dubai, WTI)",74.6,$/bbl
+2010-08,"World average (Brent, Dubai, WTI)",75.8,$/bbl
+2010-09,"World average (Brent, Dubai, WTI)",76.1,$/bbl
+2010-10,"World average (Brent, Dubai, WTI)",81.7,$/bbl
+2010-11,"World average (Brent, Dubai, WTI)",84.5,$/bbl
+2010-12,"World average (Brent, Dubai, WTI)",90.0,$/bbl
+2011-01,"World average (Brent, Dubai, WTI)",92.7,$/bbl
+2011-02,"World average (Brent, Dubai, WTI)",97.9,$/bbl
+2011-03,"World average (Brent, Dubai, WTI)",108.6,$/bbl
+2011-04,"World average (Brent, Dubai, WTI)",116.2,$/bbl
+2011-05,"World average (Brent, Dubai, WTI)",108.1,$/bbl
+2011-06,"World average (Brent, Dubai, WTI)",105.8,$/bbl
+2011-07,"World average (Brent, Dubai, WTI)",107.9,$/bbl
+2011-08,"World average (Brent, Dubai, WTI)",100.5,$/bbl
+2011-09,"World average (Brent, Dubai, WTI)",100.8,$/bbl
+2011-10,"World average (Brent, Dubai, WTI)",99.8,$/bbl
+2011-11,"World average (Brent, Dubai, WTI)",105.4,$/bbl
+2011-12,"World average (Brent, Dubai, WTI)",104.2,$/bbl
+2012-01,"World average (Brent, Dubai, WTI)",107.1,$/bbl
+2012-02,"World average (Brent, Dubai, WTI)",112.7,$/bbl
+2012-03,"World average (Brent, Dubai, WTI)",117.8,$/bbl
+2012-04,"World average (Brent, Dubai, WTI)",113.7,$/bbl
+2012-05,"World average (Brent, Dubai, WTI)",104.1,$/bbl
+2012-06,"World average (Brent, Dubai, WTI)",90.7,$/bbl
+2012-07,"World average (Brent, Dubai, WTI)",96.8,$/bbl
+2012-08,"World average (Brent, Dubai, WTI)",105.3,$/bbl
+2012-09,"World average (Brent, Dubai, WTI)",106.3,$/bbl
+2012-10,"World average (Brent, Dubai, WTI)",103.4,$/bbl
+2012-11,"World average (Brent, Dubai, WTI)",101.2,$/bbl
+2012-12,"World average (Brent, Dubai, WTI)",101.2,$/bbl
+2013-01,"World average (Brent, Dubai, WTI)",105.1,$/bbl
+2013-02,"World average (Brent, Dubai, WTI)",107.6,$/bbl
+2013-03,"World average (Brent, Dubai, WTI)",102.5,$/bbl
+2013-04,"World average (Brent, Dubai, WTI)",98.9,$/bbl
+2013-05,"World average (Brent, Dubai, WTI)",99.4,$/bbl
+2013-06,"World average (Brent, Dubai, WTI)",99.7,$/bbl
+2013-07,"World average (Brent, Dubai, WTI)",105.3,$/bbl
+2013-08,"World average (Brent, Dubai, WTI)",108.2,$/bbl
+2013-09,"World average (Brent, Dubai, WTI)",108.8,$/bbl
+2013-10,"World average (Brent, Dubai, WTI)",105.4,$/bbl
+2013-11,"World average (Brent, Dubai, WTI)",102.6,$/bbl
+2013-12,"World average (Brent, Dubai, WTI)",105.5,$/bbl
+2014-01,"World average (Brent, Dubai, WTI)",102.1,$/bbl
+2014-02,"World average (Brent, Dubai, WTI)",104.8,$/bbl
+2014-03,"World average (Brent, Dubai, WTI)",104.0,$/bbl
+2014-04,"World average (Brent, Dubai, WTI)",104.9,$/bbl
+2014-05,"World average (Brent, Dubai, WTI)",105.7,$/bbl
+2014-06,"World average (Brent, Dubai, WTI)",108.4,$/bbl
+2014-07,"World average (Brent, Dubai, WTI)",105.2,$/bbl
+2014-08,"World average (Brent, Dubai, WTI)",100.1,$/bbl
+2014-09,"World average (Brent, Dubai, WTI)",95.9,$/bbl
+2014-10,"World average (Brent, Dubai, WTI)",86.1,$/bbl
+2014-11,"World average (Brent, Dubai, WTI)",77.0,$/bbl
+2014-12,"World average (Brent, Dubai, WTI)",60.7,$/bbl
+2015-01,"World average (Brent, Dubai, WTI)",47.1,$/bbl
+2015-02,"World average (Brent, Dubai, WTI)",54.8,$/bbl
+2015-03,"World average (Brent, Dubai, WTI)",52.8,$/bbl
+2015-04,"World average (Brent, Dubai, WTI)",57.5,$/bbl
+2015-05,"World average (Brent, Dubai, WTI)",62.5,$/bbl
+2015-06,"World average (Brent, Dubai, WTI)",61.3,$/bbl
+2015-07,"World average (Brent, Dubai, WTI)",54.3,$/bbl
+2015-08,"World average (Brent, Dubai, WTI)",45.7,$/bbl
+2015-09,"World average (Brent, Dubai, WTI)",46.3,$/bbl
+2015-10,"World average (Brent, Dubai, WTI)",47.0,$/bbl
+2015-11,"World average (Brent, Dubai, WTI)",43.1,$/bbl
+2015-12,"World average (Brent, Dubai, WTI)",36.6,$/bbl
+2016-01,"World average (Brent, Dubai, WTI)",29.8,$/bbl
+2016-02,"World average (Brent, Dubai, WTI)",31.0,$/bbl
+2016-03,"World average (Brent, Dubai, WTI)",37.3,$/bbl
+2016-04,"World average (Brent, Dubai, WTI)",40.8,$/bbl
+2016-05,"World average (Brent, Dubai, WTI)",45.9,$/bbl
+2016-06,"World average (Brent, Dubai, WTI)",47.7,$/bbl
+2016-07,"World average (Brent, Dubai, WTI)",44.1,$/bbl
+2016-08,"World average (Brent, Dubai, WTI)",44.9,$/bbl
+2016-09,"World average (Brent, Dubai, WTI)",45.0,$/bbl
+2016-10,"World average (Brent, Dubai, WTI)",49.3,$/bbl
+2016-11,"World average (Brent, Dubai, WTI)",45.3,$/bbl
+2016-12,"World average (Brent, Dubai, WTI)",52.6,$/bbl
+2017-01,"World average (Brent, Dubai, WTI)",53.6,$/bbl
+2017-02,"World average (Brent, Dubai, WTI)",54.4,$/bbl
+2017-03,"World average (Brent, Dubai, WTI)",50.9,$/bbl
+2017-04,"World average (Brent, Dubai, WTI)",52.2,$/bbl
+2017-05,"World average (Brent, Dubai, WTI)",49.9,$/bbl
+2017-06,"World average (Brent, Dubai, WTI)",46.2,$/bbl
+2017-07,"World average (Brent, Dubai, WTI)",47.7,$/bbl
+2017-08,"World average (Brent, Dubai, WTI)",49.9,$/bbl
+2017-09,"World average (Brent, Dubai, WTI)",53.0,$/bbl
+2017-10,"World average (Brent, Dubai, WTI)",54.9,$/bbl
+2017-11,"World average (Brent, Dubai, WTI)",59.9,$/bbl
+2017-12,"World average (Brent, Dubai, WTI)",61.2,$/bbl
+2018-01,"World average (Brent, Dubai, WTI)",66.2,$/bbl
+2018-02,"World average (Brent, Dubai, WTI)",63.5,$/bbl
+2018-03,"World average (Brent, Dubai, WTI)",64.2,$/bbl
+2018-04,"World average (Brent, Dubai, WTI)",68.8,$/bbl
+2018-05,"World average (Brent, Dubai, WTI)",73.4,$/bbl
+2018-06,"World average (Brent, Dubai, WTI)",72.0,$/bbl
+2018-07,"World average (Brent, Dubai, WTI)",72.7,$/bbl
+2018-08,"World average (Brent, Dubai, WTI)",71.1,$/bbl
+2018-09,"World average (Brent, Dubai, WTI)",75.4,$/bbl
+2018-10,"World average (Brent, Dubai, WTI)",76.7,$/bbl
+2018-11,"World average (Brent, Dubai, WTI)",62.3,$/bbl
+2018-12,"World average (Brent, Dubai, WTI)",54.0,$/bbl
+2019-01,"World average (Brent, Dubai, WTI)",56.6,$/bbl
+2019-02,"World average (Brent, Dubai, WTI)",61.1,$/bbl
+2019-03,"World average (Brent, Dubai, WTI)",63.8,$/bbl
+2019-04,"World average (Brent, Dubai, WTI)",68.6,$/bbl
+2019-05,"World average (Brent, Dubai, WTI)",66.8,$/bbl
+2019-06,"World average (Brent, Dubai, WTI)",59.8,$/bbl
+2019-07,"World average (Brent, Dubai, WTI)",61.5,$/bbl
+2019-08,"World average (Brent, Dubai, WTI)",57.7,$/bbl
+2019-09,"World average (Brent, Dubai, WTI)",60.0,$/bbl
+2019-10,"World average (Brent, Dubai, WTI)",57.3,$/bbl
+2019-11,"World average (Brent, Dubai, WTI)",60.4,$/bbl
+2019-12,"World average (Brent, Dubai, WTI)",63.4,$/bbl
+2020-01,"World average (Brent, Dubai, WTI)",61.6,$/bbl
+2020-02,"World average (Brent, Dubai, WTI)",53.3,$/bbl
+2020-03,"World average (Brent, Dubai, WTI)",32.2,$/bbl
+2020-04,"World average (Brent, Dubai, WTI)",21.0,$/bbl
+2020-05,"World average (Brent, Dubai, WTI)",30.4,$/bbl
+2020-06,"World average (Brent, Dubai, WTI)",39.5,$/bbl
+2020-07,"World average (Brent, Dubai, WTI)",42.1,$/bbl
+2020-08,"World average (Brent, Dubai, WTI)",43.4,$/bbl
+2020-09,"World average (Brent, Dubai, WTI)",40.6,$/bbl
+2020-10,"World average (Brent, Dubai, WTI)",39.9,$/bbl
+2020-11,"World average (Brent, Dubai, WTI)",42.3,$/bbl
+2020-12,"World average (Brent, Dubai, WTI)",48.7,$/bbl
+2021-01,"World average (Brent, Dubai, WTI)",53.6,$/bbl
+2021-02,"World average (Brent, Dubai, WTI)",60.5,$/bbl
+2021-03,"World average (Brent, Dubai, WTI)",63.8,$/bbl
+2021-04,"World average (Brent, Dubai, WTI)",63.0,$/bbl
+2021-05,"World average (Brent, Dubai, WTI)",66.4,$/bbl
+2021-06,"World average (Brent, Dubai, WTI)",71.8,$/bbl
+2021-07,"World average (Brent, Dubai, WTI)",73.3,$/bbl
+2021-08,"World average (Brent, Dubai, WTI)",68.9,$/bbl
+2021-09,"World average (Brent, Dubai, WTI)",72.8,$/bbl
+2021-10,"World average (Brent, Dubai, WTI)",82.1,$/bbl
+2021-11,"World average (Brent, Dubai, WTI)",79.9,$/bbl
+2021-12,"World average (Brent, Dubai, WTI)",72.9,$/bbl
+2022-01,"World average (Brent, Dubai, WTI)",83.9,$/bbl
+2022-02,"World average (Brent, Dubai, WTI)",93.5,$/bbl
+2022-03,"World average (Brent, Dubai, WTI)",112.4,$/bbl
+2022-04,"World average (Brent, Dubai, WTI)",103.4,$/bbl
+2022-05,"World average (Brent, Dubai, WTI)",110.1,$/bbl
+2022-06,"World average (Brent, Dubai, WTI)",116.8,$/bbl
+2022-07,"World average (Brent, Dubai, WTI)",105.1,$/bbl
+2022-08,"World average (Brent, Dubai, WTI)",96.0,$/bbl
+2022-09,"World average (Brent, Dubai, WTI)",88.2,$/bbl
+2022-10,"World average (Brent, Dubai, WTI)",90.3,$/bbl
+2022-11,"World average (Brent, Dubai, WTI)",87.4,$/bbl
+2022-12,"World average (Brent, Dubai, WTI)",78.1,$/bbl
+2023-01,"World average (Brent, Dubai, WTI)",80.4,$/bbl
+2023-02,"World average (Brent, Dubai, WTI)",80.3,$/bbl
+2023-03,"World average (Brent, Dubai, WTI)",76.5,$/bbl
+2023-04,"World average (Brent, Dubai, WTI)",82.5,$/bbl
+2023-05,"World average (Brent, Dubai, WTI)",74.1,$/bbl
+2023-06,"World average (Brent, Dubai, WTI)",73.3,$/bbl
+2023-07,"World average (Brent, Dubai, WTI)",79.0,$/bbl
+2023-08,"World average (Brent, Dubai, WTI)",84.7,$/bbl
+2023-09,"World average (Brent, Dubai, WTI)",92.2,$/bbl
+2023-10,"World average (Brent, Dubai, WTI)",89.1,$/bbl
+2023-11,"World average (Brent, Dubai, WTI)",81.4,$/bbl
+2023-12,"World average (Brent, Dubai, WTI)",75.7,$/bbl
+2024-01,"World average (Brent, Dubai, WTI)",77.7,$/bbl
+2024-02,"World average (Brent, Dubai, WTI)",80.5,$/bbl
+2024-03,"World average (Brent, Dubai, WTI)",83.5,$/bbl
+2024-04,"World average (Brent, Dubai, WTI)",88.0,$/bbl
+2024-05,"World average (Brent, Dubai, WTI)",81.4,$/bbl
+2024-06,"World average (Brent, Dubai, WTI)",81.2,$/bbl
+2024-07,"World average (Brent, Dubai, WTI)",83.3,$/bbl
+2024-08,"World average (Brent, Dubai, WTI)",78.1,$/bbl
+2024-09,"World average (Brent, Dubai, WTI)",72.4,$/bbl
+2024-10,"World average (Brent, Dubai, WTI)",74.0,$/bbl
+2024-11,"World average (Brent, Dubai, WTI)",72.3,$/bbl
+2024-12,"World average (Brent, Dubai, WTI)",72.3,$/bbl
+2025-01,"World average (Brent, Dubai, WTI)",78.2,$/bbl
+2025-02,"World average (Brent, Dubai, WTI)",73.8,$/bbl
+2025-03,"World average (Brent, Dubai, WTI)",70.7,$/bbl
+2025-04,"World average (Brent, Dubai, WTI)",65.9,$/bbl
+2025-05,"World average (Brent, Dubai, WTI)",62.7,$/bbl
+2025-06,"World average (Brent, Dubai, WTI)",69.1,$/bbl
+2025-07,"World average (Brent, Dubai, WTI)",69.2,$/bbl
+2025-08,"World average (Brent, Dubai, WTI)",66.7,$/bbl
+2025-09,"World average (Brent, Dubai, WTI)",66.5,$/bbl
+2025-10,"World average (Brent, Dubai, WTI)",63.0,$/bbl
+2025-11,"World average (Brent, Dubai, WTI)",62.3,$/bbl
+2025-12,"World average (Brent, Dubai, WTI)",60.9,$/bbl
+2026-01,"World average (Brent, Dubai, WTI)",63.7,$/bbl
+2026-02,"World average (Brent, Dubai, WTI)",68.0,$/bbl
+2026-03,"World average (Brent, Dubai, WTI)",95.6,$/bbl
+2026-04,"World average (Brent, Dubai, WTI)",103.9,$/bbl
+2026-05,"World average (Brent, Dubai, WTI)",100.4,$/bbl
+2026-06,"World average (Brent, Dubai, WTI)",81.7,$/bbl
+2026-07,"World average (Brent, Dubai, WTI)",79.8,$/bbl
+2026-08,"World average (Brent, Dubai, WTI)",84.4,$/bbl
+2026-09,"World average (Brent, Dubai, WTI)",102.3,$/bbl
+2026-10,"World average (Brent, Dubai, WTI)",108.5,$/bbl
+2026-11,"World average (Brent, Dubai, WTI)",90.8,$/bbl

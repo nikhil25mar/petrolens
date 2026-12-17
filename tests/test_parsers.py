@@ -76,3 +76,26 @@ def test_real_crude_processing_matches_ppac_grand_total():
                if d["id"] == "crude_processing")
     df = parse_ppac_fy_table(REAL, cfg)
     assert df[df.month == "2025-04"].value.sum() == pytest.approx(21863.5, abs=0.1)
+
+
+def test_worldbank_monthly_real_file():
+    """The World Bank Pink Sheet file: header row of names, units row, '1960M01' month labels, '…' for missing."""
+    from pipeline.parsers import parse_worldbank_monthly
+    root = Path(__file__).resolve().parent.parent
+    cfg = {"id": "global_crude_benchmarks", "columns": {"Crude oil, Brent": "Brent", "Crude oil, WTI": "WTI"}}
+    df = parse_worldbank_monthly(root / "data" / "raw" / "world_bank", cfg)
+    v = df.set_index(["month", "series"])["value"]
+    assert v[("2008-07", "Brent")] == 133.9
+    assert v[("2020-04", "WTI")] == 16.5
+    assert ("1981-12", "WTI") not in v.index      # WTI starts in 1982; '…' is dropped
+    assert df["month"].min() == "1960-01"
+
+
+def test_worldbank_missing_column(tmp_path):
+    from openpyxl import Workbook
+    from pipeline.parsers import parse_worldbank_monthly, ParseError
+    wb = Workbook(); ws = wb.active; ws.title = "Monthly Prices"
+    ws.append([None, "Crude oil, Brent"]); ws.append([None, "($/bbl)"]); ws.append(["2026M01", 66.8])
+    wb.save(tmp_path / "CMO-Historical-Data-Monthly.xlsx")
+    with pytest.raises(ParseError):
+        parse_worldbank_monthly(tmp_path, {"columns": {"Crude oil, Brent": "Brent", "Crude oil, Dubai": "Dubai"}})

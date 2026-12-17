@@ -228,12 +228,13 @@ sections:
     sources:
       - name: World Bank Commodity Price Data (Pink Sheet)
         publisher: World Bank
-        url: https://www.worldbank.org/commodities
+        url: https://www.worldbank.org/en/research/commodity-markets
         covers: Monthly prices since 1960 for Brent, Dubai and WTI crude, natural gas (US, Europe, Japan LNG), coal, fertilizers and more. The longest free monthly price history available.
         frequency: Monthly
         format: Excel
         access: free
-        status: next
+        status: in_hub
+        datasets: [global_crude_benchmarks, global_gas_benchmarks]
 
       - name: U.S. Energy Information Administration (EIA)
         publisher: EIA

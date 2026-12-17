@@ -171,3 +171,51 @@ datasets:
       - HS 3901 is polyethylene (PE), 3902 polypropylene and other olefin polymers (PP), and 3904 PVC and other halogenated olefin polymers, all in primary forms.
       - Unit values ($/t) are customs value divided by quantity. They track landed prices well but are not quoted market prices. PVC exports are small, specialty-heavy volumes, so their unit value runs far above imports.
       - TradeStat revises recent months. Where a month appears in two downloads, the later (revised) figure is kept.
+
+  - id: global_crude_benchmarks
+    title: Global crude oil benchmarks
+    category: Global benchmarks
+    unit: "$/bbl"
+    frequency: Monthly
+    source: World Bank Commodity Price Data (Pink Sheet)
+    source_url: https://www.worldbank.org/en/research/commodity-markets
+    parser: worldbank_monthly
+    raw_dir: world_bank
+    columns:
+      "Crude oil, Brent": Brent
+      "Crude oil, Dubai": Dubai
+      "Crude oil, WTI": WTI
+      "Crude oil, average": World average (Brent, Dubai, WTI)
+    how_to_update: >
+      Automatic. Each month the GitHub update downloads the World Bank's latest
+      "CMO-Historical-Data-Monthly.xlsx" into data/raw/world_bank/ (python -m pipeline.fetch_worldbank).
+    description: >
+      Monthly average spot prices of the three main global crude benchmarks, Brent,
+      Dubai and WTI, since 1960, with the World Bank's equally weighted average.
+    notes:
+      - Prices are monthly averages in nominal US dollars per barrel, not adjusted for inflation.
+      - Dubai is Dubai Fateh from 1985. Before that the World Bank uses Saudi Arabian Light. WTI starts in January 1982.
+      - The World Bank revises recent months. Each monthly download replaces earlier values with the latest published ones.
+
+  - id: global_gas_benchmarks
+    title: Global natural gas and LNG benchmarks
+    category: Global benchmarks
+    unit: "$/MMBtu"
+    frequency: Monthly
+    source: World Bank Commodity Price Data (Pink Sheet)
+    source_url: https://www.worldbank.org/en/research/commodity-markets
+    parser: worldbank_monthly
+    raw_dir: world_bank
+    columns:
+      "Natural gas, US": US (Henry Hub)
+      "Natural gas, Europe": Europe (TTF)
+      "Liquefied natural gas, Japan": Japan LNG import price
+    how_to_update: >
+      Automatic, from the same World Bank file as the crude benchmarks.
+    description: >
+      Monthly gas prices in the world's three main markets since 1960: the US Henry Hub
+      spot price, the European benchmark and the price Japan pays for imported LNG.
+    notes:
+      - Prices are monthly averages in nominal US dollars per million British thermal units.
+      - Europe is the Dutch TTF hub price from April 2015. Earlier values are average import border prices with a spot component.
+      - Japan LNG is the import price including cost, insurance and freight (CIF), available from 1977. The latest two months are World Bank estimates.

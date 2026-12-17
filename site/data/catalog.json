@@ -276,12 +276,16 @@
           {
             "name": "World Bank Commodity Price Data (Pink Sheet)",
             "publisher": "World Bank",
-            "url": "https://www.worldbank.org/commodities",
+            "url": "https://www.worldbank.org/en/research/commodity-markets",
             "covers": "Monthly prices since 1960 for Brent, Dubai and WTI crude, natural gas (US, Europe, Japan LNG), coal, fertilizers and more. The longest free monthly price history available.",
             "frequency": "Monthly",
             "format": "Excel",
             "access": "free",
-            "status": "next"
+            "status": "in_hub",
+            "datasets": [
+              "global_crude_benchmarks",
+              "global_gas_benchmarks"
+            ]
           },
           {
             "name": "U.S. Energy Information Administration (EIA)",
@@ -503,9 +507,63 @@
             "Unit value",
             "Provisional"
           ]
+        },
+        "global_crude_benchmarks": {
+          "what": "The three prices the world uses to value crude oil. Brent prices light, sweet crude from the North Sea and is the main global reference. Dubai prices the heavier, sour crude from the Gulf that dominates Asian imports, including India's. WTI prices US crude. The World Bank also publishes a simple average of the three.\n",
+          "why": "India's own crude price, the Indian Basket, is built from Dubai/Oman and Brent, so these benchmarks explain where Indian prices come from and how they compare. The history back to 1960 covers every major oil shock, from 1973 to 2026.\n",
+          "source": "The World Bank's Commodity Price Data, known as the Pink Sheet, compiled from market data providers and published early every month. Petrolens downloads it automatically.\n",
+          "uses": [
+            "Analysts: compare India's crude cost with world benchmarks and track the Brent-Dubai spread.",
+            "Students and researchers: study oil shocks and price cycles over more than 60 years.",
+            "Businesses: benchmark fuel and feedstock contracts against global prices.",
+            "Journalists: give long-run context to price headlines."
+          ],
+          "reading": [
+            "Prices are monthly averages in US dollars per barrel, not adjusted for inflation.",
+            "Brent above Dubai usually means light, sweet crude is in tighter supply than heavier Gulf crude.",
+            "Use the financial-year view to compare with India's April\u2013March data."
+          ],
+          "terms": [
+            "Brent",
+            "WTI",
+            "Sweet and sour crude",
+            "Barrel",
+            "Indian Basket"
+          ]
+        },
+        "global_gas_benchmarks": {
+          "what": "Natural gas prices in the world's three big markets: the US (Henry Hub), Europe (the Dutch TTF hub) and Japan, whose LNG import price is the usual reference for Asian LNG.\n",
+          "why": "India imports roughly half its gas as LNG, so world gas prices decide what Indian fertiliser plants, city gas networks and industry pay for imported gas. Comparing them with India's government-set domestic price shows how insulated, or exposed, Indian consumers are.\n",
+          "source": "The World Bank's Commodity Price Data (Pink Sheet), downloaded automatically each month together with the crude benchmarks.\n",
+          "uses": [
+            "City gas, fertiliser and power analysts: compare imported LNG costs with domestic gas.",
+            "Researchers: study the 2021\u201322 European gas crisis and how it spread to Asia.",
+            "Investors: judge the economics of LNG import terminals and gas-based industry.",
+            "Students: see why gas prices differ so much between regions."
+          ],
+          "reading": [
+            "Prices are in US dollars per million British thermal units (MMBtu), monthly averages.",
+            "Henry Hub is usually far cheaper because the US produces more gas than it uses.",
+            "Compare with India's domestic gas price dataset, which is in the same unit."
+          ],
+          "terms": [
+            "MMBtu",
+            "LNG",
+            "Henry Hub",
+            "TTF"
+          ]
         }
       },
       "questions": [
+        {
+          "q": "How do India's crude and gas prices compare with world prices?",
+          "ids": [
+            "global_crude_benchmarks",
+            "global_gas_benchmarks",
+            "crude_oil_prices",
+            "domestic_gas_price"
+          ]
+        },
         {
           "q": "How much does India pay for its crude oil?",
           "ids": [
@@ -566,6 +624,22 @@
         {
           "term": "Brent",
           "def": "The main global benchmark price for light, sweet crude oil from the North Sea."
+        },
+        {
+          "term": "WTI",
+          "def": "West Texas Intermediate: the benchmark price for US crude oil, traded at Cushing, Oklahoma."
+        },
+        {
+          "term": "Henry Hub",
+          "def": "The main US natural gas trading point, in Louisiana. Its price is the US gas benchmark."
+        },
+        {
+          "term": "TTF",
+          "def": "Title Transfer Facility: the Dutch gas trading hub whose price is Europe's main gas benchmark."
+        },
+        {
+          "term": "LNG",
+          "def": "Liquefied natural gas: gas cooled to a liquid so it can be shipped by sea. India imports a large share of its gas as LNG."
         },
         {
           "term": "Sweet and sour crude",
@@ -705,7 +779,7 @@
         "These are rules of thumb. Densities vary by grade and temperature."
       ]
     },
-    "generated_at": "2026-12-17 15:42 UTC",
+    "generated_at": "2026-12-17 16:04 UTC",
     "is_sample": false
   },
   "datasets": [
@@ -1245,6 +1319,112 @@
           "value": 4939.1,
           "mom_pct": -2.1,
           "yoy_pct": 8.2
+        }
+      ]
+    },
+    {
+      "id": "global_crude_benchmarks",
+      "title": "Global crude oil benchmarks",
+      "category": "Global benchmarks",
+      "unit": "$/bbl",
+      "frequency": "Monthly",
+      "source": "World Bank Commodity Price Data (Pink Sheet)",
+      "source_url": "https://www.worldbank.org/en/research/commodity-markets",
+      "description": "Monthly average spot prices of the three main global crude benchmarks, Brent, Dubai and WTI, since 1960, with the World Bank's equally weighted average.\n",
+      "how_to_update": "Automatic. Each month the GitHub update downloads the World Bank's latest \"CMO-Historical-Data-Monthly.xlsx\" into data/raw/world_bank/ (python -m pipeline.fetch_worldbank).\n",
+      "chart": null,
+      "notes": [
+        "Prices are monthly averages in nominal US dollars per barrel, not adjusted for inflation.",
+        "Dubai is Dubai Fateh from 1985. Before that the World Bank uses Saudi Arabian Light. WTI starts in January 1982.",
+        "The World Bank revises recent months. Each monthly download replaces earlier values with the latest published ones."
+      ],
+      "partial_latest": null,
+      "status": "ok",
+      "rows": 2948,
+      "warnings": [
+        "'Dubai': 2 month-on-month jump(s) above 60% (1979-05, 1990-08) - check it is real",
+        "'WTI': 1 month-on-month jump(s) above 60% (2020-05) - check it is real"
+      ],
+      "csv": "data/global_crude_benchmarks.csv",
+      "latest_month": "2026-11",
+      "first_month": "1960-01",
+      "series": [
+        {
+          "series": "Brent",
+          "month": "2026-11",
+          "value": 95.3,
+          "mom_pct": -23.8,
+          "yoy_pct": 49.8
+        },
+        {
+          "series": "Dubai",
+          "month": "2026-11",
+          "value": 90.2,
+          "mom_pct": -12.2,
+          "yoy_pct": 41.4
+        },
+        {
+          "series": "World average (Brent, Dubai, WTI)",
+          "month": "2026-11",
+          "value": 90.8,
+          "mom_pct": -16.3,
+          "yoy_pct": 45.7
+        },
+        {
+          "series": "WTI",
+          "month": "2026-11",
+          "value": 86.9,
+          "mom_pct": -11.1,
+          "yoy_pct": 45.8
+        }
+      ]
+    },
+    {
+      "id": "global_gas_benchmarks",
+      "title": "Global natural gas and LNG benchmarks",
+      "category": "Global benchmarks",
+      "unit": "$/MMBtu",
+      "frequency": "Monthly",
+      "source": "World Bank Commodity Price Data (Pink Sheet)",
+      "source_url": "https://www.worldbank.org/en/research/commodity-markets",
+      "description": "Monthly gas prices in the world's three main markets since 1960: the US Henry Hub spot price, the European benchmark and the price Japan pays for imported LNG.\n",
+      "how_to_update": "Automatic, from the same World Bank file as the crude benchmarks.\n",
+      "chart": null,
+      "notes": [
+        "Prices are monthly averages in nominal US dollars per million British thermal units.",
+        "Europe is the Dutch TTF hub price from April 2015. Earlier values are average import border prices with a spot component.",
+        "Japan LNG is the import price including cost, insurance and freight (CIF), available from 1977. The latest two months are World Bank estimates."
+      ],
+      "partial_latest": null,
+      "status": "ok",
+      "rows": 2205,
+      "warnings": [
+        "'US (Henry Hub)': 3 month-on-month jump(s) above 60% (2000-12, 2021-02, 2026-01) - check it is real"
+      ],
+      "csv": "data/global_gas_benchmarks.csv",
+      "latest_month": "2026-11",
+      "first_month": "1960-01",
+      "series": [
+        {
+          "series": "Europe (TTF)",
+          "month": "2026-11",
+          "value": 28.37,
+          "mom_pct": -0.5,
+          "yoy_pct": 172.3
+        },
+        {
+          "series": "US (Henry Hub)",
+          "month": "2026-11",
+          "value": 2.94,
+          "mom_pct": -0.7,
+          "yoy_pct": -22.4
+        },
+        {
+          "series": "Japan LNG import price",
+          "month": "2026-11",
+          "value": 16.66,
+          "mom_pct": 2.8,
+          "yoy_pct": 49.4
         }
       ]
     }

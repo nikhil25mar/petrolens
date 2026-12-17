@@ -155,7 +155,57 @@ datasets:
       - "Values are in nominal US dollars, by calendar month. Recent months may be revised."
     terms: [PE, PP, PVC, HS code, Unit value, Provisional]
 
+  global_crude_benchmarks:
+    what: >
+      The three prices the world uses to value crude oil. Brent prices light, sweet crude
+      from the North Sea and is the main global reference. Dubai prices the heavier, sour
+      crude from the Gulf that dominates Asian imports, including India's. WTI prices US
+      crude. The World Bank also publishes a simple average of the three.
+    why: >
+      India's own crude price, the Indian Basket, is built from Dubai/Oman and Brent, so
+      these benchmarks explain where Indian prices come from and how they compare. The
+      history back to 1960 covers every major oil shock, from 1973 to 2026.
+    source: >
+      The World Bank's Commodity Price Data, known as the Pink Sheet, compiled from market
+      data providers and published early every month. Petrolens downloads it automatically.
+    uses:
+      - "Analysts: compare India's crude cost with world benchmarks and track the Brent-Dubai spread."
+      - "Students and researchers: study oil shocks and price cycles over more than 60 years."
+      - "Businesses: benchmark fuel and feedstock contracts against global prices."
+      - "Journalists: give long-run context to price headlines."
+    reading:
+      - "Prices are monthly averages in US dollars per barrel, not adjusted for inflation."
+      - "Brent above Dubai usually means light, sweet crude is in tighter supply than heavier Gulf crude."
+      - "Use the financial-year view to compare with India's April–March data."
+    terms: [Brent, WTI, Sweet and sour crude, Barrel, Indian Basket]
+
+  global_gas_benchmarks:
+    what: >
+      Natural gas prices in the world's three big markets: the US (Henry Hub), Europe
+      (the Dutch TTF hub) and Japan, whose LNG import price is the usual reference for
+      Asian LNG.
+    why: >
+      India imports roughly half its gas as LNG, so world gas prices decide what Indian
+      fertiliser plants, city gas networks and industry pay for imported gas. Comparing
+      them with India's government-set domestic price shows how insulated, or exposed,
+      Indian consumers are.
+    source: >
+      The World Bank's Commodity Price Data (Pink Sheet), downloaded automatically each
+      month together with the crude benchmarks.
+    uses:
+      - "City gas, fertiliser and power analysts: compare imported LNG costs with domestic gas."
+      - "Researchers: study the 2021–22 European gas crisis and how it spread to Asia."
+      - "Investors: judge the economics of LNG import terminals and gas-based industry."
+      - "Students: see why gas prices differ so much between regions."
+    reading:
+      - "Prices are in US dollars per million British thermal units (MMBtu), monthly averages."
+      - "Henry Hub is usually far cheaper because the US produces more gas than it uses."
+      - "Compare with India's domestic gas price dataset, which is in the same unit."
+    terms: [MMBtu, LNG, Henry Hub, TTF]
+
 questions:
+  - q: "How do India's crude and gas prices compare with world prices?"
+    ids: [global_crude_benchmarks, global_gas_benchmarks, crude_oil_prices, domestic_gas_price]
   - q: "How much does India pay for its crude oil?"
     ids: [crude_oil_prices]
   - q: "Why did CNG or piped gas prices change?"
@@ -178,6 +228,14 @@ glossary:
     def: "The average price of the crude oil Indian refineries buy: a weighted mix of Oman/Dubai (sour) and Brent Dated (sweet) crude."
   - term: Brent
     def: "The main global benchmark price for light, sweet crude oil from the North Sea."
+  - term: WTI
+    def: "West Texas Intermediate: the benchmark price for US crude oil, traded at Cushing, Oklahoma."
+  - term: Henry Hub
+    def: "The main US natural gas trading point, in Louisiana. Its price is the US gas benchmark."
+  - term: TTF
+    def: "Title Transfer Facility: the Dutch gas trading hub whose price is Europe's main gas benchmark."
+  - term: LNG
+    def: "Liquefied natural gas: gas cooled to a liquid so it can be shipped by sea. India imports a large share of its gas as LNG."
   - term: Sweet and sour crude
     def: "Sweet crude has little sulphur and is easier to refine. Sour crude has more sulphur and is usually cheaper."
   - term: FOB

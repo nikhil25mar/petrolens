@@ -175,9 +175,20 @@
       const c = completeMonth(byId.crude_oil_prices, Object.keys(D("crude_oil_prices").series)[0]);
       out.push(`<strong>Crude:</strong> India's crude basket averaged <b>$${fmt(c.value, "$/bbl")} a barrel</b> in ${monthLabel(c.month)}, ${dir(c.yoy_pct)}. ${link("crude_oil_prices")}`);
     }
+    if (byId.global_crude_benchmarks) {
+      const m = last("global_crude_benchmarks"), b = v("global_crude_benchmarks", "Brent", m), du = v("global_crude_benchmarks", "Dubai", m);
+      const ib = byId.crude_oil_prices ? v("crude_oil_prices", Object.keys(D("crude_oil_prices").series)[0], m) : null;
+      if (b != null) out.push(`<strong>World oil:</strong> Brent averaged <b>$${fmt(b, "$/bbl")} a barrel</b> in ${monthLabel(m)}, ${dir(pct(b, v("global_crude_benchmarks", "Brent", ly(m))))}${du != null ? `; Gulf crude (Dubai) was $${fmt(du, "$/bbl")}` : ""}${ib != null ? ` and India's basket $${fmt(ib, "$/bbl")}` : ""}. ${link("global_crude_benchmarks")}`);
+    }
     if (byId.domestic_gas_price) {
       const m = last("domestic_gas_price"), f = v("domestic_gas_price", "Domestic gas price (formula)", m), a = v("domestic_gas_price", "Domestic gas (APM)", m);
       if (f != null) out.push(`<strong>Gas:</strong> the domestic gas price for ${monthLabel(m)} is <b>$${fmt(f, "$/MMBtu")}/MMBtu</b>, ${dir(pct(f, v("domestic_gas_price", "Domestic gas price (formula)", ly(m))))}${a != null && a < f ? `. Gas from legacy fields (APM) stays capped at $${fmt(a, "$/MMBtu")}` : ""}. ${link("domestic_gas_price")}`);
+    }
+    if (byId.global_gas_benchmarks) {
+      const m = last("global_gas_benchmarks"), g = s => v("global_gas_benchmarks", s, m);
+      const jp = g("Japan LNG import price"), eu = g("Europe (TTF)"), us = g("US (Henry Hub)");
+      const dom = byId.domestic_gas_price ? v("domestic_gas_price", "Domestic gas price (formula)", m) : null;
+      if (jp != null) out.push(`<strong>World gas:</strong> in ${monthLabel(m)} Asian LNG (Japan) cost <b>$${fmt(jp, "$/MMBtu")}/MMBtu</b>, Europe $${fmt(eu, "$/MMBtu")} and the US $${fmt(us, "$/MMBtu")}${dom != null ? `, against India's domestic gas price of $${fmt(dom, "$/MMBtu")}` : ""}. ${link("global_gas_benchmarks")}`);
     }
     if (byId.petroleum_consumption) {
       const m = last("petroleum_consumption"), t = sumAll("petroleum_consumption", m), t0 = sumAll("petroleum_consumption", ly(m));
@@ -549,6 +560,7 @@
     const refs = [
       ["crude_oil_prices", null, "Indian Basket crude"],
       ["domestic_gas_price", "Domestic gas (APM)", "Domestic gas (APM)"],
+      ["global_gas_benchmarks", "Japan LNG import price", "Asian LNG (Japan)"],
       ["polymer_trade", "PE imports $/t", "PE import unit value"],
       ["polymer_trade", "PP imports $/t", "PP import unit value"],
       ["polymer_trade", "PVC imports $/t", "PVC import unit value"],

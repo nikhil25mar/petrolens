@@ -1,6 +1,6 @@
 # Petrolens - data dictionary
 
-Built 2026-12-17 15:42 UTC. Every CSV has the columns:
+Built 2026-12-17 16:04 UTC. Every CSV has the columns:
 
 | Column | Meaning |
 |---|---|
@@ -65,6 +65,28 @@ Monthly import and export volumes of India's three main commodity polymers since
 - HS 3901 is polyethylene (PE), 3902 polypropylene and other olefin polymers (PP), and 3904 PVC and other halogenated olefin polymers, all in primary forms.
 - Unit values ($/t) are customs value divided by quantity. They track landed prices well but are not quoted market prices. PVC exports are small, specialty-heavy volumes, so their unit value runs far above imports.
 - TradeStat revises recent months. Where a month appears in two downloads, the later (revised) figure is kept.
+
+## Global crude oil benchmarks  (`global_crude_benchmarks.csv`)
+
+Monthly average spot prices of the three main global crude benchmarks, Brent, Dubai and WTI, since 1960, with the World Bank's equally weighted average.
+
+- **Source:** World Bank Commodity Price Data (Pink Sheet) - https://www.worldbank.org/en/research/commodity-markets
+- **Unit:** $/bbl  ·  **Frequency:** Monthly  ·  **Coverage:** 1960-01 to 2026-11
+- **Series:** Brent, Dubai, World average (Brent, Dubai, WTI), WTI
+- Prices are monthly averages in nominal US dollars per barrel, not adjusted for inflation.
+- Dubai is Dubai Fateh from 1985. Before that the World Bank uses Saudi Arabian Light. WTI starts in January 1982.
+- The World Bank revises recent months. Each monthly download replaces earlier values with the latest published ones.
+
+## Global natural gas and LNG benchmarks  (`global_gas_benchmarks.csv`)
+
+Monthly gas prices in the world's three main markets since 1960: the US Henry Hub spot price, the European benchmark and the price Japan pays for imported LNG.
+
+- **Source:** World Bank Commodity Price Data (Pink Sheet) - https://www.worldbank.org/en/research/commodity-markets
+- **Unit:** $/MMBtu  ·  **Frequency:** Monthly  ·  **Coverage:** 1960-01 to 2026-11
+- **Series:** Europe (TTF), US (Henry Hub), Japan LNG import price
+- Prices are monthly averages in nominal US dollars per million British thermal units.
+- Europe is the Dutch TTF hub price from April 2015. Earlier values are average import border prices with a spot component.
+- Japan LNG is the import price including cost, insurance and freight (CIF), available from 1977. The latest two months are World Bank estimates.
 
 ## Licence
 
