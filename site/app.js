@@ -1060,6 +1060,11 @@
           &amp; Industry and the World Bank, under their own terms.</p>
           <div class="cite-box"><p id="cite-text">${esc(cite)}</p><button class="btn" id="copy-cite-about">❝ Copy citation</button></div>
 
+          <h2>Privacy</h2>
+          <p>${(HUB.site.analytics || {}).goatcounter
+            ? `Petrolens counts page visits with <a href="https://www.goatcounter.com/" target="_blank" rel="noopener">GoatCounter</a>, which works without cookies and doesn't store personal data. It records which pages are viewed, so I can see which data people find useful.`
+            : `Petrolens doesn't use cookies or track visitors.`}</p>
+
           <h2>Disclaimer</h2>
           <p>Petrolens is an independent project. It is not an official Government of India website and is not affiliated with
           PPAC, the Ministry of Petroleum &amp; Natural Gas, the Ministry of Commerce &amp; Industry or the World Bank. Figures are
@@ -1138,6 +1143,22 @@
     if (a.dataset.term) sessionStorage.setItem("jumpTerm", a.dataset.term);
     if (a.dataset.scroll) { e.preventDefault(); document.getElementById(a.dataset.scroll)?.scrollIntoView({ behavior: "smooth" }); }
   });
+  /* Visitor stats (GoatCounter, cookie-free). Only runs when a site code is set in config/datasets.yaml.
+     Counts the page (e.g. /petrolens/#compare) without the chart settings after "&". */
+  const gcCode = ((HUB.site.analytics || {}).goatcounter || "").trim();
+  const countPage = () => {
+    if (!gcCode || !window.goatcounter || !window.goatcounter.count) return;
+    const page = location.hash.split("&")[0];
+    window.goatcounter.count({ path: location.pathname + (page && page !== "#" ? page : ""), title: document.title });
+  };
+  if (/^[a-z0-9-]+$/i.test(gcCode) && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname) && location.protocol === "https:") {
+    window.goatcounter = { no_onload: true };
+    const gc = Object.assign(document.createElement("script"), { async: true, src: "https://gc.zgo.at/count.js" });
+    gc.dataset.goatcounter = `https://${gcCode}.goatcounter.com/count`;
+    gc.addEventListener("load", countPage);
+    document.head.appendChild(gc);
+  }
+  window.addEventListener("hashchange", () => setTimeout(countPage, 0));
   window.addEventListener("hashchange", route);
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", route);
   route();

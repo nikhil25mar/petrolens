@@ -2,6 +2,10 @@
   "site": {
     "name": "Petrolens",
     "tagline": "Clean, open data on India's oil, gas and petrochemical value chain",
+    "url": "https://nikhil25mar.github.io/petrolens/",
+    "analytics": {
+      "goatcounter": ""
+    },
     "maintainer": "Nikhil Ranjan",
     "author": {
       "name": "Nikhil Ranjan",
@@ -1001,7 +1005,7 @@
         "These are rules of thumb. Densities vary by grade and temperature."
       ]
     },
-    "generated_at": "2026-12-17 17:14 UTC",
+    "generated_at": "2026-12-17 17:24 UTC",
     "is_sample": false
   },
   "datasets": [

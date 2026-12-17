@@ -72,6 +72,50 @@ def stamp_assets() -> None:
     index.write_text(html, encoding="utf-8")
 
 
+def write_seo(catalogue: list, site: dict) -> None:
+    """Search-engine support: schema.org Dataset markup (read by Google Dataset Search),
+    a plain-HTML dataset list for crawlers that don't run JavaScript, and sitemap.xml."""
+    import html as h, re
+    base = site.get("url", "").rstrip("/") + "/"
+    if not base.startswith("http"):
+        return
+    author = {"@type": "Person", "name": site.get("author", {}).get("name", site.get("maintainer", "")),
+              "url": site.get("author", {}).get("linkedin") or base}
+    datasets = []
+    for d in catalogue:
+        datasets.append({
+            "@type": "Dataset", "name": d["title"], "description": d["description"].strip(),
+            "url": f"{base}#dataset-{d['id']}", "creator": author,
+            "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True,
+            "temporalCoverage": f"{d['first_month']}/{d['latest_month']}",
+            "spatialCoverage": {"@type": "Place", "name": "World" if d["id"].startswith("global_") else "India"},
+            "variableMeasured": d["unit"],
+            "isBasedOn": d["source_url"], "citation": d["source"],
+            "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{base}{d['csv']}"}],
+        })
+    ld = {"@context": "https://schema.org", "@type": "DataCatalog", "name": site["name"],
+          "description": site["tagline"], "url": base, "creator": author,
+          "license": "https://creativecommons.org/licenses/by/4.0/", "dataset": datasets}
+    block = ("<!--SEO-START-->\n  <link rel=\"canonical\" href=\"" + base + "\">\n"
+             "  <script type=\"application/ld+json\">" + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n  <!--SEO-END-->")
+    noscript = ("<!--NOSCRIPT-START--><noscript><div class=\"wrap page\"><h1>" + h.escape(site["name"]) + "</h1><p>" + h.escape(site["tagline"]) +
+                ". Petrolens needs JavaScript for charts. The data is available as CSV files:</p><ul>" +
+                "".join(f'<li><a href="{h.escape(d["csv"])}">{h.escape(d["title"])}</a> ({h.escape(d["source"])}, '
+                        f'{d["first_month"]} to {d["latest_month"]})</li>' for d in catalogue) +
+                "</ul></div></noscript><!--NOSCRIPT-END-->")
+    index = ROOT / "site" / "index.html"
+    page = index.read_text(encoding="utf-8")
+    page = re.sub(r"<!--SEO-START-->.*?<!--SEO-END-->", lambda m: block, page, flags=re.S) if "<!--SEO-START-->" in page \
+        else page.replace("</head>", "  " + block + "\n</head>", 1)
+    page = re.sub(r"<!--NOSCRIPT-START-->.*?<!--NOSCRIPT-END-->", lambda m: noscript, page, flags=re.S) if "<!--NOSCRIPT-START-->" in page \
+        else page.replace('<main id="app"></main>', '<main id="app"></main>\n  ' + noscript, 1)
+    index.write_text(page, encoding="utf-8")
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    (ROOT / "site" / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"  <url><loc>{base}</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq></url>\n</urlset>\n", encoding="utf-8")
+
+
 def write_downloads(catalogue: list, site: dict, data_root: Path) -> None:
     """Write DATA_DICTIONARY.md and a zip with every dataset, for one-click download."""
     import zipfile
@@ -184,6 +228,7 @@ def main(argv=None):
     (SITE_DATA / "bundle.js").write_text(
         "window.HUB = " + json.dumps({"site": site, "datasets": catalogue, "data": payload}) + ";\n")
     write_downloads(catalogue, site, data_root)
+    write_seo(catalogue, site)
     stamp_assets()
     print(f"\nWrote {len(catalogue)} datasets to site/data/"
           + (f"  ({problems} problem(s) - see above)" if problems else ""))
