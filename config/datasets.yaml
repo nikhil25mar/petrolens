@@ -22,6 +22,7 @@ site:
 datasets:
 
   - id: crude_oil_prices
+    updates: "Updated each month from PPAC's published Indian Basket prices. The current month shows a month-to-date average until it is complete."   # shown on the website
     title: Indian Basket crude oil price
     category: Prices
     unit: "$/bbl"
@@ -37,7 +38,7 @@ datasets:
     notes:
       - The latest month is a month-to-date average (PPAC averages the daily prices so far) and will change until the month ends.
       - From April 2026 the basket's sweet/sour weighting (Brent Dated vs Oman-Dubai average) is set each month from actual refinery imports, after the ministry revised the formula. Earlier years use a fixed yearly ratio, so compare across that break with care.
-    how_to_update: >
+    how_to_update: >   # maintainer instructions, not shown on the website
       Open the source page, click "Download Historical Report" and save the
       Excel file into data/raw/crude_oil_prices/.
     description: >
@@ -45,6 +46,7 @@ datasets:
       the reference price for crude bought by Indian refiners.
 
   - id: domestic_gas_price
+    updates: "Updated each month from the government's gas price notification, which PPAC publishes before the month starts."   # shown on the website
     title: Domestic natural gas price
     category: Prices
     unit: "$/MMBtu (GCV)"
@@ -54,7 +56,7 @@ datasets:
     parser: manual_csv
     file: manual/domestic_gas_price.csv
     chart: step          # prices change in steps, so draw them as steps
-    how_to_update: >
+    how_to_update: >   # maintainer instructions, not shown on the website
       Each month PPAC publishes a one-page PDF notification. Add the month's rows to
       data/manual/domestic_gas_price.csv and the PDF link to domestic_gas_price_sources.csv.
     description: >
@@ -68,6 +70,7 @@ datasets:
       - Every value links back to its PPAC notification in data/manual/domestic_gas_price_sources.csv.
 
   - id: petroleum_consumption
+    updates: "Updated each month when PPAC publishes the previous month's consumption figures."   # shown on the website
     title: Consumption of petroleum products
     category: Demand
     unit: "'000 tonnes"
@@ -82,7 +85,7 @@ datasets:
       "^MS": MS (Petrol)
       "^SKO": SKO (Kerosene)
       "^Petroleum coke": Petcoke
-    how_to_update: >
+    how_to_update: >   # maintainer instructions, not shown on the website
       Click "Download Historical Report" on the source page (all years since
       1998-99) and save it into data/raw/petroleum_consumption/. For the current
       financial year, also pick it in the year selector and download that file.
@@ -91,6 +94,7 @@ datasets:
       (diesel, petrol, LPG, naphtha, ATF, petcoke, bitumen and others).
 
   - id: crude_processing
+    updates: "Updated each month when PPAC publishes the previous month's refinery processing figures."   # shown on the website
     title: Refinery crude processing
     category: Supply
     unit: "'000 tonnes"
@@ -113,7 +117,7 @@ datasets:
       "^RIL": Reliance (RIL)
       "^(ESSAR|NAYARA|NEL)": Nayara Energy (formerly Essar)
       "^HMEL": HMEL
-    how_to_update: >
+    how_to_update: >   # maintainer instructions, not shown on the website
       Click "Download Historical Report" on the source page and save it into
       data/raw/crude_processing/. For the current financial year, also download
       that year's file.
@@ -122,6 +126,7 @@ datasets:
       company. Bina refinery (BORL) is counted with BPCL throughout, as it now is.
 
   - id: petroleum_production
+    updates: "Updated each month when PPAC publishes the previous month's product output figures."   # shown on the website
     title: Production of petroleum products
     category: Supply
     unit: "'000 tonnes"
@@ -143,7 +148,7 @@ datasets:
       "^RPC|PETCOKE": Petcoke
       "^OTHERS": Others
       "^SKO": SKO (Kerosene)
-    how_to_update: >
+    how_to_update: >   # maintainer instructions, not shown on the website
       Click "Download Historical Report" on the source page and save it into
       data/raw/petroleum_production/. For the current financial year, also
       download that year's file.
@@ -152,6 +157,7 @@ datasets:
       2010-11, by product. Fuel grades (BS-III, IV, VI) are combined per product.
 
   - id: polymer_trade
+    updates: "Updated each month from the Ministry of Commerce's TradeStat database, which publishes trade figures a couple of months after the month ends."   # shown on the website
     title: Polymer imports and exports (PE, PP, PVC)
     category: Petrochemicals
     unit: "tonnes"
@@ -160,7 +166,7 @@ datasets:
     source_url: https://tradestat.commerce.gov.in/meidb/commoditywise_import
     parser: polymer_trade_csv
     file: manual/polymer_trade.csv
-    how_to_update: >
+    how_to_update: >   # maintainer instructions, not shown on the website
       In TradeStat's monthly data bank (MEIDB), query commodity-wise imports and exports
       for HS 3901, 3902 and 3904 at 4-digit level, as quantity and as US$ million, and add
       the new month's rows to data/manual/polymer_trade.csv.
@@ -173,6 +179,7 @@ datasets:
       - TradeStat revises recent months. Where a month appears in two downloads, the later (revised) figure is kept.
 
   - id: global_crude_benchmarks
+    updates: "Updated early each month, when the World Bank publishes its new commodity price data."   # shown on the website
     title: Global crude oil benchmarks
     category: Global benchmarks
     unit: "$/bbl"
@@ -186,7 +193,7 @@ datasets:
       "Crude oil, Dubai": Dubai
       "Crude oil, WTI": WTI
       "Crude oil, average": World average (Brent, Dubai, WTI)
-    how_to_update: >
+    how_to_update: >   # maintainer instructions, not shown on the website
       Automatic. Each month the GitHub update downloads the World Bank's latest
       "CMO-Historical-Data-Monthly.xlsx" into data/raw/world_bank/ (python -m pipeline.fetch_worldbank).
     description: >
@@ -198,6 +205,7 @@ datasets:
       - The World Bank revises recent months. Each monthly download replaces earlier values with the latest published ones.
 
   - id: global_gas_benchmarks
+    updates: "Updated early each month, when the World Bank publishes its new commodity price data."   # shown on the website
     title: Global natural gas and LNG benchmarks
     category: Global benchmarks
     unit: "$/MMBtu"
@@ -210,7 +218,7 @@ datasets:
       "Natural gas, US": US (Henry Hub)
       "Natural gas, Europe": Europe (TTF)
       "Liquefied natural gas, Japan": Japan LNG import price
-    how_to_update: >
+    how_to_update: >   # maintainer instructions, not shown on the website
       Automatic, from the same World Bank file as the crude benchmarks.
     description: >
       Monthly gas prices in the world's three main markets since 1960: the US Henry Hub

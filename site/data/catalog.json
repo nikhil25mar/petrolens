@@ -1000,7 +1000,7 @@
         "These are rules of thumb. Densities vary by grade and temperature."
       ]
     },
-    "generated_at": "2026-12-17 16:44 UTC",
+    "generated_at": "2026-12-17 16:52 UTC",
     "is_sample": false
   },
   "datasets": [
@@ -1013,7 +1013,7 @@
       "source": "Petroleum Planning & Analysis Cell (PPAC)",
       "source_url": "https://ppac.gov.in/prices/international-prices-of-crude-oil",
       "description": "Monthly average FOB price of the Indian Basket of crude oil since April 2000, the reference price for crude bought by Indian refiners.\n",
-      "how_to_update": "Open the source page, click \"Download Historical Report\" and save the Excel file into data/raw/crude_oil_prices/.\n",
+      "updates": "Updated each month from PPAC's published Indian Basket prices. The current month shows a month-to-date average until it is complete.",
       "chart": null,
       "notes": [
         "The latest month is a month-to-date average (PPAC averages the daily prices so far) and will change until the month ends.",
@@ -1047,7 +1047,7 @@
       "source": "PPAC gas price notifications",
       "source_url": "https://ppac.gov.in/natural-gas/gas-price",
       "description": "Government-notified domestic gas price since November 2014, the capped price paid for gas from legacy ONGC/OIL fields (APM), and the ceiling price for gas from difficult fields (deepwater, high-pressure/high-temperature).\n",
-      "how_to_update": "Each month PPAC publishes a one-page PDF notification. Add the month's rows to data/manual/domestic_gas_price.csv and the PDF link to domestic_gas_price_sources.csv.\n",
+      "updates": "Updated each month from the government's gas price notification, which PPAC publishes before the month starts.",
       "chart": "step",
       "notes": [
         "Until March 2023 the price was revised every six months. From April 2023 it is set monthly at 10% of the previous month's Indian Basket crude price.",
@@ -1099,7 +1099,7 @@
       "source": "PPAC",
       "source_url": "https://ppac.gov.in/consumption/products-wise",
       "description": "Monthly consumption of petroleum products in India since 1998, by product (diesel, petrol, LPG, naphtha, ATF, petcoke, bitumen and others).\n",
-      "how_to_update": "Click \"Download Historical Report\" on the source page (all years since 1998-99) and save it into data/raw/petroleum_consumption/. For the current financial year, also pick it in the year selector and download that file.\n",
+      "updates": "Updated each month when PPAC publishes the previous month's consumption figures.",
       "chart": null,
       "notes": null,
       "partial_latest": null,
@@ -1216,7 +1216,7 @@
       "source": "PPAC",
       "source_url": "https://ppac.gov.in/production/crude-processing",
       "description": "Crude oil processed by Indian refineries each month since 2010-11, grouped by company. Bina refinery (BORL) is counted with BPCL throughout, as it now is.\n",
-      "how_to_update": "Click \"Download Historical Report\" on the source page and save it into data/raw/crude_processing/. For the current financial year, also download that year's file.\n",
+      "updates": "Updated each month when PPAC publishes the previous month's refinery processing figures.",
       "chart": null,
       "notes": null,
       "partial_latest": null,
@@ -1315,7 +1315,7 @@
       "source": "PPAC",
       "source_url": "https://ppac.gov.in/production/petroleum-products",
       "description": "Monthly output of petroleum products from refineries and fractionators since 2010-11, by product. Fuel grades (BS-III, IV, VI) are combined per product.\n",
-      "how_to_update": "Click \"Download Historical Report\" on the source page and save it into data/raw/petroleum_production/. For the current financial year, also download that year's file.\n",
+      "updates": "Updated each month when PPAC publishes the previous month's product output figures.",
       "chart": null,
       "notes": null,
       "partial_latest": null,
@@ -1435,7 +1435,7 @@
       "source": "Ministry of Commerce & Industry, TradeStat (HS 3901, 3902, 3904)",
       "source_url": "https://tradestat.commerce.gov.in/meidb/commoditywise_import",
       "description": "Monthly import and export volumes of India's three main commodity polymers since January 2018, with the average customs value per tonne ($/t).\n",
-      "how_to_update": "In TradeStat's monthly data bank (MEIDB), query commodity-wise imports and exports for HS 3901, 3902 and 3904 at 4-digit level, as quantity and as US$ million, and add the new month's rows to data/manual/polymer_trade.csv.\n",
+      "updates": "Updated each month from the Ministry of Commerce's TradeStat database, which publishes trade figures a couple of months after the month ends.",
       "chart": null,
       "notes": [
         "HS 3901 is polyethylene (PE), 3902 polypropylene and other olefin polymers (PP), and 3904 PVC and other halogenated olefin polymers, all in primary forms.",
@@ -1552,7 +1552,7 @@
       "source": "World Bank Commodity Price Data (Pink Sheet)",
       "source_url": "https://www.worldbank.org/en/research/commodity-markets",
       "description": "Monthly average spot prices of the three main global crude benchmarks, Brent, Dubai and WTI, since 1960, with the World Bank's equally weighted average.\n",
-      "how_to_update": "Automatic. Each month the GitHub update downloads the World Bank's latest \"CMO-Historical-Data-Monthly.xlsx\" into data/raw/world_bank/ (python -m pipeline.fetch_worldbank).\n",
+      "updates": "Updated early each month, when the World Bank publishes its new commodity price data.",
       "chart": null,
       "notes": [
         "Prices are monthly averages in nominal US dollars per barrel, not adjusted for inflation.",
@@ -1609,7 +1609,7 @@
       "source": "World Bank Commodity Price Data (Pink Sheet)",
       "source_url": "https://www.worldbank.org/en/research/commodity-markets",
       "description": "Monthly gas prices in the world's three main markets since 1960: the US Henry Hub spot price, the European benchmark and the price Japan pays for imported LNG.\n",
-      "how_to_update": "Automatic, from the same World Bank file as the crude benchmarks.\n",
+      "updates": "Updated early each month, when the World Bank publishes its new commodity price data.",
       "chart": null,
       "notes": [
         "Prices are monthly averages in nominal US dollars per million British thermal units.",

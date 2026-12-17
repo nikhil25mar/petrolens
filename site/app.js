@@ -5,7 +5,7 @@
   const HUB = window.HUB;
   const app = document.getElementById("app");
   if (!HUB) {
-    app.innerHTML = `<div class="panel">No data found. Run <code>python -m pipeline.run</code> first.</div>`;
+    app.innerHTML = `<div class="panel">No data found. Please try again later.</div>`;
     return;
   }
   const byId = Object.fromEntries(HUB.datasets.map(d => [d.id, d]));
@@ -461,7 +461,7 @@
         <div class="panel"><h2>Latest values</h2><div id="latest"></div></div>
         <div class="panel note">
           ${(ds.notes || []).length ? `<h2>Notes on this data</h2>${ds.notes.map(n => `<p>${esc(n)}</p>`).join("")}` : ""}
-          <h2${(ds.notes || []).length ? ' style="margin-top:18px"' : ""}>How this dataset is updated</h2><p>${esc(ds.how_to_update)}</p>
+          <h2${(ds.notes || []).length ? ' style="margin-top:18px"' : ""}>How this dataset is updated</h2><p>${esc(ds.updates || "")}</p>
           <p>Values are kept as published. Recent months are often provisional; when a newer source file arrives, the revised numbers replace them.</p>
         </div>
       </div>
@@ -1000,7 +1000,7 @@
       <h1>Why this exists</h1>
       <p>India publishes a lot of data on oil, gas and petrochemicals, but it's spread across PDFs, script-driven web
       tables and trade portals, in inconsistent formats. Analysts, small manufacturers, students and journalists end
-      up cleaning the same numbers again and again. This hub does that cleaning once, in the open, and shares the
+      up cleaning the same numbers again and again. This hub does that cleaning once and shares the
       result as consistent monthly tables.</p>
       <h2>Method</h2>
       <ol>
@@ -1009,7 +1009,7 @@
         <li><strong>Check</strong> for gaps, negative numbers and suspicious jumps before publishing.</li>
         <li><strong>Publish</strong> charts and downloadable CSVs. Provisional months are replaced when sources revise them.</li>
       </ol>
-      <p>The cleaning code is open, so every number can be traced back to its source file.</p>
+      <p>Every figure can be traced back to the official source it came from, listed on each dataset page.</p>
       <h2>Sources</h2>
       <p>The datasets below are built today. For the full directory of public sources, including those planned next, see the <a href="#sources">Sources page</a>.</p>
       <table class="data"><thead><tr><th>Dataset</th><th>Source</th><th>Frequency</th></tr></thead><tbody>
@@ -1020,7 +1020,7 @@
       <p><a href="data/petrolens-data.zip" download>Download every dataset as one zip</a> (CSV files, data dictionary
       and source lists), or use the permanent CSV links in Python, R or Excel, for example
       <code>https://nikhil25mar.github.io/petrolens/data/crude_oil_prices.csv</code>.</p>
-      <h2>Licence</h2><p>${esc(HUB.site.licence)}. Code is MIT-licensed. Please cite this hub and the original source.</p>
+      <h2>Licence</h2><p>${esc(HUB.site.licence)}. Please cite this hub and the original source.</p>
       <h2>Disclaimer</h2><p>This is an independent project. It is not an official Government of India website and is not
       affiliated with PPAC, the Ministry of Petroleum &amp; Natural Gas or the Ministry of Commerce &amp; Industry. Figures are
       reproduced as published; recent months are often provisional. Always check important numbers against the original source.</p>
