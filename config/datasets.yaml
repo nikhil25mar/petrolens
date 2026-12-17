@@ -1,0 +1,122 @@
+# Dataset catalogue for India Hydrocarbon Data Hub.
+# Each entry tells the pipeline where raw files live, how to parse them,
+# and what to show on the website. Add a dataset by adding an entry here.
+
+site:
+  name: India Hydrocarbon Data Hub
+  tagline: Clean, open data on India's oil, gas and petrochemical value chain
+  maintainer: Nikhil Ranjan
+  # Shown in the "Built by" section and the footer. Leave linkedin empty to hide the link.
+  author:
+    name: Nikhil Ranjan
+    role: Research analyst, energy sector
+    bio: >
+      I'm a research analyst with 3+ years of experience in energy-sector research.
+      I graduated from UPES in 2022. I built this hub
+      because I kept cleaning the same government data by hand, and so does everyone else
+      who works with it. If you use the data, find an error or want a dataset added,
+      I'd like to hear from you.
+    linkedin: "https://www.linkedin.com/in/nikhil-ranjan-09a2aa1a3"
+  licence: Data is from public government sources; cleaned files released under CC BY 4.0
+
+datasets:
+
+  - id: crude_oil_prices
+    title: International crude oil prices
+    category: Prices
+    unit: "$/bbl"
+    frequency: Monthly
+    source: Petroleum Planning & Analysis Cell (PPAC)
+    source_url: https://ppac.gov.in/prices/international-prices-of-crude-oil
+    parser: ppac_fy_table
+    # When the PPAC file has one row per financial year (Year | April ... March),
+    # every value belongs to this series:
+    default_series: Indian Basket
+    how_to_update: >
+      Open the source page, click "Download Historical Report" and save the
+      Excel file into data/raw/crude_oil_prices/.
+    description: >
+      Monthly average price of the Indian Basket of crude oil, the reference
+      price for crude bought by Indian refiners.
+
+  - id: domestic_gas_price
+    title: Domestic natural gas price
+    category: Prices
+    unit: "$/MMBtu (GCV)"
+    frequency: Monthly
+    source: PPAC gas price notifications
+    source_url: https://ppac.gov.in/natural-gas/gas-price
+    parser: manual_csv
+    file: manual/domestic_gas_price.csv
+    chart: step          # prices change in steps, so draw them as steps
+    how_to_update: >
+      Each month PPAC publishes a one-page PDF notification. Add one row per
+      series to data/manual/domestic_gas_price.csv (month, series, value).
+    description: >
+      Government-notified price for domestic (APM) gas, and the price ceiling
+      for gas from difficult fields (deepwater, high-pressure/high-temperature).
+
+  - id: petroleum_consumption
+    title: Consumption of petroleum products
+    category: Demand
+    unit: "'000 tonnes"
+    frequency: Monthly
+    source: PPAC
+    source_url: https://ppac.gov.in/consumption/products-wise
+    parser: ppac_fy_table
+    drop_rows: ["Total", "Grand Total", "Total (P)"]
+    how_to_update: >
+      Open the source page, pick each financial year, click "Download Historical
+      Report" and save the files into data/raw/petroleum_consumption/.
+    description: >
+      Monthly consumption of petroleum products in India, by product
+      (diesel, petrol, LPG, naphtha, ATF, petcoke, bitumen and others).
+
+  - id: crude_processing
+    title: Refinery crude processing
+    category: Supply
+    unit: "'000 tonnes"
+    frequency: Monthly
+    source: PPAC
+    source_url: https://ppac.gov.in/production/crude-processing
+    parser: ppac_fy_table
+    drop_rows: ["Total", "Grand Total"]
+    how_to_update: >
+      Download the historical report from the source page into
+      data/raw/crude_processing/.
+    description: >
+      Crude oil processed by Indian refineries each month, by sector
+      (public, private, joint venture).
+
+  - id: petroleum_production
+    title: Production of petroleum products
+    category: Supply
+    unit: "'000 tonnes"
+    frequency: Monthly
+    source: PPAC
+    source_url: https://ppac.gov.in/production/petroleum-products
+    parser: ppac_fy_table
+    drop_rows: ["Total", "Grand Total"]
+    how_to_update: >
+      Download the historical report from the source page into
+      data/raw/petroleum_production/.
+    description: >
+      Monthly output of petroleum products from refineries and fractionators,
+      by product.
+
+  - id: polymer_trade
+    title: Polymer imports and exports (PE, PP, PVC)
+    category: Petrochemicals
+    unit: "tonnes"
+    frequency: Monthly
+    source: Ministry of Commerce & Industry, TradeStat (HS 3901, 3902, 3904)
+    source_url: https://tradestat.commerce.gov.in/
+    parser: polymer_trade_csv
+    file: manual/polymer_trade.csv
+    how_to_update: >
+      In TradeStat, look up monthly imports and exports for HS codes 3901
+      (polyethylene), 3902 (polypropylene) and 3904 (PVC). Add one row per
+      month, product and flow to data/manual/polymer_trade.csv.
+    description: >
+      Monthly import and export volumes of India's three main commodity
+      polymers, with average unit value in $/tonne.

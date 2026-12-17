@@ -1,0 +1,69 @@
+name: Update data and deploy site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 4 8 * *"     # 8th of every month, 09:47 IST - after PPAC's monthly releases
+  workflow_dispatch:          # "Run workflow" button on GitHub
+    inputs:
+      try_auto_fetch:
+        description: "Try downloading PPAC files automatically (experimental)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Auto-fetch PPAC files (experimental)
+        if: github.event_name == 'schedule' || inputs.try_auto_fetch
+        continue-on-error: true          # never blocks the build; manual files still work
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+          python -m pipeline.fetch_ppac
+
+      - name: Build data
+        # Falls back to sample data (with the warning banner) until real files are added.
+        run: python -m pipeline.run || python -m pipeline.run --sample
+
+      - name: Save new raw files and built data
+        run: |
+          git config user.name "data-bot"
+          git config user.email "data-bot@users.noreply.github.com"
+          git add data site/data
+          git diff --cached --quiet || git commit -m "Data update $(date +%Y-%m-%d)" && git push
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

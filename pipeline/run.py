@@ -1,0 +1,126 @@
+"""Run the whole pipeline:  raw files  ->  clean CSVs  ->  website data.
+
+    python -m pipeline.run            # build from your real files in data/
+    python -m pipeline.run --sample   # build the prototype from invented sample data
+"""
+from __future__ import annotations
+
+import argparse
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+
+import pandas as pd
+import yaml
+
+from .parsers import PARSERS, ParseError
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE_DATA = ROOT / "site" / "data"
+
+
+def summarise(df: pd.DataFrame) -> dict:
+    """Latest value per series, with month-on-month and year-on-year change."""
+    latest_month = df["month"].max()
+    out = []
+    for series, g in df.sort_values("month").groupby("series", sort=False):
+        g = g.set_index("month")["value"]
+        last_m = g.index.max()
+        prev = g.iloc[-2] if len(g) > 1 else None
+        ly = (pd.Period(last_m, "M") - 12).strftime("%Y-%m")
+        out.append({
+            "series": series,
+            "month": last_m,
+            "value": round(float(g.iloc[-1]), 2),
+            "mom_pct": round((g.iloc[-1] / prev - 1) * 100, 1) if prev else None,
+            "yoy_pct": round((g.iloc[-1] / g[ly] - 1) * 100, 1) if ly in g.index and g[ly] else None,
+        })
+    return {"latest_month": latest_month, "first_month": df["month"].min(), "series": out}
+
+
+def check(df: pd.DataFrame, cfg: dict) -> list[str]:
+    """Simple quality checks so problems are caught before publishing."""
+    warnings = []
+    if df["value"].lt(0).any():
+        warnings.append("negative values found")
+    for series, g in df.groupby("series"):
+        months = pd.PeriodIndex(sorted(g["month"]), freq="M")
+        gaps = (months[1:] - months[:-1]).map(lambda d: d.n) if len(months) > 1 else []
+        if any(n > 1 for n in gaps):
+            warnings.append(f"'{series}' has missing months")
+        s = g.sort_values("month")["value"]
+        jumps = (s.pct_change().abs() > 0.6).sum()
+        if jumps:
+            warnings.append(f"'{series}' has {jumps} month-on-month jump(s) above 60% - check units")
+    return warnings
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--sample", action="store_true", help="build from generated sample data")
+    args = ap.parse_args(argv)
+
+    config = yaml.safe_load((ROOT / "config" / "datasets.yaml").read_text(encoding="utf-8"))
+    if args.sample:
+        from .sample import generate
+        data_root = generate(ROOT)
+    else:
+        data_root = ROOT / "data"
+
+    SITE_DATA.mkdir(parents=True, exist_ok=True)
+    # Never mix sample numbers into a real build: only reuse old files if they were real.
+    previous = SITE_DATA / "catalog.json"
+    can_reuse = (not args.sample and previous.exists()
+                 and not json.loads(previous.read_text()).get("site", {}).get("is_sample", True))
+    catalogue, payload, problems = [], {}, 0
+    print(f"Building from: {data_root.relative_to(ROOT)}/\n")
+
+    for cfg in config["datasets"]:
+        csv_path = SITE_DATA / f"{cfg['id']}.csv"
+        status = "ok"
+        try:
+            df = PARSERS[cfg["parser"]](data_root, cfg)
+            df = df.sort_values(["series", "month"]).reset_index(drop=True)
+            df.assign(unit=cfg["unit"]).to_csv(csv_path, index=False)
+        except ParseError as err:
+            problems += 1
+            if can_reuse and csv_path.exists():
+                status = "stale"
+                df = pd.read_csv(csv_path, dtype={"month": str})[["month", "series", "value"]]
+                print(f"  ! {cfg['id']}: {err}\n    keeping the previously published file")
+            else:
+                print(f"  x {cfg['id']}: {err}\n    skipped")
+                continue
+
+        warnings = check(df, cfg)
+        summary = summarise(df)
+        print(f"  {'✓' if status == 'ok' else '!'} {cfg['id']}: {len(df):,} rows, "
+              f"{df['series'].nunique()} series, {summary['first_month']} to {summary['latest_month']}")
+        for w in warnings:
+            print(f"      warning: {w}")
+
+        meta = {k: cfg.get(k) for k in ["id", "title", "category", "unit", "frequency", "source",
+                                          "source_url", "description", "how_to_update", "chart"]}
+        meta.update(status=status, rows=len(df), warnings=warnings, csv=f"data/{cfg['id']}.csv", **summary)
+        catalogue.append(meta)
+        payload[cfg["id"]] = {
+            "months": sorted(df["month"].unique().tolist()),
+            "series": {s: dict(zip(g["month"], g["value"].round(3))) for s, g in df.groupby("series", sort=False)},
+        }
+
+    if not catalogue:
+        print("\nNo dataset could be built. Add source files (see README) or run with --sample.")
+        return 1
+    site = dict(config["site"], generated_at=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+                is_sample=args.sample)
+    (SITE_DATA / "catalog.json").write_text(json.dumps({"site": site, "datasets": catalogue}, indent=2))
+    # bundle.js lets the site work by simply opening index.html - no server needed.
+    (SITE_DATA / "bundle.js").write_text(
+        "window.HUB = " + json.dumps({"site": site, "datasets": catalogue, "data": payload}) + ";\n")
+    print(f"\nWrote {len(catalogue)} datasets to site/data/"
+          + (f"  ({problems} problem(s) - see above)" if problems else ""))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

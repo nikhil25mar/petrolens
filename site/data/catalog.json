@@ -1,0 +1,376 @@
+{
+  "site": {
+    "name": "India Hydrocarbon Data Hub",
+    "tagline": "Clean, open data on India's oil, gas and petrochemical value chain",
+    "maintainer": "Nikhil Ranjan",
+    "author": {
+      "name": "Nikhil Ranjan",
+      "role": "Research analyst, energy sector",
+      "bio": "I'm a research analyst with 3+ years of experience in energy-sector research. I graduated from UPES in 2022. I built this hub because I kept cleaning the same government data by hand, and so does everyone else who works with it. If you use the data, find an error or want a dataset added, I'd like to hear from you.\n",
+      "linkedin": "https://www.linkedin.com/in/nikhil-ranjan-09a2aa1a3"
+    },
+    "licence": "Data is from public government sources; cleaned files released under CC BY 4.0",
+    "generated_at": "2026-12-17 10:54 UTC",
+    "is_sample": true
+  },
+  "datasets": [
+    {
+      "id": "crude_oil_prices",
+      "title": "International crude oil prices",
+      "category": "Prices",
+      "unit": "$/bbl",
+      "frequency": "Monthly",
+      "source": "Petroleum Planning & Analysis Cell (PPAC)",
+      "source_url": "https://ppac.gov.in/prices/international-prices-of-crude-oil",
+      "description": "Monthly average price of the Indian Basket of crude oil, the reference price for crude bought by Indian refiners.\n",
+      "how_to_update": "Open the source page, click \"Download Historical Report\" and save the Excel file into data/raw/crude_oil_prices/.\n",
+      "chart": null,
+      "status": "ok",
+      "rows": 44,
+      "warnings": [],
+      "csv": "data/crude_oil_prices.csv",
+      "latest_month": "2026-11",
+      "first_month": "2023-04",
+      "series": [
+        {
+          "series": "Indian Basket",
+          "month": "2026-11",
+          "value": 63.24,
+          "mom_pct": -5.8,
+          "yoy_pct": -12.2
+        }
+      ]
+    },
+    {
+      "id": "domestic_gas_price",
+      "title": "Domestic natural gas price",
+      "category": "Prices",
+      "unit": "$/MMBtu (GCV)",
+      "frequency": "Monthly",
+      "source": "PPAC gas price notifications",
+      "source_url": "https://ppac.gov.in/natural-gas/gas-price",
+      "description": "Government-notified price for domestic (APM) gas, and the price ceiling for gas from difficult fields (deepwater, high-pressure/high-temperature).\n",
+      "how_to_update": "Each month PPAC publishes a one-page PDF notification. Add one row per series to data/manual/domestic_gas_price.csv (month, series, value).\n",
+      "chart": "step",
+      "status": "ok",
+      "rows": 88,
+      "warnings": [],
+      "csv": "data/domestic_gas_price.csv",
+      "latest_month": "2026-11",
+      "first_month": "2023-04",
+      "series": [
+        {
+          "series": "Domestic gas (APM)",
+          "month": "2026-11",
+          "value": 6.75,
+          "mom_pct": 0.0,
+          "yoy_pct": 0.0
+        },
+        {
+          "series": "Price ceiling (difficult fields)",
+          "month": "2026-11",
+          "value": 9.43,
+          "mom_pct": 0.0,
+          "yoy_pct": -5.0
+        }
+      ]
+    },
+    {
+      "id": "petroleum_consumption",
+      "title": "Consumption of petroleum products",
+      "category": "Demand",
+      "unit": "'000 tonnes",
+      "frequency": "Monthly",
+      "source": "PPAC",
+      "source_url": "https://ppac.gov.in/consumption/products-wise",
+      "description": "Monthly consumption of petroleum products in India, by product (diesel, petrol, LPG, naphtha, ATF, petcoke, bitumen and others).\n",
+      "how_to_update": "Open the source page, pick each financial year, click \"Download Historical Report\" and save the files into data/raw/petroleum_consumption/.\n",
+      "chart": null,
+      "status": "ok",
+      "rows": 396,
+      "warnings": [],
+      "csv": "data/petroleum_consumption.csv",
+      "latest_month": "2026-11",
+      "first_month": "2023-04",
+      "series": [
+        {
+          "series": "ATF",
+          "month": "2026-11",
+          "value": 748.1,
+          "mom_pct": -6.9,
+          "yoy_pct": -2.7
+        },
+        {
+          "series": "MS (Petrol)",
+          "month": "2026-11",
+          "value": 3424.3,
+          "mom_pct": -0.1,
+          "yoy_pct": 5.8
+        },
+        {
+          "series": "Petcoke",
+          "month": "2026-11",
+          "value": 1866.1,
+          "mom_pct": -2.0,
+          "yoy_pct": -5.9
+        },
+        {
+          "series": "Naphtha",
+          "month": "2026-11",
+          "value": 1140.2,
+          "mom_pct": 0.2,
+          "yoy_pct": 1.0
+        },
+        {
+          "series": "HSD (Diesel)",
+          "month": "2026-11",
+          "value": 7844.7,
+          "mom_pct": -2.0,
+          "yoy_pct": 3.7
+        },
+        {
+          "series": "LPG",
+          "month": "2026-11",
+          "value": 2595.0,
+          "mom_pct": 3.0,
+          "yoy_pct": 5.3
+        },
+        {
+          "series": "Others",
+          "month": "2026-11",
+          "value": 2041.4,
+          "mom_pct": -7.3,
+          "yoy_pct": -3.4
+        },
+        {
+          "series": "Fuel oil",
+          "month": "2026-11",
+          "value": 548.7,
+          "mom_pct": -0.8,
+          "yoy_pct": 0.5
+        },
+        {
+          "series": "Bitumen",
+          "month": "2026-11",
+          "value": 688.0,
+          "mom_pct": -4.7,
+          "yoy_pct": 9.1
+        }
+      ]
+    },
+    {
+      "id": "crude_processing",
+      "title": "Refinery crude processing",
+      "category": "Supply",
+      "unit": "'000 tonnes",
+      "frequency": "Monthly",
+      "source": "PPAC",
+      "source_url": "https://ppac.gov.in/production/crude-processing",
+      "description": "Crude oil processed by Indian refineries each month, by sector (public, private, joint venture).\n",
+      "how_to_update": "Download the historical report from the source page into data/raw/crude_processing/.\n",
+      "chart": null,
+      "status": "ok",
+      "rows": 132,
+      "warnings": [],
+      "csv": "data/crude_processing.csv",
+      "latest_month": "2026-11",
+      "first_month": "2023-04",
+      "series": [
+        {
+          "series": "Joint venture",
+          "month": "2026-11",
+          "value": 1740.2,
+          "mom_pct": -0.3,
+          "yoy_pct": 5.3
+        },
+        {
+          "series": "Private sector",
+          "month": "2026-11",
+          "value": 8914.6,
+          "mom_pct": -8.0,
+          "yoy_pct": -2.9
+        },
+        {
+          "series": "Public sector",
+          "month": "2026-11",
+          "value": 13062.9,
+          "mom_pct": 3.6,
+          "yoy_pct": 8.0
+        }
+      ]
+    },
+    {
+      "id": "petroleum_production",
+      "title": "Production of petroleum products",
+      "category": "Supply",
+      "unit": "'000 tonnes",
+      "frequency": "Monthly",
+      "source": "PPAC",
+      "source_url": "https://ppac.gov.in/production/petroleum-products",
+      "description": "Monthly output of petroleum products from refineries and fractionators, by product.\n",
+      "how_to_update": "Download the historical report from the source page into data/raw/petroleum_production/.\n",
+      "chart": null,
+      "status": "ok",
+      "rows": 308,
+      "warnings": [],
+      "csv": "data/petroleum_production.csv",
+      "latest_month": "2026-11",
+      "first_month": "2023-04",
+      "series": [
+        {
+          "series": "ATF",
+          "month": "2026-11",
+          "value": 1529.4,
+          "mom_pct": 0.1,
+          "yoy_pct": 3.9
+        },
+        {
+          "series": "MS (Petrol)",
+          "month": "2026-11",
+          "value": 4114.8,
+          "mom_pct": -3.7,
+          "yoy_pct": -3.2
+        },
+        {
+          "series": "Petcoke",
+          "month": "2026-11",
+          "value": 1566.4,
+          "mom_pct": 1.0,
+          "yoy_pct": 4.4
+        },
+        {
+          "series": "HSD (Diesel)",
+          "month": "2026-11",
+          "value": 10733.4,
+          "mom_pct": 2.8,
+          "yoy_pct": 1.7
+        },
+        {
+          "series": "Others",
+          "month": "2026-11",
+          "value": 3638.3,
+          "mom_pct": -2.3,
+          "yoy_pct": -0.7
+        },
+        {
+          "series": "LPG",
+          "month": "2026-11",
+          "value": 1184.3,
+          "mom_pct": 7.1,
+          "yoy_pct": 4.7
+        },
+        {
+          "series": "Naphtha",
+          "month": "2026-11",
+          "value": 1714.8,
+          "mom_pct": 0.0,
+          "yoy_pct": 5.9
+        }
+      ]
+    },
+    {
+      "id": "polymer_trade",
+      "title": "Polymer imports and exports (PE, PP, PVC)",
+      "category": "Petrochemicals",
+      "unit": "tonnes",
+      "frequency": "Monthly",
+      "source": "Ministry of Commerce & Industry, TradeStat (HS 3901, 3902, 3904)",
+      "source_url": "https://tradestat.commerce.gov.in/",
+      "description": "Monthly import and export volumes of India's three main commodity polymers, with average unit value in $/tonne.\n",
+      "how_to_update": "In TradeStat, look up monthly imports and exports for HS codes 3901 (polyethylene), 3902 (polypropylene) and 3904 (PVC). Add one row per month, product and flow to data/manual/polymer_trade.csv.\n",
+      "chart": null,
+      "status": "ok",
+      "rows": 528,
+      "warnings": [],
+      "csv": "data/polymer_trade.csv",
+      "latest_month": "2026-11",
+      "first_month": "2023-04",
+      "series": [
+        {
+          "series": "PE exports",
+          "month": "2026-11",
+          "value": 44087.0,
+          "mom_pct": -12.7,
+          "yoy_pct": -5.5
+        },
+        {
+          "series": "PE imports $/t",
+          "month": "2026-11",
+          "value": 1054.12,
+          "mom_pct": -4.0,
+          "yoy_pct": -9.2
+        },
+        {
+          "series": "PP exports",
+          "month": "2026-11",
+          "value": 71741.0,
+          "mom_pct": -11.7,
+          "yoy_pct": -2.2
+        },
+        {
+          "series": "PVC imports $/t",
+          "month": "2026-11",
+          "value": 738.39,
+          "mom_pct": -2.6,
+          "yoy_pct": -6.6
+        },
+        {
+          "series": "PVC imports",
+          "month": "2026-11",
+          "value": 293109.0,
+          "mom_pct": 10.9,
+          "yoy_pct": 0.9
+        },
+        {
+          "series": "PP exports $/t",
+          "month": "2026-11",
+          "value": 1058.95,
+          "mom_pct": -1.4,
+          "yoy_pct": -0.3
+        },
+        {
+          "series": "PE imports",
+          "month": "2026-11",
+          "value": 208791.0,
+          "mom_pct": 28.7,
+          "yoy_pct": 14.0
+        },
+        {
+          "series": "PE exports $/t",
+          "month": "2026-11",
+          "value": 1104.63,
+          "mom_pct": -2.5,
+          "yoy_pct": -2.3
+        },
+        {
+          "series": "PP imports $/t",
+          "month": "2026-11",
+          "value": 1044.79,
+          "mom_pct": -1.6,
+          "yoy_pct": 3.1
+        },
+        {
+          "series": "PVC exports $/t",
+          "month": "2026-11",
+          "value": 870.38,
+          "mom_pct": 2.3,
+          "yoy_pct": 8.9
+        },
+        {
+          "series": "PVC exports",
+          "month": "2026-11",
+          "value": 4814.0,
+          "mom_pct": 4.3,
+          "yoy_pct": 12.2
+        },
+        {
+          "series": "PP imports",
+          "month": "2026-11",
+          "value": 107323.0,
+          "mom_pct": 7.7,
+          "yoy_pct": 3.5
+        }
+      ]
+    }
+  ]
+}

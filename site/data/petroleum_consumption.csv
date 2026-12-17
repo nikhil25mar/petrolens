@@ -1,0 +1,397 @@
+month,series,value,unit
+2023-04,ATF,787.4,'000 tonnes
+2023-05,ATF,817.4,'000 tonnes
+2023-06,ATF,762.8,'000 tonnes
+2023-07,ATF,765.6,'000 tonnes
+2023-08,ATF,778.6,'000 tonnes
+2023-09,ATF,736.8,'000 tonnes
+2023-10,ATF,749.2,'000 tonnes
+2023-11,ATF,686.0,'000 tonnes
+2023-12,ATF,740.5,'000 tonnes
+2024-01,ATF,760.1,'000 tonnes
+2024-02,ATF,796.3,'000 tonnes
+2024-03,ATF,793.5,'000 tonnes
+2024-04,ATF,822.9,'000 tonnes
+2024-05,ATF,794.2,'000 tonnes
+2024-06,ATF,793.3,'000 tonnes
+2024-07,ATF,833.3,'000 tonnes
+2024-08,ATF,798.9,'000 tonnes
+2024-09,ATF,792.8,'000 tonnes
+2024-10,ATF,737.2,'000 tonnes
+2024-11,ATF,761.6,'000 tonnes
+2024-12,ATF,738.3,'000 tonnes
+2025-01,ATF,767.1,'000 tonnes
+2025-02,ATF,768.7,'000 tonnes
+2025-03,ATF,862.4,'000 tonnes
+2025-04,ATF,828.9,'000 tonnes
+2025-05,ATF,872.2,'000 tonnes
+2025-06,ATF,853.1,'000 tonnes
+2025-07,ATF,845.4,'000 tonnes
+2025-08,ATF,832.4,'000 tonnes
+2025-09,ATF,820.5,'000 tonnes
+2025-10,ATF,755.1,'000 tonnes
+2025-11,ATF,768.5,'000 tonnes
+2025-12,ATF,786.1,'000 tonnes
+2026-01,ATF,774.5,'000 tonnes
+2026-02,ATF,830.2,'000 tonnes
+2026-03,ATF,850.3,'000 tonnes
+2026-04,ATF,860.8,'000 tonnes
+2026-05,ATF,879.3,'000 tonnes
+2026-06,ATF,803.9,'000 tonnes
+2026-07,ATF,879.7,'000 tonnes
+2026-08,ATF,837.4,'000 tonnes
+2026-09,ATF,797.8,'000 tonnes
+2026-10,ATF,803.5,'000 tonnes
+2026-11,ATF,748.1,'000 tonnes
+2023-04,Bitumen,742.1,'000 tonnes
+2023-05,Bitumen,712.8,'000 tonnes
+2023-06,Bitumen,704.4,'000 tonnes
+2023-07,Bitumen,738.5,'000 tonnes
+2023-08,Bitumen,663.1,'000 tonnes
+2023-09,Bitumen,693.9,'000 tonnes
+2023-10,Bitumen,642.8,'000 tonnes
+2023-11,Bitumen,648.6,'000 tonnes
+2023-12,Bitumen,682.6,'000 tonnes
+2024-01,Bitumen,678.3,'000 tonnes
+2024-02,Bitumen,696.8,'000 tonnes
+2024-03,Bitumen,742.9,'000 tonnes
+2024-04,Bitumen,691.9,'000 tonnes
+2024-05,Bitumen,748.9,'000 tonnes
+2024-06,Bitumen,754.8,'000 tonnes
+2024-07,Bitumen,728.8,'000 tonnes
+2024-08,Bitumen,680.5,'000 tonnes
+2024-09,Bitumen,669.9,'000 tonnes
+2024-10,Bitumen,632.2,'000 tonnes
+2024-11,Bitumen,698.7,'000 tonnes
+2024-12,Bitumen,628.2,'000 tonnes
+2025-01,Bitumen,722.3,'000 tonnes
+2025-02,Bitumen,679.7,'000 tonnes
+2025-03,Bitumen,746.8,'000 tonnes
+2025-04,Bitumen,785.8,'000 tonnes
+2025-05,Bitumen,761.1,'000 tonnes
+2025-06,Bitumen,754.4,'000 tonnes
+2025-07,Bitumen,766.9,'000 tonnes
+2025-08,Bitumen,722.5,'000 tonnes
+2025-09,Bitumen,703.4,'000 tonnes
+2025-10,Bitumen,668.5,'000 tonnes
+2025-11,Bitumen,630.8,'000 tonnes
+2025-12,Bitumen,699.1,'000 tonnes
+2026-01,Bitumen,691.2,'000 tonnes
+2026-02,Bitumen,718.9,'000 tonnes
+2026-03,Bitumen,770.2,'000 tonnes
+2026-04,Bitumen,779.2,'000 tonnes
+2026-05,Bitumen,785.4,'000 tonnes
+2026-06,Bitumen,762.8,'000 tonnes
+2026-07,Bitumen,782.6,'000 tonnes
+2026-08,Bitumen,739.1,'000 tonnes
+2026-09,Bitumen,776.2,'000 tonnes
+2026-10,Bitumen,722.3,'000 tonnes
+2026-11,Bitumen,688.0,'000 tonnes
+2023-04,Fuel oil,571.7,'000 tonnes
+2023-05,Fuel oil,588.9,'000 tonnes
+2023-06,Fuel oil,578.8,'000 tonnes
+2023-07,Fuel oil,580.0,'000 tonnes
+2023-08,Fuel oil,565.1,'000 tonnes
+2023-09,Fuel oil,505.3,'000 tonnes
+2023-10,Fuel oil,507.0,'000 tonnes
+2023-11,Fuel oil,507.3,'000 tonnes
+2023-12,Fuel oil,529.8,'000 tonnes
+2024-01,Fuel oil,543.2,'000 tonnes
+2024-02,Fuel oil,557.1,'000 tonnes
+2024-03,Fuel oil,575.4,'000 tonnes
+2024-04,Fuel oil,577.8,'000 tonnes
+2024-05,Fuel oil,586.3,'000 tonnes
+2024-06,Fuel oil,607.2,'000 tonnes
+2024-07,Fuel oil,619.6,'000 tonnes
+2024-08,Fuel oil,532.8,'000 tonnes
+2024-09,Fuel oil,539.5,'000 tonnes
+2024-10,Fuel oil,549.5,'000 tonnes
+2024-11,Fuel oil,546.2,'000 tonnes
+2024-12,Fuel oil,522.6,'000 tonnes
+2025-01,Fuel oil,542.8,'000 tonnes
+2025-02,Fuel oil,581.1,'000 tonnes
+2025-03,Fuel oil,592.3,'000 tonnes
+2025-04,Fuel oil,611.5,'000 tonnes
+2025-05,Fuel oil,590.2,'000 tonnes
+2025-06,Fuel oil,569.4,'000 tonnes
+2025-07,Fuel oil,598.9,'000 tonnes
+2025-08,Fuel oil,562.6,'000 tonnes
+2025-09,Fuel oil,561.5,'000 tonnes
+2025-10,Fuel oil,533.8,'000 tonnes
+2025-11,Fuel oil,545.7,'000 tonnes
+2025-12,Fuel oil,530.5,'000 tonnes
+2026-01,Fuel oil,591.1,'000 tonnes
+2026-02,Fuel oil,580.9,'000 tonnes
+2026-03,Fuel oil,607.0,'000 tonnes
+2026-04,Fuel oil,614.2,'000 tonnes
+2026-05,Fuel oil,625.0,'000 tonnes
+2026-06,Fuel oil,639.3,'000 tonnes
+2026-07,Fuel oil,600.7,'000 tonnes
+2026-08,Fuel oil,600.5,'000 tonnes
+2026-09,Fuel oil,559.8,'000 tonnes
+2026-10,Fuel oil,553.0,'000 tonnes
+2026-11,Fuel oil,548.7,'000 tonnes
+2023-04,HSD (Diesel),8071.8,'000 tonnes
+2023-05,HSD (Diesel),8335.9,'000 tonnes
+2023-06,HSD (Diesel),7987.9,'000 tonnes
+2023-07,HSD (Diesel),8043.5,'000 tonnes
+2023-08,HSD (Diesel),7716.8,'000 tonnes
+2023-09,HSD (Diesel),7530.8,'000 tonnes
+2023-10,HSD (Diesel),7356.3,'000 tonnes
+2023-11,HSD (Diesel),7180.5,'000 tonnes
+2023-12,HSD (Diesel),7581.2,'000 tonnes
+2024-01,HSD (Diesel),7503.3,'000 tonnes
+2024-02,HSD (Diesel),8210.4,'000 tonnes
+2024-03,HSD (Diesel),7448.5,'000 tonnes
+2024-04,HSD (Diesel),8797.2,'000 tonnes
+2024-05,HSD (Diesel),8063.2,'000 tonnes
+2024-06,HSD (Diesel),8522.5,'000 tonnes
+2024-07,HSD (Diesel),8137.6,'000 tonnes
+2024-08,HSD (Diesel),8051.7,'000 tonnes
+2024-09,HSD (Diesel),7372.8,'000 tonnes
+2024-10,HSD (Diesel),7587.5,'000 tonnes
+2024-11,HSD (Diesel),7219.4,'000 tonnes
+2024-12,HSD (Diesel),7273.6,'000 tonnes
+2025-01,HSD (Diesel),7839.9,'000 tonnes
+2025-02,HSD (Diesel),8274.5,'000 tonnes
+2025-03,HSD (Diesel),8212.7,'000 tonnes
+2025-04,HSD (Diesel),8380.4,'000 tonnes
+2025-05,HSD (Diesel),8695.6,'000 tonnes
+2025-06,HSD (Diesel),8106.7,'000 tonnes
+2025-07,HSD (Diesel),8213.6,'000 tonnes
+2025-08,HSD (Diesel),8329.7,'000 tonnes
+2025-09,HSD (Diesel),7373.9,'000 tonnes
+2025-10,HSD (Diesel),7388.8,'000 tonnes
+2025-11,HSD (Diesel),7562.4,'000 tonnes
+2025-12,HSD (Diesel),8009.6,'000 tonnes
+2026-01,HSD (Diesel),8248.1,'000 tonnes
+2026-02,HSD (Diesel),7844.5,'000 tonnes
+2026-03,HSD (Diesel),8227.4,'000 tonnes
+2026-04,HSD (Diesel),8534.1,'000 tonnes
+2026-05,HSD (Diesel),8734.5,'000 tonnes
+2026-06,HSD (Diesel),8206.0,'000 tonnes
+2026-07,HSD (Diesel),8146.6,'000 tonnes
+2026-08,HSD (Diesel),8585.2,'000 tonnes
+2026-09,HSD (Diesel),8164.3,'000 tonnes
+2026-10,HSD (Diesel),8001.2,'000 tonnes
+2026-11,HSD (Diesel),7844.7,'000 tonnes
+2023-04,LPG,2550.5,'000 tonnes
+2023-05,LPG,2806.0,'000 tonnes
+2023-06,LPG,2640.8,'000 tonnes
+2023-07,LPG,2461.9,'000 tonnes
+2023-08,LPG,2692.3,'000 tonnes
+2023-09,LPG,2437.8,'000 tonnes
+2023-10,LPG,2450.9,'000 tonnes
+2023-11,LPG,2479.6,'000 tonnes
+2023-12,LPG,2532.6,'000 tonnes
+2024-01,LPG,2550.7,'000 tonnes
+2024-02,LPG,2568.3,'000 tonnes
+2024-03,LPG,2714.0,'000 tonnes
+2024-04,LPG,2723.4,'000 tonnes
+2024-05,LPG,2867.7,'000 tonnes
+2024-06,LPG,2859.3,'000 tonnes
+2024-07,LPG,2726.6,'000 tonnes
+2024-08,LPG,2641.7,'000 tonnes
+2024-09,LPG,2435.0,'000 tonnes
+2024-10,LPG,2419.1,'000 tonnes
+2024-11,LPG,2499.8,'000 tonnes
+2024-12,LPG,2506.2,'000 tonnes
+2025-01,LPG,2521.1,'000 tonnes
+2025-02,LPG,2610.8,'000 tonnes
+2025-03,LPG,2754.4,'000 tonnes
+2025-04,LPG,2784.5,'000 tonnes
+2025-05,LPG,2765.8,'000 tonnes
+2025-06,LPG,2746.9,'000 tonnes
+2025-07,LPG,2710.0,'000 tonnes
+2025-08,LPG,2727.3,'000 tonnes
+2025-09,LPG,2794.1,'000 tonnes
+2025-10,LPG,2570.8,'000 tonnes
+2025-11,LPG,2465.2,'000 tonnes
+2025-12,LPG,2553.5,'000 tonnes
+2026-01,LPG,2578.1,'000 tonnes
+2026-02,LPG,2853.7,'000 tonnes
+2026-03,LPG,2857.7,'000 tonnes
+2026-04,LPG,2892.0,'000 tonnes
+2026-05,LPG,2820.9,'000 tonnes
+2026-06,LPG,2827.2,'000 tonnes
+2026-07,LPG,2878.0,'000 tonnes
+2026-08,LPG,2832.3,'000 tonnes
+2026-09,LPG,2864.6,'000 tonnes
+2026-10,LPG,2520.3,'000 tonnes
+2026-11,LPG,2595.0,'000 tonnes
+2023-04,MS (Petrol),3684.4,'000 tonnes
+2023-05,MS (Petrol),3658.5,'000 tonnes
+2023-06,MS (Petrol),3439.4,'000 tonnes
+2023-07,MS (Petrol),3296.4,'000 tonnes
+2023-08,MS (Petrol),3420.5,'000 tonnes
+2023-09,MS (Petrol),3067.9,'000 tonnes
+2023-10,MS (Petrol),3172.0,'000 tonnes
+2023-11,MS (Petrol),3073.9,'000 tonnes
+2023-12,MS (Petrol),3097.3,'000 tonnes
+2024-01,MS (Petrol),3308.4,'000 tonnes
+2024-02,MS (Petrol),3449.7,'000 tonnes
+2024-03,MS (Petrol),3428.0,'000 tonnes
+2024-04,MS (Petrol),3669.2,'000 tonnes
+2024-05,MS (Petrol),3664.9,'000 tonnes
+2024-06,MS (Petrol),3377.3,'000 tonnes
+2024-07,MS (Petrol),3647.9,'000 tonnes
+2024-08,MS (Petrol),3430.5,'000 tonnes
+2024-09,MS (Petrol),3243.5,'000 tonnes
+2024-10,MS (Petrol),3427.3,'000 tonnes
+2024-11,MS (Petrol),3283.0,'000 tonnes
+2024-12,MS (Petrol),3383.3,'000 tonnes
+2025-01,MS (Petrol),3405.3,'000 tonnes
+2025-02,MS (Petrol),3659.2,'000 tonnes
+2025-03,MS (Petrol),3602.0,'000 tonnes
+2025-04,MS (Petrol),3587.3,'000 tonnes
+2025-05,MS (Petrol),3768.7,'000 tonnes
+2025-06,MS (Petrol),3715.5,'000 tonnes
+2025-07,MS (Petrol),3424.0,'000 tonnes
+2025-08,MS (Petrol),3603.9,'000 tonnes
+2025-09,MS (Petrol),3474.2,'000 tonnes
+2025-10,MS (Petrol),3339.0,'000 tonnes
+2025-11,MS (Petrol),3237.5,'000 tonnes
+2025-12,MS (Petrol),3404.3,'000 tonnes
+2026-01,MS (Petrol),3312.9,'000 tonnes
+2026-02,MS (Petrol),3442.6,'000 tonnes
+2026-03,MS (Petrol),3695.8,'000 tonnes
+2026-04,MS (Petrol),3873.6,'000 tonnes
+2026-05,MS (Petrol),3818.9,'000 tonnes
+2026-06,MS (Petrol),3813.7,'000 tonnes
+2026-07,MS (Petrol),3651.8,'000 tonnes
+2026-08,MS (Petrol),3715.6,'000 tonnes
+2026-09,MS (Petrol),3486.1,'000 tonnes
+2026-10,MS (Petrol),3429.0,'000 tonnes
+2026-11,MS (Petrol),3424.3,'000 tonnes
+2023-04,Naphtha,1163.2,'000 tonnes
+2023-05,Naphtha,1191.2,'000 tonnes
+2023-06,Naphtha,1213.6,'000 tonnes
+2023-07,Naphtha,1120.8,'000 tonnes
+2023-08,Naphtha,1125.9,'000 tonnes
+2023-09,Naphtha,1012.7,'000 tonnes
+2023-10,Naphtha,1050.5,'000 tonnes
+2023-11,Naphtha,1023.7,'000 tonnes
+2023-12,Naphtha,1024.9,'000 tonnes
+2024-01,Naphtha,1090.5,'000 tonnes
+2024-02,Naphtha,1121.6,'000 tonnes
+2024-03,Naphtha,1170.6,'000 tonnes
+2024-04,Naphtha,1185.6,'000 tonnes
+2024-05,Naphtha,1254.8,'000 tonnes
+2024-06,Naphtha,1220.0,'000 tonnes
+2024-07,Naphtha,1222.1,'000 tonnes
+2024-08,Naphtha,1142.5,'000 tonnes
+2024-09,Naphtha,1123.5,'000 tonnes
+2024-10,Naphtha,1105.5,'000 tonnes
+2024-11,Naphtha,1031.1,'000 tonnes
+2024-12,Naphtha,1124.3,'000 tonnes
+2025-01,Naphtha,1135.2,'000 tonnes
+2025-02,Naphtha,1086.5,'000 tonnes
+2025-03,Naphtha,1196.8,'000 tonnes
+2025-04,Naphtha,1165.2,'000 tonnes
+2025-05,Naphtha,1210.9,'000 tonnes
+2025-06,Naphtha,1146.0,'000 tonnes
+2025-07,Naphtha,1182.8,'000 tonnes
+2025-08,Naphtha,1191.2,'000 tonnes
+2025-09,Naphtha,1148.1,'000 tonnes
+2025-10,Naphtha,1098.2,'000 tonnes
+2025-11,Naphtha,1128.8,'000 tonnes
+2025-12,Naphtha,1039.6,'000 tonnes
+2026-01,Naphtha,1140.2,'000 tonnes
+2026-02,Naphtha,1234.9,'000 tonnes
+2026-03,Naphtha,1211.4,'000 tonnes
+2026-04,Naphtha,1225.2,'000 tonnes
+2026-05,Naphtha,1293.2,'000 tonnes
+2026-06,Naphtha,1214.5,'000 tonnes
+2026-07,Naphtha,1230.1,'000 tonnes
+2026-08,Naphtha,1183.1,'000 tonnes
+2026-09,Naphtha,1144.6,'000 tonnes
+2026-10,Naphtha,1137.6,'000 tonnes
+2026-11,Naphtha,1140.2,'000 tonnes
+2023-04,Others,2135.0,'000 tonnes
+2023-05,Others,2212.7,'000 tonnes
+2023-06,Others,2326.6,'000 tonnes
+2023-07,Others,2196.0,'000 tonnes
+2023-08,Others,2177.0,'000 tonnes
+2023-09,Others,2148.9,'000 tonnes
+2023-10,Others,2063.5,'000 tonnes
+2023-11,Others,1963.6,'000 tonnes
+2023-12,Others,2028.0,'000 tonnes
+2024-01,Others,2100.0,'000 tonnes
+2024-02,Others,2257.7,'000 tonnes
+2024-03,Others,2186.8,'000 tonnes
+2024-04,Others,2341.2,'000 tonnes
+2024-05,Others,2340.9,'000 tonnes
+2024-06,Others,2276.7,'000 tonnes
+2024-07,Others,2164.2,'000 tonnes
+2024-08,Others,2205.9,'000 tonnes
+2024-09,Others,2026.1,'000 tonnes
+2024-10,Others,2042.2,'000 tonnes
+2024-11,Others,2021.4,'000 tonnes
+2024-12,Others,1939.9,'000 tonnes
+2025-01,Others,2180.2,'000 tonnes
+2025-02,Others,2114.8,'000 tonnes
+2025-03,Others,2333.1,'000 tonnes
+2025-04,Others,2328.6,'000 tonnes
+2025-05,Others,2303.4,'000 tonnes
+2025-06,Others,2382.2,'000 tonnes
+2025-07,Others,2307.5,'000 tonnes
+2025-08,Others,2339.8,'000 tonnes
+2025-09,Others,2205.2,'000 tonnes
+2025-10,Others,2154.9,'000 tonnes
+2025-11,Others,2113.5,'000 tonnes
+2025-12,Others,2190.6,'000 tonnes
+2026-01,Others,2230.5,'000 tonnes
+2026-02,Others,2106.7,'000 tonnes
+2026-03,Others,2333.7,'000 tonnes
+2026-04,Others,2378.5,'000 tonnes
+2026-05,Others,2341.6,'000 tonnes
+2026-06,Others,2362.9,'000 tonnes
+2026-07,Others,2374.9,'000 tonnes
+2026-08,Others,2305.6,'000 tonnes
+2026-09,Others,2253.8,'000 tonnes
+2026-10,Others,2202.9,'000 tonnes
+2026-11,Others,2041.4,'000 tonnes
+2023-04,Petcoke,1944.3,'000 tonnes
+2023-05,Petcoke,2063.2,'000 tonnes
+2023-06,Petcoke,1940.1,'000 tonnes
+2023-07,Petcoke,1945.7,'000 tonnes
+2023-08,Petcoke,1899.2,'000 tonnes
+2023-09,Petcoke,1850.5,'000 tonnes
+2023-10,Petcoke,1796.1,'000 tonnes
+2023-11,Petcoke,1827.7,'000 tonnes
+2023-12,Petcoke,1697.1,'000 tonnes
+2024-01,Petcoke,1808.8,'000 tonnes
+2024-02,Petcoke,1866.3,'000 tonnes
+2024-03,Petcoke,1977.6,'000 tonnes
+2024-04,Petcoke,2001.0,'000 tonnes
+2024-05,Petcoke,2075.1,'000 tonnes
+2024-06,Petcoke,1933.6,'000 tonnes
+2024-07,Petcoke,1965.3,'000 tonnes
+2024-08,Petcoke,1948.3,'000 tonnes
+2024-09,Petcoke,1918.4,'000 tonnes
+2024-10,Petcoke,1891.0,'000 tonnes
+2024-11,Petcoke,1873.9,'000 tonnes
+2024-12,Petcoke,1818.7,'000 tonnes
+2025-01,Petcoke,1862.4,'000 tonnes
+2025-02,Petcoke,1980.2,'000 tonnes
+2025-03,Petcoke,1967.0,'000 tonnes
+2025-04,Petcoke,2110.5,'000 tonnes
+2025-05,Petcoke,1985.2,'000 tonnes
+2025-06,Petcoke,2078.6,'000 tonnes
+2025-07,Petcoke,2030.8,'000 tonnes
+2025-08,Petcoke,1837.9,'000 tonnes
+2025-09,Petcoke,1841.1,'000 tonnes
+2025-10,Petcoke,1894.7,'000 tonnes
+2025-11,Petcoke,1983.2,'000 tonnes
+2025-12,Petcoke,1885.2,'000 tonnes
+2026-01,Petcoke,1923.5,'000 tonnes
+2026-02,Petcoke,2030.7,'000 tonnes
+2026-03,Petcoke,2003.9,'000 tonnes
+2026-04,Petcoke,2049.5,'000 tonnes
+2026-05,Petcoke,2139.8,'000 tonnes
+2026-06,Petcoke,2143.8,'000 tonnes
+2026-07,Petcoke,2086.6,'000 tonnes
+2026-08,Petcoke,1937.9,'000 tonnes
+2026-09,Petcoke,2005.8,'000 tonnes
+2026-10,Petcoke,1903.7,'000 tonnes
+2026-11,Petcoke,1866.1,'000 tonnes

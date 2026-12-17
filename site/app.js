@@ -1,0 +1,384 @@
+/* India Hydrocarbon Data Hub - front end.
+   Reads window.HUB (written by the pipeline into data/bundle.js) and renders
+   pages by URL hash: #/  #dataset-<id>  #value-chain  #about            */
+(() => {
+  const HUB = window.HUB;
+  const app = document.getElementById("app");
+  if (!HUB) {
+    app.innerHTML = `<div class="panel">No data found. Run <code>python -m pipeline.run</code> first.</div>`;
+    return;
+  }
+  const byId = Object.fromEntries(HUB.datasets.map(d => [d.id, d]));
+  const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const UNIT_SUFFIX = " $/t";
+  let chart = null;
+  let cleanup = null;   // removes the previous page's event handlers
+
+  /* ---------- helpers ---------- */
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  const colorAt = i => css(i < 8 ? `--s${i + 1}` : "--s-other");
+  const monthLabel = m => { const [y, n] = m.split("-"); return `${MONTHS[+n - 1]} ${y}`; };
+  const fmt = (v, unit = "") => {
+    if (v == null || Number.isNaN(v)) return "–";
+    let d;
+    if (/tonnes|\$\/t\b/.test(unit)) d = 0;          // volumes and $/t: whole numbers
+    else if (/\$\/bbl|MMBtu|^\$$/.test(unit)) d = 2;  // prices: two decimals
+    else if (/Index/.test(unit)) d = 1;
+    else d = Math.abs(v) >= 1000 ? 0 : Math.abs(v) >= 100 ? 1 : 2;
+    return v.toLocaleString("en-IN", { minimumFractionDigits: d, maximumFractionDigits: d });
+  };
+  const change = (pct, label) => {
+    if (pct == null) return `<span class="change flat">${label} –</span>`;
+    const arrow = pct > 0 ? "▲" : pct < 0 ? "▼" : "■";
+    return `<span class="change flat" title="${label} change">${arrow} ${Math.abs(pct).toFixed(1)}% ${label}</span>`;
+  };
+  const latestFor = (ds, series) => ds.series.find(s => s.series === series);
+
+  /* Split a dataset's series into measures that can share one y-axis. */
+  function measures(ds) {
+    const order = [...ds.series].sort((a, b) => b.value - a.value).map(s => s.series);
+    const unitSeries = order.filter(s => s.endsWith(UNIT_SUFFIX));
+    const base = order.filter(s => !s.endsWith(UNIT_SUFFIX));
+    const out = [{ key: "base", label: ds.unit, series: base }];
+    if (unitSeries.length) out.push({ key: "unit", label: "Unit value ($/t)", series: unitSeries });
+    return out;
+  }
+
+  Chart.defaults.font.family = "'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif";
+  const MONO = "'IBM Plex Mono', ui-monospace, Menlo, monospace";
+
+  function drawLines(canvas, labels, lines, unitLabel, stepped = false) {
+    if (chart) chart.destroy();
+    const grid = css("--grid"), ink2 = css("--ink-2"), ink3 = css("--ink-3");
+    chart = new Chart(canvas, {
+      type: "line",
+      data: {
+        labels: labels.map(monthLabel),
+        datasets: lines.map(l => ({
+          label: l.name, data: l.values, borderColor: l.color, backgroundColor: l.color,
+          borderWidth: 2, pointRadius: 0, pointHoverRadius: 5, pointHoverBorderWidth: 2,
+          pointHoverBorderColor: css("--surface"), cubicInterpolationMode: "monotone", stepped: stepped ? "middle" : false, spanGaps: false,
+        })),
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false, animation: { duration: 250 },
+        interaction: { mode: "index", intersect: false },
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            backgroundColor: css("--surface"), titleColor: css("--ink"), bodyColor: css("--ink"),
+            borderColor: css("--line"), borderWidth: 1, padding: 10, boxPadding: 4, usePointStyle: true,
+            titleFont: { weight: "600" }, bodyFont: { family: MONO },
+            itemSort: (a, b) => b.parsed.y - a.parsed.y,
+            callbacks: { label: c => ` ${c.dataset.label}: ${fmt(c.parsed.y, unitLabel)}` },
+          },
+        },
+        scales: {
+          x: { grid: { display: false }, border: { color: grid },
+               ticks: { color: ink3, maxTicksLimit: 8, maxRotation: 0, font: { size: 12 } } },
+          y: { grid: { color: grid }, border: { display: false },
+               title: { display: true, text: unitLabel, color: ink3, font: { size: 12 } },
+               ticks: { color: ink2, font: { family: MONO, size: 12 }, callback: v => fmt(v, unitLabel) } },
+        },
+      },
+    });
+  }
+
+  function sliceRange(months, range) {
+    const n = { "1Y": 12, "2Y": 24, "All": Infinity }[range];
+    return months.slice(-Math.min(n, months.length));
+  }
+
+  function downloadCsv(ds) {
+    const data = HUB.data[ds.id];
+    const rows = [["month", "series", "value", "unit"]];
+    for (const [s, vals] of Object.entries(data.series))
+      for (const m of data.months) if (vals[m] != null)
+        rows.push([m, s, vals[m], s.endsWith(UNIT_SUFFIX) ? "$/t" : ds.unit]);
+    const csv = rows.map(r => r.map(c => /[",]/.test(String(c)) ? `"${String(c).replace(/"/g, '""')}"` : c).join(",")).join("\n");
+    const a = Object.assign(document.createElement("a"), {
+      href: URL.createObjectURL(new Blob([csv], { type: "text/csv" })), download: `${ds.id}.csv`,
+    });
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+
+  function rangeButtons(current) {
+    return `<div class="seg" role="group" aria-label="Time range">${["1Y", "2Y", "All"]
+      .map(r => `<button data-range="${r}" aria-pressed="${r === current}">${r === "All" ? "All" : r.replace("Y", " yr")}</button>`).join("")}</div>`;
+  }
+
+  /* ---------- pages ---------- */
+  function home() {
+    const tiles = [
+      ["crude_oil_prices", null, "Indian Basket crude"],
+      ["domestic_gas_price", "Domestic gas (APM)", "Domestic gas price"],
+      ["petroleum_consumption", "HSD (Diesel)", "Diesel consumption"],
+      ["polymer_trade", "PE imports $/t", "PE import unit value"],
+    ].map(([id, series, label]) => {
+      const ds = byId[id]; if (!ds) return "";
+      const s = series ? latestFor(ds, series) : ds.series[0]; if (!s) return "";
+      const unit = s.series.endsWith(UNIT_SUFFIX) ? "$/t" : ds.unit;
+      return `<a class="kpi" href="#dataset-${id}">
+        <div class="kpi-label">${esc(label)}</div>
+        <div class="kpi-value">${fmt(s.value, unit)}<span class="kpi-unit">${esc(unit)}</span></div>
+        <div class="kpi-meta">${monthLabel(s.month)} · ${change(s.mom_pct, "m/m")}</div></a>`;
+    }).join("");
+
+    const cats = {};
+    HUB.datasets.forEach(d => (cats[d.category] ??= []).push(d));
+    const catalogue = Object.entries(cats).map(([cat, list]) => `
+      <section class="category"><h2 class="category-title">${esc(cat)}</h2><div class="cards">
+      ${list.map(d => `<a class="card" href="#dataset-${d.id}">
+          <h3>${esc(d.title)}</h3><p>${esc(d.description)}</p>
+          <div class="card-foot">
+            <span>${esc(d.unit)}</span><span>${esc(d.frequency)}</span>
+            <span>${monthLabel(d.first_month)} – ${monthLabel(d.latest_month)}</span>
+            ${d.status === "stale" ? `<span class="chip stale">Update overdue</span>` : ""}
+          </div></a>`).join("")}
+      </div></section>`).join("");
+
+    app.innerHTML = `
+      <section class="hero">
+        <div class="eyebrow">Open data · ${HUB.datasets.length} datasets</div>
+        <h1>${esc(HUB.site.tagline)}</h1>
+        <p class="lede">From crude oil and natural gas to refinery output, fuel demand and polymer trade.
+        Cleaned from scattered government reports into consistent monthly tables you can chart and download.</p>
+      </section>
+      <div class="kpis">${tiles}</div>
+      ${catalogue}
+      ${authorCard()}`;
+  }
+
+  function datasetPage(id) {
+    const ds = byId[id];
+    if (!ds) { app.innerHTML = `<div class="panel">Dataset not found. <a href="#">Back to all datasets</a></div>`; return; }
+    const data = HUB.data[id];
+    const groups = measures(ds);
+    const state = {
+      measure: groups[0].key, range: "All",
+      visible: Object.fromEntries(groups.map(g => [g.key, new Set(g.series.slice(0, 6))])),
+    };
+
+    app.innerHTML = `
+      <div class="crumbs"><a href="#">Datasets</a> / ${esc(ds.category)}</div>
+      <div class="page-head">
+        <div><h1>${esc(ds.title)}</h1><p class="lede" style="max-width:720px">${esc(ds.description)}</p></div>
+        <button class="btn primary" id="dl">↓ Download CSV</button>
+      </div>
+      <dl class="meta-strip">
+        <div><dt>Source</dt><dd><a href="${esc(ds.source_url)}" target="_blank" rel="noopener">${esc(ds.source)}</a></dd></div>
+        <div><dt>Unit</dt><dd>${esc(ds.unit)}</dd></div>
+        <div><dt>Frequency</dt><dd>${esc(ds.frequency)}</dd></div>
+        <div><dt>Coverage</dt><dd>${monthLabel(ds.first_month)} – ${monthLabel(ds.latest_month)}</dd></div>
+        <div><dt>Rows</dt><dd class="num">${ds.rows.toLocaleString("en-IN")}</dd></div>
+      </dl>
+      <div class="panel">
+        <div class="controls">
+          <div>${groups.length > 1 ? `<div class="seg" role="group" aria-label="Measure">${groups.map(g =>
+            `<button data-measure="${g.key}" aria-pressed="${g.key === state.measure}">${esc(g.label)}</button>`).join("")}</div>` : ""}</div>
+          <div id="range">${rangeButtons(state.range)}</div>
+        </div>
+        <div class="legend" id="legend"></div>
+        <div class="chart-box"><canvas id="chart" aria-label="Chart of ${esc(ds.title)}" role="img"></canvas></div>
+      </div>
+      <div class="two-col">
+        <div class="panel"><h2>Latest values</h2><div id="latest"></div></div>
+        <div class="panel note">
+          <h2>How this dataset is updated</h2><p>${esc(ds.how_to_update)}</p>
+          <p>Values are kept as published. Recent months are often provisional; when a newer source file arrives, the revised numbers replace them.</p>
+          ${ds.warnings.length ? `<div class="warn"><strong>Quality checks flagged:</strong><br>${ds.warnings.map(esc).join("<br>")}</div>` : ""}
+        </div>
+      </div>
+      <div class="panel">
+        <div class="controls"><h2 style="margin:0">Full data table</h2><button class="btn" id="toggle-table">Show table</button></div>
+        <div id="table" hidden></div>
+      </div>`;
+
+    const render = () => {
+      const group = groups.find(g => g.key === state.measure);
+      const vis = state.visible[group.key];
+      const unitLabel = group.key === "unit" ? "$/t" : ds.unit;
+      document.getElementById("legend").innerHTML = group.series.map(s => {
+        const c = colorAt(group.series.indexOf(s));
+        return `<button data-series="${esc(s)}" aria-pressed="${vis.has(s)}"><span class="swatch" style="background:${c};border-color:${c}"></span>${esc(s.replace(UNIT_SUFFIX, ""))}</button>`;
+      }).join("") + (group.series.length > 1 ? `<span class="legend-hint">Click to show or hide</span>` : "");
+
+      const months = sliceRange(data.months, state.range);
+      const lines = group.series.filter(s => vis.has(s)).map(s => ({
+        name: s.replace(UNIT_SUFFIX, ""),
+        color: colorAt(group.series.indexOf(s)),
+        values: months.map(m => data.series[s][m] ?? null),
+      }));
+      drawLines(document.getElementById("chart"), months, lines, unitLabel, ds.chart === "step");
+
+      document.getElementById("latest").innerHTML = `<table class="data"><thead><tr>
+        <th>Series</th><th class="r">${monthLabel(ds.latest_month)}</th><th class="r">m/m</th><th class="r">y/y</th></tr></thead><tbody>
+        ${group.series.map(s => { const l = latestFor(ds, s); return `<tr><td>${esc(s.replace(UNIT_SUFFIX, ""))}</td>
+          <td class="r num">${fmt(l.value, unitLabel)}</td><td class="r">${change(l.mom_pct, "")}</td><td class="r">${change(l.yoy_pct, "")}</td></tr>`; }).join("")}
+        </tbody></table><p class="kpi-meta" style="margin:10px 0 0">Unit: ${esc(unitLabel)}</p>`;
+
+      document.getElementById("table").innerHTML = `<div class="table-scroll"><table class="data"><thead><tr><th>Month</th>
+        ${group.series.map(s => `<th class="r">${esc(s.replace(UNIT_SUFFIX, ""))}</th>`).join("")}</tr></thead><tbody>
+        ${[...data.months].reverse().map(m => `<tr><td>${monthLabel(m)}</td>${group.series.map(s =>
+          `<td class="r num">${fmt(data.series[s][m], unitLabel)}</td>`).join("")}</tr>`).join("")}
+        </tbody></table></div>`;
+    };
+
+    const onClick = e => {
+      const b = e.target.closest("button"); if (!b) return;
+      if (b.dataset.measure) { state.measure = b.dataset.measure;
+        app.querySelectorAll("[data-measure]").forEach(x => x.setAttribute("aria-pressed", x === b)); render(); }
+      else if (b.dataset.range) { state.range = b.dataset.range;
+        document.getElementById("range").innerHTML = rangeButtons(state.range); render(); }
+      else if (b.dataset.series) { const v = state.visible[state.measure];
+        v.has(b.dataset.series) ? v.size > 1 && v.delete(b.dataset.series) : v.add(b.dataset.series); render(); }
+      else if (b.id === "dl") downloadCsv(ds);
+      else if (b.id === "toggle-table") { const t = document.getElementById("table");
+        t.hidden = !t.hidden; b.textContent = t.hidden ? "Show table" : "Hide table"; }
+    };
+    app.addEventListener("click", onClick);
+    cleanup = () => app.removeEventListener("click", onClick);
+    render();
+  }
+
+  function valueChain() {
+    const refs = [
+      ["crude_oil_prices", null, "Indian Basket crude"],
+      ["domestic_gas_price", "Domestic gas (APM)", "Domestic gas (APM)"],
+      ["polymer_trade", "PE imports $/t", "PE import unit value"],
+      ["polymer_trade", "PP imports $/t", "PP import unit value"],
+      ["polymer_trade", "PVC imports $/t", "PVC import unit value"],
+    ].filter(([id]) => byId[id]).map(([id, s, name]) => {
+      const series = s ?? Object.keys(HUB.data[id].series)[0];
+      return { id, name, unit: series.endsWith(UNIT_SUFFIX) ? "$/t" : byId[id].unit, values: HUB.data[id].series[series] || {} };
+    });
+    const common = [...new Set(refs.flatMap(r => Object.keys(r.values)))].sort()
+      .filter(m => refs.every(r => r.values[m] != null));
+    if (!common.length) { app.innerHTML = `<div class="panel">Not enough overlapping data for the value-chain view yet.</div>`; return; }
+    const state = { base: common[0], range: "All" };
+
+    app.innerHTML = `
+      <section class="hero">
+        <div class="eyebrow">Value chain view</div>
+        <h1>From crude to polymer, on one scale</h1>
+        <p class="lede">Feedstock and product prices indexed to 100 in a base month you choose, so you can see
+        how far, and how fast, movements in crude and gas pass through to polymer prices.</p>
+      </section>
+      <div class="panel">
+        <div class="controls">
+          <label class="note">Base month (= 100)&nbsp;
+            <select id="base" class="btn" style="padding:6px 10px">${common.map(m =>
+              `<option value="${m}">${monthLabel(m)}</option>`).join("")}</select></label>
+          <div id="range">${rangeButtons(state.range)}</div>
+        </div>
+        <div class="legend">${refs.map((r, i) => `<span class="chip"><span class="swatch" style="background:${colorAt(i)};border-color:${colorAt(i)}"></span>${esc(r.name)}</span>`).join("")}</div>
+        <div class="chart-box"><canvas id="chart" role="img" aria-label="Indexed value chain prices"></canvas></div>
+      </div>
+      <div class="two-col">
+        <div class="panel"><h2>Change since base month</h2><div id="since"></div></div>
+        <div class="panel note"><h2>Reading this chart</h2>
+          <p>Each line is divided by its own value in the base month and multiplied by 100. A line at 120 is 20% above its base-month level.</p>
+          <p>Polymer lines use the average import value per tonne (customs value ÷ quantity). It's a good proxy for landed price but not a quoted market price.</p>
+          <p>Only months where every series has data are shown.</p></div>
+      </div>`;
+
+    const render = () => {
+      const months = sliceRange(common.filter(m => m >= state.base), state.range);
+      const lines = refs.map((r, i) => ({ name: r.name, color: colorAt(i),
+        values: months.map(m => +(r.values[m] / r.values[state.base] * 100).toFixed(1)) }));
+      drawLines(document.getElementById("chart"), months, lines, "Index (base = 100)");
+      const last = common[common.length - 1];
+      document.getElementById("since").innerHTML = `<table class="data"><thead><tr><th>Series</th>
+        <th class="r">${monthLabel(state.base)}</th><th class="r">${monthLabel(last)}</th><th class="r">Change</th></tr></thead><tbody>
+        ${refs.map(r => { const a = r.values[state.base], b = r.values[last], p = (b / a - 1) * 100;
+          return `<tr><td>${esc(r.name)}</td><td class="r num">${fmt(a, r.unit)}</td><td class="r num">${fmt(b, r.unit)}</td>
+          <td class="r">${change(+p.toFixed(1), "")}</td></tr>`; }).join("")}</tbody></table>`;
+    };
+    document.getElementById("base").addEventListener("change", e => { state.base = e.target.value; render(); });
+    document.getElementById("range").addEventListener("click", e => {
+      const b = e.target.closest("[data-range]"); if (!b) return;
+      state.range = b.dataset.range; document.getElementById("range").innerHTML = rangeButtons(state.range); render();
+    });
+    render();
+  }
+
+  /* "Built by" card, from site.author in config/datasets.yaml */
+  function authorCard() {
+    const a = HUB.site.author;
+    if (!a) return "";
+    const initials = a.name.split(/\s+/).map(w => w[0]).join("").slice(0, 2).toUpperCase();
+    const link = /^https:\/\/([a-z]+\.)?linkedin\.com\//i.test(a.linkedin || "")
+      ? `<a class="btn primary" href="${esc(a.linkedin)}" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>` : "";
+    return `<section class="author" id="author">
+      <div class="author-mark" aria-hidden="true">${esc(initials)}</div>
+      <div>
+        <div class="eyebrow">Built by</div>
+        <h2>${esc(a.name)}</h2>
+        <div class="author-role">${esc(a.role)}</div>
+        <p>${esc(a.bio)}</p>
+        ${link}
+      </div></section>`;
+  }
+
+  function about() {
+    app.innerHTML = `<article class="prose">
+      <div class="eyebrow">About &amp; method</div>
+      <h1>Why this exists</h1>
+      <p>India publishes a lot of data on oil, gas and petrochemicals, but it's spread across PDFs, script-driven web
+      tables and trade portals, in inconsistent formats. Analysts, small manufacturers, students and journalists end
+      up cleaning the same numbers again and again. This hub does that cleaning once, in the open, and shares the
+      result as consistent monthly tables.</p>
+      <h2>Method</h2>
+      <ol>
+        <li><strong>Collect</strong> the official file from each source every month.</li>
+        <li><strong>Parse</strong> it into one standard shape: month, series, value, unit.</li>
+        <li><strong>Check</strong> for gaps, negative numbers and suspicious jumps before publishing.</li>
+        <li><strong>Publish</strong> charts and downloadable CSVs. Provisional months are replaced when sources revise them.</li>
+      </ol>
+      <p>The cleaning code is open, so every number can be traced back to its source file.</p>
+      <h2>Sources</h2>
+      <table class="data"><thead><tr><th>Dataset</th><th>Source</th><th>Updated</th></tr></thead><tbody>
+      ${HUB.datasets.map(d => `<tr><td><a href="#dataset-${d.id}">${esc(d.title)}</a></td>
+        <td><a href="${esc(d.source_url)}" target="_blank" rel="noopener">${esc(d.source)}</a></td><td>${esc(d.frequency)}</td></tr>`).join("")}
+      </tbody></table>
+      <h2>Licence</h2><p>${esc(HUB.site.licence)}. Please cite the original source alongside this hub.</p>
+      ${authorCard()}
+    </article>`;
+  }
+
+  /* ---------- router ---------- */
+  function route() {
+    // Routes: #  #dataset-<id>  #value-chain  #about  (plain hashes work everywhere)
+    const hash = location.hash.replace(/^#\/?/, "");
+    const page = hash.startsWith("dataset-") ? "dataset" : hash;
+    const arg = page === "dataset" ? hash.slice(8) : null;
+    document.querySelectorAll("[data-nav]").forEach(a => a.classList.toggle("active",
+      (a.dataset.nav === "home" && (!page || page === "dataset")) || a.dataset.nav === page));
+    if (chart) { chart.destroy(); chart = null; }
+    if (cleanup) { cleanup(); cleanup = null; }
+    if (page === "dataset") datasetPage(arg);
+    else if (page === "value-chain") valueChain();
+    else if (page === "about") about();
+    else home();
+    window.scrollTo(0, 0);
+  }
+
+  document.getElementById("site-name").textContent = HUB.site.name;
+  document.title = HUB.site.name;
+  document.getElementById("sample-banner").hidden = !HUB.site.is_sample;
+  document.getElementById("footer-licence").textContent = HUB.site.licence;
+  const author = HUB.site.author;
+  if (author) {
+    const credit = document.getElementById("footer-credit");
+    credit.textContent = `Built by ${author.name}`;
+    if (/^https:\/\/([a-z]+\.)?linkedin\.com\//i.test(author.linkedin || "")) {
+      const a = Object.assign(document.createElement("a"), { href: author.linkedin, target: "_blank", rel: "noopener", textContent: "LinkedIn" });
+      credit.append(" · ", a);
+    }
+  }
+  document.getElementById("footer-updated").textContent = `Data built ${HUB.site.generated_at}`;
+  window.addEventListener("hashchange", route);
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", route);
+  route();
+})();
