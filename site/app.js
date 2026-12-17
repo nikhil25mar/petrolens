@@ -120,6 +120,15 @@
       <span class="btn">See all sources →</span></a>`;
   }
 
+  /* Sum of every series in the latest month, with year-on-year change */
+  function totalLatest(ds) {
+    const d = HUB.data[ds.id], m = d.months[d.months.length - 1];
+    const ly = `${+m.slice(0, 4) - 1}${m.slice(4)}`;
+    const sum = mm => Object.values(d.series).reduce((t, v) => t + (v[mm] || 0), 0);
+    const now = sum(m), before = sum(ly);
+    return { series: "All refineries", month: m, value: now, yoy_pct: before ? +((now / before - 1) * 100).toFixed(1) : null };
+  }
+
   /* Tiny SVG sparkline of the last n months of one series */
   function sparkline(id, series, n = 24) {
     const d = HUB.data[id]; if (!d || !d.series[series]) return "";
@@ -144,9 +153,11 @@
       ["domestic_gas_price", "Domestic gas (APM)", "Domestic gas price"],
       ["petroleum_consumption", "HSD (Diesel)", "Diesel consumption"],
       ["polymer_trade", "PE imports $/t", "PE import unit value"],
-    ].map(([id, series, label]) => {
+      ["crude_processing", null, "Refinery crude processed"],
+      ["petroleum_production", "HSD (Diesel)", "Diesel production"],
+    ].filter(([id]) => byId[id]).slice(0, 4).map(([id, series, label]) => {
       const ds = byId[id]; if (!ds) return "";
-      const s = series ? latestFor(ds, series) : ds.series[0]; if (!s) return "";
+      const s = id === "crude_processing" ? totalLatest(ds) : series ? latestFor(ds, series) : ds.series[0]; if (!s) return "";
       const unit = s.series.endsWith(UNIT_SUFFIX) ? "$/t" : ds.unit;
       return `<a class="kpi" href="#dataset-${id}">
         <div class="kpi-label">${esc(label)}</div>
@@ -192,7 +203,7 @@
             <div class="chart-box"><canvas id="chart" role="img" aria-label="Indian Basket crude oil price, monthly"></canvas></div>
           </figure>
         </div>
-        <div class="wrap"><div class="kpi-strip">${tiles}</div></div>
+        <div class="wrap"><div class="kpi-strip" style="grid-template-columns:repeat(${(tiles.match(/class="kpi"/g) || []).length || 1}, minmax(0, 1fr))">${tiles}</div></div>
       </section>
       <div class="wrap page">
         <div class="section-head" id="datasets"><div><h2>Datasets</h2>
@@ -249,7 +260,6 @@
         <div class="panel note">
           <h2>How this dataset is updated</h2><p>${esc(ds.how_to_update)}</p>
           <p>Values are kept as published. Recent months are often provisional; when a newer source file arrives, the revised numbers replace them.</p>
-          ${ds.warnings.length ? `<div class="warn"><strong>Quality checks flagged:</strong><br>${ds.warnings.map(esc).join("<br>")}</div>` : ""}
         </div>
       </div>
       <div class="panel">
@@ -311,13 +321,18 @@
       ["polymer_trade", "PE imports $/t", "PE import unit value"],
       ["polymer_trade", "PP imports $/t", "PP import unit value"],
       ["polymer_trade", "PVC imports $/t", "PVC import unit value"],
-    ].filter(([id]) => byId[id]).map(([id, s, name]) => {
+    ].filter(([id, s]) => byId[id] && (!s || HUB.data[id].series[s])).map(([id, s, name]) => {
       const series = s ?? Object.keys(HUB.data[id].series)[0];
       return { id, name, unit: series.endsWith(UNIT_SUFFIX) ? "$/t" : byId[id].unit, values: HUB.data[id].series[series] || {} };
     });
     const common = [...new Set(refs.flatMap(r => Object.keys(r.values)))].sort()
       .filter(m => refs.every(r => r.values[m] != null));
-    if (!common.length) { app.innerHTML = `<div class="panel">Not enough overlapping data for the value-chain view yet.</div>`; return; }
+    if (refs.length < 2 || !common.length) {
+      app.innerHTML = `<section class="hero"><div class="eyebrow">Value chain view</div><h1>From crude to polymer, on one scale</h1>
+        <p class="lede">This view compares crude, natural gas and polymer prices on one indexed scale. It switches on once the
+        gas price and polymer trade datasets are loaded. For now, see <a href="#dataset-crude_oil_prices">crude oil prices</a>.</p></section>`;
+      return;
+    }
     const state = { base: common[0], range: "All" };
 
     app.innerHTML = `

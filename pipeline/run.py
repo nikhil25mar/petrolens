@@ -41,17 +41,22 @@ def summarise(df: pd.DataFrame) -> dict:
 def check(df: pd.DataFrame, cfg: dict) -> list[str]:
     """Simple quality checks so problems are caught before publishing."""
     warnings = []
-    if df["value"].lt(0).any():
+    if df["value"].lt(-0.01).any():          # ignore rounding noise like -0.0002
         warnings.append("negative values found")
     for series, g in df.groupby("series"):
         months = pd.PeriodIndex(sorted(g["month"]), freq="M")
         gaps = (months[1:] - months[:-1]).map(lambda d: d.n) if len(months) > 1 else []
         if any(n > 1 for n in gaps):
             warnings.append(f"'{series}' has missing months")
-        s = g.sort_values("month")["value"]
-        jumps = (s.pct_change().abs() > 0.6).sum()
-        if jumps:
-            warnings.append(f"'{series}' has {jumps} month-on-month jump(s) above 60% - check units")
+        s = g.sort_values("month")["value"].reset_index(drop=True)
+        # Only big series matter here: small ones (LSHS, LDO...) swing a lot naturally.
+        floor = 0.25 * s.abs().median()
+        big = (s.abs() >= floor) & (s.shift().abs() >= floor)
+        jumps = s[big & (s.pct_change().abs() > 0.6)]
+        if len(jumps):
+            months = sorted(g["month"])
+            where = ", ".join(months[i] for i in jumps.index[:3])
+            warnings.append(f"'{series}': {len(jumps)} month-on-month jump(s) above 60% ({where}) - check it is real")
     return warnings
 
 
@@ -68,10 +73,17 @@ def main(argv=None):
         data_root = ROOT / "data"
 
     SITE_DATA.mkdir(parents=True, exist_ok=True)
-    # Never mix sample numbers into a real build: only reuse old files if they were real.
+    # Never mix sample numbers into a real build. A dataset that fails to parse may only
+    # fall back to its previous file if that file came from an earlier REAL build.
     previous = SITE_DATA / "catalog.json"
-    can_reuse = (not args.sample and previous.exists()
-                 and not json.loads(previous.read_text()).get("site", {}).get("is_sample", True))
+    prev = json.loads(previous.read_text()) if previous.exists() else {}
+    real_before = set() if args.sample or prev.get("site", {}).get("is_sample", True) else {
+        d["id"] for d in prev.get("datasets", [])}
+    if not args.sample:   # remove leftovers of sample builds
+        for d in config["datasets"]:
+            f = SITE_DATA / f"{d['id']}.csv"
+            if f.exists() and d["id"] not in real_before:
+                f.unlink()
     catalogue, payload, problems = [], {}, 0
     print(f"Building from: {data_root.relative_to(ROOT)}/\n")
 
@@ -84,7 +96,7 @@ def main(argv=None):
             df.assign(unit=cfg["unit"]).to_csv(csv_path, index=False)
         except ParseError as err:
             problems += 1
-            if can_reuse and csv_path.exists():
+            if cfg["id"] in real_before and csv_path.exists():
                 status = "stale"
                 df = pd.read_csv(csv_path, dtype={"month": str})[["month", "series", "value"]]
                 print(f"  ! {cfg['id']}: {err}\n    keeping the previously published file")

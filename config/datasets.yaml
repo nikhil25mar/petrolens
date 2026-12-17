@@ -36,8 +36,8 @@ datasets:
       Open the source page, click "Download Historical Report" and save the
       Excel file into data/raw/crude_oil_prices/.
     description: >
-      Monthly average price of the Indian Basket of crude oil, the reference
-      price for crude bought by Indian refiners.
+      Monthly average FOB price of the Indian Basket of crude oil since April 2000,
+      the reference price for crude bought by Indian refiners.
 
   - id: domestic_gas_price
     title: Domestic natural gas price
@@ -64,12 +64,19 @@ datasets:
     source: PPAC
     source_url: https://ppac.gov.in/consumption/products-wise
     parser: ppac_fy_table
-    drop_rows: ["Total", "Grand Total", "Total (P)"]
+    drop_rows: ["Total", "Grand Total", "Total (P)", "All Products total"]
+    # Friendlier names; anything not listed keeps its PPAC name.
+    series_map:
+      "^HSD": HSD (Diesel)
+      "^MS": MS (Petrol)
+      "^SKO": SKO (Kerosene)
+      "^Petroleum coke": Petcoke
     how_to_update: >
-      Open the source page, pick each financial year, click "Download Historical
-      Report" and save the files into data/raw/petroleum_consumption/.
+      Click "Download Historical Report" on the source page (all years since
+      1998-99) and save it into data/raw/petroleum_consumption/. For the current
+      financial year, also pick it in the year selector and download that file.
     description: >
-      Monthly consumption of petroleum products in India, by product
+      Monthly consumption of petroleum products in India since 1998, by product
       (diesel, petrol, LPG, naphtha, ATF, petcoke, bitumen and others).
 
   - id: crude_processing
@@ -81,12 +88,27 @@ datasets:
     source_url: https://ppac.gov.in/production/crude-processing
     parser: ppac_fy_table
     drop_rows: ["Total", "Grand Total"]
+    # PPAC lists ~30 refineries; group them by company. Subtotal rows are dropped
+    # (null) so nothing is counted twice. Order matters: first match wins.
+    series_map:
+      "TOTAL": null
+      "^IOCL": Indian Oil (IOCL)
+      "^(BPCL|BORL)": BPCL
+      "^HPCL": HPCL
+      "^HRRL": HRRL (HPCL-Rajasthan)
+      "^CPCL": CPCL
+      "^NRL": Numaligarh (NRL)
+      "^(ONGC|MRPL)": ONGC group (incl. MRPL)
+      "^RIL": Reliance (RIL)
+      "^(ESSAR|NAYARA|NEL)": Nayara Energy (formerly Essar)
+      "^HMEL": HMEL
     how_to_update: >
-      Download the historical report from the source page into
-      data/raw/crude_processing/.
+      Click "Download Historical Report" on the source page and save it into
+      data/raw/crude_processing/. For the current financial year, also download
+      that year's file.
     description: >
-      Crude oil processed by Indian refineries each month, by sector
-      (public, private, joint venture).
+      Crude oil processed by Indian refineries each month since 2010-11, grouped by
+      company. Bina refinery (BORL) is counted with BPCL throughout, as it now is.
 
   - id: petroleum_production
     title: Production of petroleum products
@@ -96,13 +118,27 @@ datasets:
     source: PPAC
     source_url: https://ppac.gov.in/production/petroleum-products
     parser: ppac_fy_table
-    drop_rows: ["Total", "Grand Total"]
+    drop_rows: ["Total", "Grand Total", "of which"]
+    # Fuel grades (MS-III/IV/VI, HSD-III/IV/VI, "Others") are added together so each
+    # product is one continuous series. Refinery/fractionator split rows are dropped.
+    series_map:
+      "^(REFINERIES|FRACTIONATORS)$": null
+      "^HSD": HSD (Diesel)
+      "^MS": MS (Petrol)
+      "^NAPHTHA": Naphtha
+      "^BITUMEN": Bitumen
+      "^FO$": Fuel oil
+      "^LUBES": Lubes
+      "^RPC|PETCOKE": Petcoke
+      "^OTHERS": Others
+      "^SKO": SKO (Kerosene)
     how_to_update: >
-      Download the historical report from the source page into
-      data/raw/petroleum_production/.
+      Click "Download Historical Report" on the source page and save it into
+      data/raw/petroleum_production/. For the current financial year, also
+      download that year's file.
     description: >
-      Monthly output of petroleum products from refineries and fractionators,
-      by product.
+      Monthly output of petroleum products from refineries and fractionators since
+      2010-11, by product. Fuel grades (BS-III, IV, VI) are combined per product.
 
   - id: polymer_trade
     title: Polymer imports and exports (PE, PP, PVC)

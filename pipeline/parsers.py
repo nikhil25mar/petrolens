@@ -18,7 +18,7 @@ STANDARD_COLUMNS = ["month", "series", "value"]
 FY_MONTHS = ["april", "may", "june", "july", "august", "september",
              "october", "november", "december", "january", "february", "march"]
 MONTH_NUM = {m: i for i, m in zip([4, 5, 6, 7, 8, 9, 10, 11, 12, 1, 2, 3], FY_MONTHS)}
-FY_PATTERN = re.compile(r"(20\d{2})\s*[-–/]\s*(\d{2,4})")
+FY_PATTERN = re.compile(r"((?:19|20)\d{2})\s*[-–/]\s*(\d{2,4})")
 
 
 class ParseError(Exception):
@@ -26,9 +26,11 @@ class ParseError(Exception):
 
 
 def _month_key(cell) -> str | None:
-    """Map a header cell like 'April', 'Apr', 'APR-24' to a month name."""
+    """Map a header cell like 'April', 'Apr', 'SEPT' or a date (2025-04-01) to a month name."""
     if cell is None or (isinstance(cell, float) and pd.isna(cell)):
         return None
+    if hasattr(cell, "month") and hasattr(cell, "year"):      # real dates used as headings
+        return next(m for m, n in MONTH_NUM.items() if n == cell.month)
     text = str(cell).strip().lower()
     for m in FY_MONTHS:
         if text.startswith(m[:3]):
@@ -75,6 +77,32 @@ def _find_header_row(grid: pd.DataFrame) -> tuple[int, dict[int, str]] | None:
     return None
 
 
+def clean_label(text) -> str:
+    """Tidy a row label: collapse spaces and line breaks, drop trailing ':' ',' '*'."""
+    return re.sub(r"\s+", " ", str(text)).strip().rstrip(":,*").strip()
+
+
+def apply_series_map(df: pd.DataFrame, cfg: dict) -> tuple[pd.DataFrame, list[str]]:
+    """Rename series using cfg['series_map'] (regex -> name) and add up rows that map
+    to the same name (e.g. 'MS-VI' + 'MS Others' -> 'MS (Petrol)').
+    A name of null drops the row. Returns the new frame and any unmapped labels."""
+    rules = [(re.compile(pat, re.I), name) for pat, name in (cfg.get("series_map") or {}).items()]
+    if not rules:
+        return df, []
+    unmapped, mapping = set(), {}
+    for label in df["series"].unique():
+        for rx, name in rules:
+            if rx.search(label):
+                mapping[label] = name
+                break
+        else:
+            mapping[label] = label
+            unmapped.add(label)
+    df = df.assign(series=df["series"].map(mapping)).dropna(subset=["series"])
+    df = df.groupby(["month", "series"], as_index=False)["value"].sum()
+    return df[STANDARD_COLUMNS], sorted(unmapped)
+
+
 def parse_ppac_fy_table(raw_dir: Path, cfg: dict) -> pd.DataFrame:
     """Parse PPAC 'Historical Report' tables laid out by financial year.
 
@@ -102,17 +130,17 @@ def parse_ppac_fy_table(raw_dir: Path, cfg: dict) -> pd.DataFrame:
             label_col = min(c for c in grid.columns if c not in month_cols) if any(
                 c not in month_cols for c in grid.columns) else grid.columns[0]
 
-            # FY for layout A: look in sheet name, file name, then cells above the header.
-            context = [sheet_name, path.stem] + [
-                str(v) for v in grid.iloc[:hr].values.ravel() if pd.notna(v)]
+            # FY for layout A: look in the sheet name, the cells above the header, then the file name.
+            context = [sheet_name] + [
+                str(v) for v in grid.iloc[:hr].values.ravel() if pd.notna(v)] + [path.stem]
             sheet_fy = next((fy for fy in map(_fy_start, context) if fy), None)
 
             for r in range(hr + 1, len(grid)):
                 label = grid.iat[r, grid.columns.get_loc(label_col)]
                 if label is None or (isinstance(label, float) and pd.isna(label)):
                     continue
-                label = str(label).strip()
-                if not label or label.lower() in drop:
+                label = clean_label(label)
+                if not label or label.lower() in drop or _to_number(label) is not None:
                     continue
                 row_fy = _fy_start(label)
                 if row_fy:                      # layout B
@@ -134,7 +162,10 @@ def parse_ppac_fy_table(raw_dir: Path, cfg: dict) -> pd.DataFrame:
             "Check that the file has a header row with month names (April ... March).")
     df = pd.DataFrame(records, columns=STANDARD_COLUMNS)
     # Later files (newer downloads) win over older ones: PPAC revises provisional numbers.
-    return df.drop_duplicates(["month", "series"], keep="last").reset_index(drop=True)
+    df = df.drop_duplicates(["month", "series"], keep="last").reset_index(drop=True)
+    df, unmapped = apply_series_map(df, cfg)
+    df.attrs["unmapped"] = unmapped
+    return df
 
 
 def parse_manual_csv(path: Path, cfg: dict) -> pd.DataFrame:

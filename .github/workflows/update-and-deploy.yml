@@ -45,14 +45,11 @@ jobs:
 
       - name: Build data
         id: build
-        # Falls back to sample data (with the warning banner) until real files are added.
+        # Real data only. If nothing can be built, the run fails and GitHub emails you,
+        # and the live site keeps its last good version.
         run: |
-          if python -m pipeline.run; then
-            echo "sample=false" >> "$GITHUB_OUTPUT"
-          else
-            python -m pipeline.run --sample
-            echo "sample=true" >> "$GITHUB_OUTPUT"
-          fi
+          python -m pipeline.run
+          echo "sample=false" >> "$GITHUB_OUTPUT"
 
       - name: Save new raw files and built data
         # Sample builds are never saved back, so the repository only ever stores real data.
