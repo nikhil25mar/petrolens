@@ -6,11 +6,11 @@
   <title>India Hydrocarbon Data Hub</title>
   <meta name="claude:search" content="An open data website for India's oil, gas and petrochemical value chain. Visitors browse monthly datasets on crude and gas prices, fuel consumption, refinery output and polymer trade, view interactive line charts and download CSVs. Includes an indexed value-chain chart comparing crude, gas and polymer prices. Similar to a government data portal or energy statistics dashboard.">
   <meta name="description" content="Clean, open data on India's oil, gas and petrochemical value chain.">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/400.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/500.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/600.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5/400.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5/500.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.1.0/400.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.1.0/500.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.1.0/600.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5.1.0/500.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5.1.0/600.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,7 +20,7 @@
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a href="#" class="brand">
-        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 18 18"><rect x="1" y="9" width="4" height="8" rx="1" fill="#1240e0"/><rect x="7" y="5" width="4" height="12" rx="1" fill="#1240e0"/><path d="M15 1c1.6 2.3 2.4 3.9 2.4 5.1A2.4 2.4 0 0 1 15 8.5a2.4 2.4 0 0 1-2.4-2.4C12.6 4.9 13.4 3.3 15 1z" fill="#f47230"/><rect x="13" y="10" width="4" height="7" rx="1" fill="#1240e0"/></svg></span>
         <span id="site-name">India Hydrocarbon Data Hub</span>
       </a>
       <nav class="nav">
@@ -32,14 +32,32 @@
     </div>
   </header>
 
-  <main id="app" class="wrap"></main>
+  <main id="app"></main>
 
   <footer class="footer">
-    <div class="wrap footer-inner">
-      <span id="footer-credit"></span>
-      <span id="footer-licence"></span>
-      <span id="footer-updated"></span>
+    <div class="wrap footer-grid">
+      <div>
+        <a href="#" class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 18 18"><rect x="1" y="9" width="4" height="8" rx="1" fill="#1240e0"/><rect x="7" y="5" width="4" height="12" rx="1" fill="#1240e0"/><path d="M15 1c1.6 2.3 2.4 3.9 2.4 5.1A2.4 2.4 0 0 1 15 8.5a2.4 2.4 0 0 1-2.4-2.4C12.6 4.9 13.4 3.3 15 1z" fill="#f47230"/><rect x="13" y="10" width="4" height="7" rx="1" fill="#1240e0"/></svg></span><span id="footer-name">India Hydrocarbon Data Hub</span></a>
+        <p id="footer-tagline"></p>
+        <p id="footer-licence"></p>
+      </div>
+      <div>
+        <h4>Datasets</h4>
+        <ul id="footer-ds"></ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#value-chain">Value chain</a></li>
+          <li><a href="#sources">Sources</a></li>
+          <li><a href="#about">About &amp; method</a></li>
+          <li><a href="https://github.com/nikhil25mar/india-hydrocarbon-data" target="_blank" rel="noopener">Code on GitHub ↗</a></li>
+        </ul>
+        <h4 style="margin-top:22px">Built by</h4>
+        <ul><li id="footer-author"></li><li><a id="footer-linkedin" target="_blank" rel="noopener" hidden>LinkedIn ↗</a></li></ul>
+      </div>
     </div>
+    <div class="footer-base"><div class="wrap"><span>Official sources: PPAC, MoPNG, DCPC, Ministry of Commerce &amp; Industry</span><span id="footer-updated"></span></div></div>
   </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>

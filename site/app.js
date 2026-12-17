@@ -46,7 +46,8 @@
   }
 
   Chart.defaults.font.family = "'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif";
-  const MONO = "'IBM Plex Mono', ui-monospace, Menlo, monospace";
+  Chart.defaults.font.family = "Inter, system-ui, -apple-system, 'Segoe UI', sans-serif";
+  const MONO = Chart.defaults.font.family;   // numbers use Inter's tabular figures
 
   function drawLines(canvas, labels, lines, unitLabel, stepped = false) {
     if (chart) chart.destroy();
@@ -76,7 +77,7 @@
         },
         scales: {
           x: { grid: { display: false }, border: { color: grid },
-               ticks: { color: ink3, maxTicksLimit: 8, maxRotation: 0, font: { size: 12 } } },
+               ticks: { color: ink3, maxTicksLimit: canvas.clientWidth < 500 ? 4 : 8, maxRotation: 0, font: { size: 12 } } },
           y: { grid: { color: grid }, border: { display: false },
                title: { display: true, text: unitLabel, color: ink3, font: { size: 12 } },
                ticks: { color: ink2, font: { family: MONO, size: 12 }, callback: v => fmt(v, unitLabel) } },
@@ -119,6 +120,24 @@
       <span class="btn">See all sources →</span></a>`;
   }
 
+  /* Tiny SVG sparkline of the last n months of one series */
+  function sparkline(id, series, n = 24) {
+    const d = HUB.data[id]; if (!d || !d.series[series]) return "";
+    const vals = d.months.slice(-n).map(m => d.series[series][m]).filter(v => v != null);
+    if (vals.length < 2) return "";
+    const lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1;
+    const pts = vals.map((v, i) => [(i / (vals.length - 1)) * 100, 28 - ((v - lo) / span) * 24]);
+    const line = pts.map(([x, y], i) => `${i ? "L" : "M"}${x.toFixed(2)},${y.toFixed(2)}`).join("");
+    return `<svg class="spark" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true">
+      <path class="area" d="${line}L100,30L0,30Z"/><path class="line" d="${line}" vector-effect="non-scaling-stroke"/></svg>`;
+  }
+
+  /* The series a dataset card leads with: the largest volume/price line */
+  function leadSeries(ds) {
+    const base = ds.series.filter(s => !s.series.endsWith(UNIT_SUFFIX));
+    return [...(base.length ? base : ds.series)].sort((a, b) => b.value - a.value)[0];
+  }
+
   function home() {
     const tiles = [
       ["crude_oil_prices", null, "Indian Basket crude"],
@@ -132,34 +151,66 @@
       return `<a class="kpi" href="#dataset-${id}">
         <div class="kpi-label">${esc(label)}</div>
         <div class="kpi-value">${fmt(s.value, unit)}<span class="kpi-unit">${esc(unit)}</span></div>
-        <div class="kpi-meta">${monthLabel(s.month)} · ${change(s.mom_pct, "m/m")}</div></a>`;
+        <div class="kpi-meta">${monthLabel(s.month)} · ${change(s.yoy_pct, "y/y")}</div></a>`;
     }).join("");
 
-    const cats = {};
-    HUB.datasets.forEach(d => (cats[d.category] ??= []).push(d));
-    const catalogue = Object.entries(cats).map(([cat, list]) => `
-      <section class="category"><h2 class="category-title">${esc(cat)}</h2><div class="cards">
-      ${list.map(d => `<a class="card" href="#dataset-${d.id}">
-          <h3>${esc(d.title)}</h3><p>${esc(d.description)}</p>
+    // Headline: lead with the finding, as a newspaper would.
+    const crude = byId.crude_oil_prices && byId.crude_oil_prices.series[0];
+    const headline = crude && crude.yoy_pct != null
+      ? `India's crude import price is ${Math.abs(crude.yoy_pct).toFixed(0)}% ${crude.yoy_pct < 0 ? "lower" : "higher"} than a year ago`
+      : esc(HUB.site.tagline);
+
+    const catalogue = `<div class="cards cards-3">${HUB.datasets.map(d => {
+        const lead = leadSeries(d); const unit = lead.series.endsWith(UNIT_SUFFIX) ? "$/t" : d.unit;
+        return `<a class="card" href="#dataset-${d.id}">
+          <div class="card-cat">${esc(d.category)}</div>
+          <div class="card-top"><h3>${esc(d.title)}</h3>
+            <div class="card-latest"><b>${fmt(lead.value, unit)}</b><span>${esc(lead.series.replace(UNIT_SUFFIX, ""))}</span></div></div>
+          ${sparkline(d.id, lead.series)}
+          <p>${esc(d.description)}</p>
           <div class="card-foot">
             <span>${esc(d.unit)}</span><span>${esc(d.frequency)}</span>
             <span>${monthLabel(d.first_month)} – ${monthLabel(d.latest_month)}</span>
             ${d.status === "stale" ? `<span class="chip stale">Update overdue</span>` : ""}
-          </div></a>`).join("")}
-      </div></section>`).join("");
+          </div></a>`; }).join("")}</div>`;
 
     app.innerHTML = `
-      <section class="hero">
-        <div class="eyebrow">Open data · ${HUB.datasets.length} datasets</div>
-        <h1>${esc(HUB.site.tagline)}</h1>
-        <p class="lede">From crude oil and natural gas to refinery output, fuel demand and polymer trade.
-        Cleaned from scattered government reports into consistent monthly tables you can chart and download.</p>
+      <section class="home-hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">Open data on India's oil, gas and petrochemicals</div>
+            <h1>${headline}</h1>
+            <p class="lede">${crude ? `The Indian Basket averaged $${fmt(crude.value, "$/bbl")} a barrel in ${monthLabel(crude.month)}. ` : ""}${HUB.datasets.length} monthly datasets, from crude and gas prices to refinery output,
+            fuel demand and polymer trade. Cleaned from scattered government reports, free to chart and download.</p>
+            <div class="hero-actions">
+              <a class="btn primary" href="#datasets">Browse datasets</a>
+              <a class="btn" href="#value-chain">See the value chain</a>
+            </div>
+          </div>
+          <figure class="hero-chart" style="margin:0">
+            <div class="hero-chart-head"><strong>Indian Basket crude oil</strong><span>$/bbl, monthly average</span></div>
+            <div class="chart-box"><canvas id="chart" role="img" aria-label="Indian Basket crude oil price, monthly"></canvas></div>
+          </figure>
+        </div>
+        <div class="wrap"><div class="kpi-strip">${tiles}</div></div>
       </section>
-      <div class="kpis">${tiles}</div>
-      ${catalogue}
-      ${sourcesTeaser()}
-      ${authorCard()}`;
+      <div class="wrap page">
+        <div class="section-head" id="datasets"><div><h2>Datasets</h2>
+          <p>Every series is monthly, sourced from official publications and downloadable as CSV.</p></div></div>
+        ${catalogue}
+        ${sourcesTeaser()}
+        ${authorCard()}
+      </div>`;
+
+    const cd = HUB.data.crude_oil_prices;
+    if (cd) {
+      const name = Object.keys(cd.series)[0];
+      drawLines(document.getElementById("chart"), cd.months, [{ name, color: css("--brand"),
+        values: cd.months.map(m => cd.series[name][m] ?? null) }], "$/bbl");
+    }
+    if (location.hash === "#datasets") document.getElementById("datasets").scrollIntoView();
   }
+
 
   function datasetPage(id) {
     const ds = byId[id];
@@ -432,31 +483,34 @@
     const page = hash.startsWith("dataset-") ? "dataset" : hash;
     const arg = page === "dataset" ? hash.slice(8) : null;
     document.querySelectorAll("[data-nav]").forEach(a => a.classList.toggle("active",
-      (a.dataset.nav === "home" && (!page || page === "dataset")) || a.dataset.nav === page));
+      (a.dataset.nav === "home" && (!page || page === "dataset" || page === "datasets")) || a.dataset.nav === page));
     if (chart) { chart.destroy(); chart = null; }
     if (cleanup) { cleanup(); cleanup = null; }
+    app.className = (!page || page === "datasets") ? "" : "wrap page";
     if (page === "dataset") datasetPage(arg);
     else if (page === "value-chain") valueChain();
     else if (page === "about") about();
     else if (page === "sources") sourcesPage();
     else home();
-    window.scrollTo(0, 0);
+    if (page !== "datasets") window.scrollTo(0, 0);
   }
 
   document.getElementById("site-name").textContent = HUB.site.name;
   document.title = HUB.site.name;
   document.getElementById("sample-banner").hidden = !HUB.site.is_sample;
   document.getElementById("footer-licence").textContent = HUB.site.licence;
+  document.getElementById("footer-name").textContent = HUB.site.name;
+  document.getElementById("footer-tagline").textContent = HUB.site.tagline + ".";
   const author = HUB.site.author;
   if (author) {
-    const credit = document.getElementById("footer-credit");
-    credit.textContent = `Built by ${author.name}`;
+    document.getElementById("footer-author").textContent = `${author.name} · ${author.role}`;
     if (/^https:\/\/([a-z]+\.)?linkedin\.com\//i.test(author.linkedin || "")) {
-      const a = Object.assign(document.createElement("a"), { href: author.linkedin, target: "_blank", rel: "noopener", textContent: "LinkedIn" });
-      credit.append(" · ", a);
+      const li = document.getElementById("footer-linkedin");
+      li.href = author.linkedin; li.hidden = false;
     }
   }
   document.getElementById("footer-updated").textContent = `Data built ${HUB.site.generated_at}`;
+  document.getElementById("footer-ds").innerHTML = HUB.datasets.map(d => `<li><a href="#dataset-${d.id}">${esc(d.title)}</a></li>`).join("");
   window.addEventListener("hashchange", route);
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", route);
   route();
