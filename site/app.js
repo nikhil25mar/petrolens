@@ -268,7 +268,7 @@
         <div class="wrap readings-note">Latest complete month, change on a year earlier, and the last 24 months. Select a reading to open its dataset.</div>` : ""}
         <div class="wrap hero-grid">
           <div class="hero-copy">
-            <h1>India's oil and gas system, reading by reading</h1>
+            <h1>India's oil<br> and gas data,<br> in one place</h1>
             <p class="lede">${HUB.datasets.length} monthly datasets on crude and gas prices, fuel demand, refinery output and polymer trade,
             cleaned from official sources. Free to chart, compare and download.</p>
             <div class="hero-actions">
