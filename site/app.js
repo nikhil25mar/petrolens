@@ -1,6 +1,6 @@
 /* Petrolens - front end.
    Reads window.HUB (written by the pipeline into data/bundle.js) and renders
-   pages by URL hash: #/  #dataset-<id>  #value-chain  #about            */
+   pages by URL hash: #/  #dataset-<id>  #compare  #guide  #sources  #about */
 (() => {
   const HUB = window.HUB;
   const app = document.getElementById("app");
@@ -267,7 +267,7 @@
             and polymer trade. Cleaned from scattered government reports, free to chart and download.</p>
             <div class="hero-actions">
               <a class="btn primary" href="#datasets">Browse datasets</a>
-              <a class="btn" href="#value-chain">See the value chain</a>
+              <a class="btn" href="#compare">Compare prices and trends</a>
             </div>
           </div>
           <figure class="hero-chart" style="margin:0">
@@ -356,6 +356,31 @@
     const old = btn.innerHTML; btn.textContent = done; setTimeout(() => (btn.innerHTML = old), 1600);
   }
 
+  /* Chart as a PNG with a title, a legend and a source line, for reports and slides. */
+  function exportChartPng(title, source, filename) {
+    const c = document.getElementById("chart"), ch = Chart.getChart(c);
+    const dpr = c.width / c.clientWidth, x0 = 12 * dpr;
+    const meas = document.createElement("canvas").getContext("2d"); meas.font = `${13 * dpr}px Inter, sans-serif`;
+    // legend wraps onto as many rows as it needs
+    const rows = [[]]; let lx = x0;
+    ch.data.datasets.forEach(d => { const w = meas.measureText(d.label).width + 30 * dpr;
+      if (lx + w > c.width - x0 && rows[rows.length - 1].length) { rows.push([]); lx = x0; }
+      rows[rows.length - 1].push([d, lx]); lx += w; });
+    const top = (60 + rows.length * 22) * dpr, bottom = 40 * dpr;
+    const out = document.createElement("canvas"); out.width = c.width; out.height = c.height + top + bottom;
+    const x = out.getContext("2d");
+    x.fillStyle = "#ffffff"; x.fillRect(0, 0, out.width, out.height);
+    x.fillStyle = "#0b0d12"; x.font = `600 ${16 * dpr}px Inter, sans-serif`; x.fillText(title, x0, 26 * dpr);
+    x.font = `${13 * dpr}px Inter, sans-serif`;
+    rows.forEach((r, i) => { const ly = (52 + i * 22) * dpr; r.forEach(([d, px]) => {
+      x.fillStyle = d.borderColor; x.fillRect(px, ly - 10 * dpr, 11 * dpr, 11 * dpr);
+      x.fillStyle = "#4a5063"; x.fillText(d.label, px + 16 * dpr, ly); }); });
+    x.drawImage(c, 0, top);
+    x.fillStyle = "#7c8296"; x.font = `${12 * dpr}px Inter, sans-serif`;
+    x.fillText(`Source: ${source}. Chart: Petrolens (nikhil25mar.github.io/petrolens)`, x0, out.height - 14 * dpr);
+    out.toBlob(b => saveFile(filename, b));
+  }
+
   function saveFile(name, blob) {
     const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: name });
     document.body.appendChild(a); a.click(); a.remove();
@@ -396,6 +421,7 @@
               <button id="dl-png"><strong>Chart image (PNG)</strong><span>For reports and slides</span></button>
               <a href="data/petrolens-data.zip" download><strong>All datasets (zip)</strong><span>Everything on Petrolens</span></a>
             </div></details>
+          <a class="btn" id="compare-link" href="#compare" title="Put these series next to series from other datasets">⇄ Compare</a>
           <button class="btn" id="copy-link" title="Copy a link to exactly this view">🔗 Copy link</button>
           <button class="btn" id="copy-cite">❝ Cite</button>
         </div>
@@ -451,6 +477,8 @@
       if (state.view === "yoy") parts.push("v=yoy");
       if (sIdx !== g.series.slice(0, 6).map((_, i) => i).join(".")) parts.push(`s=${sIdx}`);
       history.replaceState(null, "", "#" + parts.join("&"));
+      const cl = document.getElementById("compare-link");
+      if (cl) cl.href = "#compare&s=" + [...state.visible[state.measure]].slice(0, 3).map(x => encodeURIComponent(`${id}:${x}`)).join(",");
     };
 
     const render = () => {
@@ -505,29 +533,6 @@
         new Blob(["\ufeff" + meta.join("\n") + "\n" + [head, ...rows].map(r => r.map(q).join(",")).join("\n")], { type: "text/csv" }));
     };
 
-    const chartPng = () => {
-      const c = document.getElementById("chart"), ch = Chart.getChart(c);
-      const dpr = c.width / c.clientWidth, top = 76 * dpr, bottom = 40 * dpr;
-      const out = document.createElement("canvas");
-      out.width = c.width; out.height = c.height + top + bottom;
-      const x = out.getContext("2d");
-      x.fillStyle = "#ffffff"; x.fillRect(0, 0, out.width, out.height);
-      x.fillStyle = "#0b0d12"; x.font = `600 ${16 * dpr}px Inter, sans-serif`;
-      x.fillText(`${ds.title} - ${current().shownUnit}${state.freq === "FY" ? " (financial years)" : ""}`, 12 * dpr, 26 * dpr);
-      // legend: one swatch + name per visible series
-      let lx = 12 * dpr; const ly = 52 * dpr; x.font = `${13 * dpr}px Inter, sans-serif`;
-      ch.data.datasets.forEach(d => {
-        const w = x.measureText(d.label).width + 30 * dpr;
-        if (lx + w > out.width - 12 * dpr) return;
-        x.fillStyle = d.borderColor; x.fillRect(lx, ly - 10 * dpr, 11 * dpr, 11 * dpr);
-        x.fillStyle = "#4a5063"; x.fillText(d.label, lx + 16 * dpr, ly); lx += w;
-      });
-      x.drawImage(c, 0, top);
-      x.fillStyle = "#7c8296"; x.font = `${12 * dpr}px Inter, sans-serif`;
-      x.fillText(`Source: ${ds.source}. Chart: Petrolens (nikhil25mar.github.io/petrolens)`, 12 * dpr, out.height - 14 * dpr);
-      out.toBlob(b => saveFile(`${ds.id}.png`, b));
-    };
-
     const onClick = e => {
       const b = e.target.closest("button"); if (!b) return;
       const menu = app.querySelector("details.menu");
@@ -543,7 +548,7 @@
         v.has(b.dataset.series) ? v.size > 1 && v.delete(b.dataset.series) : v.add(b.dataset.series); render(); }
       else if (b.id === "dl-wide") { wideCsv(); menu.open = false; }
       else if (b.id === "dl-long") { downloadCsv(ds); menu.open = false; }
-      else if (b.id === "dl-png") { chartPng(); menu.open = false; }
+      else if (b.id === "dl-png") { exportChartPng(`${ds.title} - ${current().shownUnit}${state.freq === "FY" ? " (financial years)" : ""}`, ds.source, `${ds.id}.png`); menu.open = false; }
       else if (b.id === "copy-link") copyText(location.href, b, "Link copied ✓");
       else if (b.id === "copy-cite") copyText(citation(ds), b, "Citation copied ✓");
       else if (b.id === "toggle-table") { const t = document.getElementById("table");
@@ -556,70 +561,262 @@
     render();
   }
 
-  function valueChain() {
-    const refs = [
-      ["crude_oil_prices", null, "Indian Basket crude"],
-      ["domestic_gas_price", "Domestic gas (APM)", "Domestic gas (APM)"],
-      ["global_gas_benchmarks", "Japan LNG import price", "Asian LNG (Japan)"],
-      ["polymer_trade", "PE imports $/t", "PE import unit value"],
-      ["polymer_trade", "PP imports $/t", "PP import unit value"],
-      ["polymer_trade", "PVC imports $/t", "PVC import unit value"],
-    ].filter(([id, s]) => byId[id] && (!s || HUB.data[id].series[s])).map(([id, s, name]) => {
-      const series = s ?? Object.keys(HUB.data[id].series)[0];
-      return { id, name, unit: series.endsWith(UNIT_SUFFIX) ? "$/t" : byId[id].unit, values: HUB.data[id].series[series] || {} };
-    });
-    const common = [...new Set(refs.flatMap(r => Object.keys(r.values)))].sort()
-      .filter(m => refs.every(r => r.values[m] != null));
-    if (refs.length < 2 || !common.length) {
-      app.innerHTML = `<section class="hero"><div class="eyebrow">Value chain view</div><h1>From crude to polymer, on one scale</h1>
-        <p class="lede">This view compares crude, natural gas and polymer prices on one indexed scale. It switches on once the
-        gas price and polymer trade datasets are loaded. For now, see <a href="#dataset-crude_oil_prices">crude oil prices</a>.</p></section>`;
-      return;
-    }
-    const state = { base: common[0], range: "All" };
+  /* ---------- Compare: any series from any dataset on one chart ---------- */
+  const unitOf = (id, s) => s.endsWith(UNIT_SUFFIX) ? "$/t" : byId[id].unit;
+  const unitFamily = u => u.replace(/\s*\(.*\)\s*$/, "");        // "$/MMBtu (GCV)" and "$/MMBtu" compare as one unit
+  const seriesLabel = s => s.replace(UNIT_SUFFIX, " (unit value)");
+  const MAX_COMPARE = 6;
+
+  const PRESETS = [
+    { key: "crude", name: "India's crude vs world benchmarks", mode: "level",
+      items: [["crude_oil_prices", "Indian Basket"], ["global_crude_benchmarks", "Brent"], ["global_crude_benchmarks", "Dubai"]] },
+    { key: "gas", name: "India's gas price vs world gas", mode: "level",
+      items: [["domestic_gas_price", "Domestic gas price (formula)"], ["domestic_gas_price", "Domestic gas (APM)"],
+              ["global_gas_benchmarks", "Japan LNG import price"], ["global_gas_benchmarks", "US (Henry Hub)"], ["global_gas_benchmarks", "Europe (TTF)"]] },
+    { key: "chain", name: "Crude to plastics (value chain)", mode: "index",
+      items: [["crude_oil_prices", "Indian Basket"], ["global_gas_benchmarks", "Japan LNG import price"],
+              ["polymer_trade", "PE imports $/t"], ["polymer_trade", "PP imports $/t"], ["polymer_trade", "PVC imports $/t"]] },
+    { key: "diesel", name: "Diesel: made vs used", mode: "level", freq: "FY",
+      items: [["petroleum_production", "HSD (Diesel)"], ["petroleum_consumption", "HSD (Diesel)"]] },
+    { key: "demand", name: "Oil price vs fuel demand growth", mode: "yoy",
+      items: [["global_crude_benchmarks", "Brent"], ["petroleum_consumption", "HSD (Diesel)"], ["petroleum_consumption", "MS (Petrol)"]] },
+  ];
+  const presetItems = p => p.items.filter(([id, s]) => byId[id] && HUB.data[id].series[s]);
+
+  function comparePage(arg) {
+    const q = new URLSearchParams((arg || "").replace(/^&/, ""));
+    const state = { items: [], mode: null, freq: q.get("f") === "FY" ? "FY" : "M", range: q.get("r") || "overlap", base: q.get("b") };
+    const add = (id, s) => {
+      if (!byId[id] || !HUB.data[id].series[s] || state.items.length >= MAX_COMPARE) return false;
+      if (state.items.some(it => it.id === id && it.s === s)) return false;
+      const used = new Set(state.items.map(it => it.slot));
+      let slot = 0; while (used.has(slot)) slot++;            // a colour stays with its series while others come and go
+      state.items.push({ id, s, slot }); return true;
+    };
+    const fromUrl = (q.get("s") || "").split(",").filter(Boolean).map(decodeURIComponent).map(k => k.split(":"));
+    const preset = PRESETS.find(p => p.key === q.get("p"));
+    (fromUrl.length ? fromUrl : preset ? presetItems(preset) : presetItems(PRESETS[0])).forEach(([id, ...rest]) => add(id, rest.join(":")));
+    if (preset && !fromUrl.length) { state.mode = preset.mode; if (preset.freq && !q.get("f")) state.freq = preset.freq; }
+    if (["level", "index", "yoy"].includes(q.get("v"))) state.mode = q.get("v");
+
+    const sameUnit = () => new Set(state.items.map(it => unitFamily(unitOf(it.id, it.s)))).size <= 1;
+    const fixMode = () => { if (!state.mode || (state.mode === "level" && !sameUnit())) state.mode = sameUnit() ? "level" : "index"; };
+    fixMode();
+
+    const seg = (name, opts, cur) => `<div class="seg" role="group" aria-label="${name}">${opts.map(([v, l, dis]) =>
+      `<button data-${name}="${v}" aria-pressed="${v === cur}"${dis ? ` disabled title="${esc(dis)}"` : ""}>${l}</button>`).join("")}</div>`;
+    const options = HUB.datasets.map(d => `<optgroup label="${esc(d.title)}">${Object.keys(HUB.data[d.id].series)
+      .sort((a, b) => a.localeCompare(b)).map(s => `<option value="${esc(d.id + ":" + s)}">${esc(seriesLabel(s))}</option>`).join("")}</optgroup>`).join("");
 
     app.innerHTML = `
-      <section class="hero">
-        <div class="eyebrow">Value chain view</div>
-        <h1>From crude to polymer, on one scale</h1>
-        <p class="lede">Feedstock and product prices indexed to 100 in a base month you choose, so you can see
-        how far, and how fast, movements in crude and gas pass through to polymer prices.</p>
+      <section class="hero compact">
+        <div class="eyebrow">Compare</div>
+        <h1>Put any two numbers side by side</h1>
+        <p class="lede">Pick up to ${MAX_COMPARE} series from any dataset: India's crude basket against Brent, domestic gas against
+        imported LNG, diesel made against diesel used. Different units? Index them to 100 or compare growth rates.</p>
       </section>
+      <div class="presets" id="presets"><span class="presets-label">Start from</span>${PRESETS.filter(p => presetItems(p).length >= 2)
+        .map(p => `<button class="btn small" data-preset="${p.key}">${esc(p.name)}</button>`).join("")}</div>
       <div class="panel">
-        <div class="controls">
-          <label class="note">Base month (= 100)&nbsp;
-            <select id="base" class="btn" style="padding:6px 10px">${common.map(m =>
-              `<option value="${m}">${monthLabel(m)}</option>`).join("")}</select></label>
-          <div id="range">${rangeButtons(state.range)}</div>
+        <div class="compare-pick">
+          <div class="picked" id="picked"></div>
+          <label class="add-series"><span class="sr-only">Add a series</span>
+            <select class="btn" id="add">${""}</select></label>
         </div>
-        <div class="legend">${refs.map((r, i) => `<span class="chip"><span class="swatch" style="background:${colorAt(i)};border-color:${colorAt(i)}"></span>${esc(r.name)}</span>`).join("")}</div>
-        <div class="chart-box"><canvas id="chart" role="img" aria-label="Indexed value chain prices"></canvas></div>
+        <div class="controls">
+          <div class="control-row">
+            <div id="mode"></div>
+            <div id="freq"></div>
+            <label class="note base-pick" id="base-wrap">Base (= 100)&nbsp;<select id="base" class="btn"></select></label>
+          </div>
+          <div id="range"></div>
+        </div>
+        <p class="view-note" id="view-note"></p>
+        <div class="chart-box"><canvas id="chart" role="img" aria-label="Comparison chart"></canvas></div>
+        <div class="compare-actions">
+          <button class="btn" id="dl-csv">↓ CSV of this comparison</button>
+          <button class="btn" id="dl-png">↓ Chart image</button>
+          <button class="btn" id="copy-link">🔗 Copy link</button>
+        </div>
       </div>
       <div class="two-col">
-        <div class="panel"><h2>Change since base month</h2><div id="since"></div></div>
-        <div class="panel note"><h2>Reading this chart</h2>
-          <p>Each line is divided by its own value in the base month and multiplied by 100. A line at 120 is 20% above its base-month level.</p>
-          <p>Polymer lines use the average import value per tonne (customs value ÷ quantity). It's a good proxy for landed price but not a quoted market price.</p>
-          <p>Only months where every series has data are shown.</p></div>
-      </div>`;
+        <div class="panel"><h2>Over the period shown</h2><div id="summary"></div></div>
+        <div class="panel note" id="reading"></div>
+      </div>
+      <div class="panel" id="corr-panel"></div>`;
+
+    const addSel = document.getElementById("add");
+    const fillAdd = () => {
+      const full = state.items.length >= MAX_COMPARE;
+      addSel.innerHTML = `<option value="">${full ? `Maximum ${MAX_COMPARE} series. Remove one to add another` : "+ Add a series…"}</option>${full ? "" : options}`;
+      addSel.disabled = full;
+      state.items.forEach(it => { const o = addSel.querySelector(`option[value="${CSS.escape(it.id + ":" + it.s)}"]`); if (o) o.disabled = true; });
+    };
+
+    /* Each series on its own frequency/view, then lined up on shared keys (months or financial years). */
+    const build = () => {
+      const view = state.mode === "yoy" ? "yoy" : "level";
+      const per = state.items.map(it => {
+        const ds = byId[it.id], unit = unitOf(it.id, it.s), v = buildView(ds, [it.s], state.freq, view, unit);
+        const vals = v.get(it.s), map = new Map(v.keys.map((k, i) => [k, vals[i]]));
+        return { ...it, ds, unit, map };
+      });
+      const keys = [...new Set(per.flatMap(p => [...p.map.keys()]))].sort((a, b) => a < b ? -1 : a > b ? 1 : 0);
+      const has = (p, k) => p.map.get(k) != null;
+      const common = keys.filter(k => per.every(p => has(p, k)));
+      return { per, keys, common, has };
+    };
+
+    const sliceFrom = (keys, common) => {
+      if (state.range === "overlap") { const i = keys.indexOf(common[0]); return i < 0 ? 0 : i; }
+      if (state.range === "All") return 0;
+      return sliceKeys(keys.length, state.range, state.freq);
+    };
+    const keyLabel = k => state.freq === "FY" ? fyLabel(+k) : monthLabel(k);
+
+    const current = () => {
+      const { per, keys, common } = build();
+      const from = sliceFrom(keys, common), shown = keys.slice(from);
+      const shownCommon = shown.filter(k => common.includes(k));
+      if (state.mode === "index" && (!state.base || !shownCommon.includes(state.freq === "FY" ? +state.base : state.base)))
+        state.base = shownCommon.length ? String(shownCommon[0]) : null;
+      const baseKey = state.base == null ? null : (state.freq === "FY" ? +state.base : state.base);
+      const unitLabel = state.mode === "yoy" ? "% change y/y" : state.mode === "index" ? "Index (base = 100)"
+        : per.length ? unitFamily(per[0].unit) : "";
+      const dup = s => per.filter(x => x.s === s).length > 1;
+      const lines = per.map(p => {
+        const b = baseKey != null ? p.map.get(baseKey) : null;
+        const short = seriesLabel(p.s) + (dup(p.s) ? ` (${p.ds.title.replace(/ of petroleum products$/i, "")})` : "");
+        return { name: `${short} · ${p.ds.title}`, short, color: colorAt(p.slot), p,
+          values: shown.map(k => { const v = p.map.get(k); if (v == null) return null;
+            return state.mode === "index" ? (b ? +(v / b * 100).toFixed(1) : null) : v; }) };
+      });
+      return { per, shown, shownCommon, lines, unitLabel, baseKey, common };
+    };
+
+    const corrOf = (a, b) => {
+      const pairs = a.map((x, i) => [x, b[i]]).filter(([x, y]) => x != null && y != null);
+      if (pairs.length < 12) return null;
+      const n = pairs.length, mx = pairs.reduce((t, [x]) => t + x, 0) / n, my = pairs.reduce((t, [, y]) => t + y, 0) / n;
+      let sxy = 0, sxx = 0, syy = 0;
+      for (const [x, y] of pairs) { sxy += (x - mx) * (y - my); sxx += (x - mx) ** 2; syy += (y - my) ** 2; }
+      return sxx && syy ? { r: sxy / Math.sqrt(sxx * syy), n } : null;
+    };
+
+    const syncUrl = () => {
+      const parts = ["compare", "s=" + state.items.map(it => encodeURIComponent(`${it.id}:${it.s}`)).join(",")];
+      parts.push("v=" + state.mode);
+      if (state.freq === "FY") parts.push("f=FY");
+      if (state.range !== "overlap") parts.push("r=" + state.range);
+      if (state.mode === "index" && state.base) parts.push("b=" + state.base);
+      history.replaceState(null, "", "#" + parts.join("&"));
+    };
 
     const render = () => {
-      const months = sliceRange(common.filter(m => m >= state.base), state.range);
-      const lines = refs.map((r, i) => ({ name: r.name, color: colorAt(i),
-        values: months.map(m => +(r.values[m] / r.values[state.base] * 100).toFixed(1)) }));
-      drawLines(document.getElementById("chart"), months, lines, "Index (base = 100)");
-      const last = common[common.length - 1];
-      document.getElementById("since").innerHTML = `<table class="data"><thead><tr><th>Series</th>
-        <th class="r">${monthLabel(state.base)}</th><th class="r">${monthLabel(last)}</th><th class="r">Change</th></tr></thead><tbody>
-        ${refs.map(r => { const a = r.values[state.base], b = r.values[last], p = (b / a - 1) * 100;
-          return `<tr><td>${esc(r.name)}</td><td class="r num">${fmt(a, r.unit)}</td><td class="r num">${fmt(b, r.unit)}</td>
-          <td class="r">${change(+p.toFixed(1), "")}</td></tr>`; }).join("")}</tbody></table>`;
+      fixMode(); fillAdd();
+      const su = sameUnit();
+      document.getElementById("picked").innerHTML = state.items.length ? state.items.map(it => {
+        const c = colorAt(it.slot);
+        return `<span class="pick-chip"><span class="swatch" style="background:${c};border-color:${c}"></span>
+          <span><strong>${esc(seriesLabel(it.s))}</strong><small>${esc(byId[it.id].title)} · ${esc(unitOf(it.id, it.s))}</small></span>
+          <button data-remove="${esc(it.id + ":" + it.s)}" aria-label="Remove ${esc(seriesLabel(it.s))}" title="Remove">×</button></span>`;
+      }).join("") : `<p class="note" style="margin:0">Add at least two series to compare.</p>`;
+      document.getElementById("mode").innerHTML = seg("mode", [
+        ["level", "Values", su ? "" : "These series are in different units, so their raw values can't share one axis"],
+        ["index", "Indexed (= 100)"], ["yoy", "% change y/y"]], state.mode);
+      document.getElementById("freq").innerHTML = seg("freq", [["M", "Monthly"], ["FY", "Financial year"]], state.freq);
+      document.getElementById("range").innerHTML = seg("range", [["overlap", "Overlap"], ["1Y", "1 yr"], ["2Y", "2 yr"], ["5Y", "5 yr"], ["10Y", "10 yr"], ["All", "All"]]
+        .filter(([r]) => !(state.freq === "FY" && (r === "1Y" || r === "2Y"))), state.range);
+
+      const { per, shown, shownCommon, lines, unitLabel, baseKey } = current();
+      const baseWrap = document.getElementById("base-wrap"), baseSel = document.getElementById("base");
+      baseWrap.hidden = state.mode !== "index";
+      baseSel.innerHTML = shownCommon.map(k => `<option value="${k}"${baseKey === k ? " selected" : ""}>${keyLabel(k)}</option>`).join("");
+
+      const notes = [];
+      if (state.mode === "index") notes.push(baseKey != null ? `Each line is its own value divided by its value in ${keyLabel(baseKey)}, times 100. A line at 120 is 20% above where it was then.` : "These series have no period in common, so they can't be indexed to the same base.");
+      if (state.mode === "yoy") notes.push(`Each point is the % change from the same ${state.freq === "FY" ? "financial year" : "month"} a year earlier. This works across any units.`);
+      if (state.freq === "FY") notes.push("Financial years run April to March. Prices are averaged over the year, volumes are added up. Only complete years are shown.");
+      if (state.range === "overlap" && per.length > 1) notes.push("Showing the period where every series has data.");
+      document.getElementById("view-note").textContent = notes.filter(Boolean).join(" ");
+
+      drawLines(document.getElementById("chart"), shown.map(k => state.freq === "FY" ? fyLabel(+k) : k), lines, unitLabel,
+        false, "line", state.mode === "yoy");
+
+      // summary: first and last value of each series inside the period shown
+      document.getElementById("summary").innerHTML = per.length ? `<div class="table-scroll"><table class="data"><thead><tr>
+        <th>Series</th><th class="r">From</th><th class="r">To</th><th class="r">Change</th></tr></thead><tbody>
+        ${per.map((p, pi) => {
+          const nm = lines[pi].short;
+          const ks = shown.filter(k => p.map.get(k) != null); if (!ks.length) return `<tr><td>${esc(nm)}</td><td colspan="3" class="r note">No data in this period</td></tr>`;
+          const a = p.map.get(ks[0]), b = p.map.get(ks[ks.length - 1]);
+          const u = state.mode === "yoy" ? "%" : p.unit;
+          const ch = state.mode === "yoy" ? `${fmt(b - a, "x")} pts` : (a ? change(+((b / a - 1) * 100).toFixed(1), "") : "–");
+          return `<tr><td><span class="swatch" style="background:${colorAt(p.slot)};border-color:${colorAt(p.slot)}"></span> ${esc(nm)}
+            <div class="kpi-meta hide-sm">${esc(p.ds.title)}</div></td>
+            <td class="r num">${fmt(a, u)}<div class="kpi-meta">${keyLabel(ks[0])}</div></td>
+            <td class="r num">${fmt(b, u)}<div class="kpi-meta">${state.freq === "M" ? asOf(p.ds, ks[ks.length - 1]) : keyLabel(ks[ks.length - 1])}</div></td>
+            <td class="r">${ch}</td></tr>`; }).join("")}</tbody></table></div>
+        <p class="kpi-meta" style="margin:10px 0 0">${state.mode === "yoy" ? "Values are % change y/y; change is in percentage points." : "Values in each series' own unit."}</p>` : "";
+
+      const srcs = [...new Map(per.map(p => [p.ds.source, p.ds.source_url])).entries()];
+      document.getElementById("reading").innerHTML = `<h2>Reading this comparison</h2>
+        <p>${state.mode === "level" ? "All series share one unit, so the lines can be compared directly." :
+             state.mode === "index" ? "Indexing shows how far each series has moved, not how big it is. Use it to see whether one price follows another, and how quickly." :
+             "Growth rates remove the effect of different sizes and units. Lines that rise and fall together point to a common driver."}</p>
+        <p>Moving together is not proof that one causes the other.</p>
+        <h2 style="margin-top:18px">Sources</h2>${srcs.map(([s, u]) => `<p><a href="${esc(u)}" target="_blank" rel="noopener">${esc(s)}</a></p>`).join("")}`;
+
+      // correlation of the plotted values (monthly only, 2+ series, 12+ shared points)
+      const cp = document.getElementById("corr-panel");
+      const pairs = [];
+      if (state.freq === "M") for (let i = 0; i < lines.length; i++) for (let j = i + 1; j < lines.length; j++) {
+        const c = corrOf(lines[i].values, lines[j].values); if (c) pairs.push([lines[i], lines[j], c]); }
+      cp.hidden = !pairs.length;
+      const word = r => { const a = Math.abs(r); return (a >= 0.8 ? "Strong" : a >= 0.5 ? "Moderate" : a >= 0.3 ? "Weak" : "Little or no") + (a >= 0.3 ? (r > 0 ? ", same direction" : ", opposite directions") : " link"); };
+      cp.innerHTML = pairs.length ? `<h2>How closely do they move together?</h2>
+        <p class="note" style="margin-top:0">Correlation of the ${state.mode === "yoy" ? "% changes" : state.mode === "index" ? "indexed values" : "values"} shown above, month by month.
+        +1 means they move in step, 0 means no relationship, −1 means they move in opposite directions.${state.mode !== "yoy" ? " Series that both trend upward over time look correlated even when they aren't linked, so <b>% change y/y</b> is the stricter test." : ""}</p>
+        <div class="table-scroll"><table class="data"><thead><tr><th>Pair</th><th class="r">Correlation</th></tr></thead><tbody>
+        ${pairs.map(([a, b, c]) => `<tr><td>${esc(a.short)} <span class="note">vs</span> ${esc(b.short)}<div class="kpi-meta">${word(c.r)} · ${c.n} months</div></td><td class="r num corr">${c.r > 0 ? "+" : ""}${c.r.toFixed(2)}</td></tr>`).join("")}
+        </tbody></table></div>` : "";
+      syncUrl();
     };
-    document.getElementById("base").addEventListener("change", e => { state.base = e.target.value; render(); });
-    document.getElementById("range").addEventListener("click", e => {
-      const b = e.target.closest("[data-range]"); if (!b) return;
-      state.range = b.dataset.range; document.getElementById("range").innerHTML = rangeButtons(state.range); render();
-    });
+
+    const csv = () => {
+      const { shown, lines, unitLabel } = current();
+      const head = [state.freq === "FY" ? "financial_year" : "month", ...lines.map(l => `${l.short} [${l.p.ds.title}]${state.mode === "level" ? ` (${l.p.unit})` : ""}`)];
+      const rows = shown.map((k, i) => [state.freq === "FY" ? fyLabel(+k) : k, ...lines.map(l => l.values[i] ?? "")]);
+      const qq = x => /[",]/.test(String(x)) ? `"${String(x).replace(/"/g, '""')}"` : x;
+      const meta = [`# Petrolens comparison - ${unitLabel}${state.mode === "index" && state.base ? ` (base ${keyLabel(state.freq === "FY" ? +state.base : state.base)} = 100)` : ""}`,
+        ...[...new Set(lines.map(l => `# Source: ${l.p.ds.source} - ${l.p.ds.source_url}`))], `# ${location.href}`];
+      saveFile(`petrolens_comparison_${state.mode}.csv`, new Blob(["\ufeff" + meta.join("\n") + "\n" + [head, ...rows].map(r => r.map(qq).join(",")).join("\n")], { type: "text/csv" }));
+    };
+
+    const onClick = e => {
+      const b = e.target.closest("button"); if (!b || b.disabled) return;
+      if (b.dataset.preset) {
+        const p = PRESETS.find(x => x.key === b.dataset.preset);
+        state.items = []; presetItems(p).forEach(([id, s]) => add(id, s));
+        state.mode = p.mode; state.freq = p.freq || "M"; state.range = "overlap"; state.base = null; render();
+        document.getElementById("picked").scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+      else if (b.dataset.remove) { state.items = state.items.filter(it => `${it.id}:${it.s}` !== b.dataset.remove); render(); }
+      else if (b.dataset.mode) { state.mode = b.dataset.mode; render(); }
+      else if (b.dataset.freq) { state.freq = b.dataset.freq; state.base = null;
+        if (state.freq === "FY" && ["1Y", "2Y"].includes(state.range)) state.range = "10Y"; render(); }
+      else if (b.dataset.range) { state.range = b.dataset.range; render(); }
+      else if (b.id === "dl-csv") csv();
+      else if (b.id === "dl-png") exportChartPng(`Comparison - ${current().unitLabel}`,
+        [...new Set(state.items.map(it => byId[it.id].source))].join("; "), "petrolens_comparison.png");
+      else if (b.id === "copy-link") copyText(location.href, b, "Link copied ✓");
+    };
+    const onChange = e => {
+      if (e.target.id === "add" && e.target.value) { const [id, ...rest] = e.target.value.split(":"); add(id, rest.join(":")); render(); }
+      else if (e.target.id === "base") { state.base = e.target.value; render(); }
+    };
+    app.addEventListener("click", onClick); app.addEventListener("change", onChange);
+    cleanup = () => { app.removeEventListener("click", onClick); app.removeEventListener("change", onChange); };
     render();
   }
 
@@ -824,22 +1021,23 @@
 
   /* ---------- router ---------- */
   function route() {
-    // Routes: #  #dataset-<id>  #value-chain  #about  (plain hashes work everywhere)
-    const hash = location.hash.replace(/^#\/?/, "");
-    const page = hash.startsWith("dataset-") ? "dataset" : hash;
-    const arg = page === "dataset" ? hash.slice(8) : null;
+    // Routes: #  #dataset-<id>  #compare&s=..  #guide  #sources  #about  (plain hashes work everywhere)
+    let hash = location.hash.replace(/^#\/?/, "");
+    if (hash === "value-chain") { history.replaceState(null, "", "#compare&p=chain"); hash = "compare&p=chain"; }  // old links keep working
+    const page = hash.startsWith("dataset-") ? "dataset" : hash.startsWith("compare") ? "compare" : hash;
+    const arg = page === "dataset" ? hash.slice(8) : page === "compare" ? hash.slice(7) : null;
     document.querySelectorAll("[data-nav]").forEach(a => a.classList.toggle("active",
       (a.dataset.nav === "home" && (!page || page === "dataset" || page === "datasets")) || a.dataset.nav === page));
     if (chart) { chart.destroy(); chart = null; }
     if (cleanup) { cleanup(); cleanup = null; }
     app.className = (!page || page === "datasets") ? "" : "wrap page";
     if (page === "dataset") datasetPage(arg);
-    else if (page === "value-chain") valueChain();
+    else if (page === "compare") comparePage(arg);
     else if (page === "about") about();
     else if (page === "sources") sourcesPage();
     else if (page === "guide") guidePage();
     else home();
-    const titles = { "value-chain": "Value chain", sources: "Sources", about: "About & method", guide: "Guide & glossary" };
+    const titles = { compare: "Compare", sources: "Sources", about: "About & method", guide: "Guide & glossary" };
     const dsId = page === "dataset" ? (arg || "").split("&")[0] : null;
     const dsTitle = dsId && byId[dsId] ? byId[dsId].title : null;
     document.title = (dsTitle || titles[page]) ? `${dsTitle || titles[page]} · ${HUB.site.name}` : HUB.site.name;
