@@ -60,6 +60,18 @@ def check(df: pd.DataFrame, cfg: dict) -> list[str]:
     return warnings
 
 
+def stamp_assets() -> None:
+    """Add ?v=<content hash> to the page's script, style and data links, so browsers
+    fetch the new files after every update instead of a cached old copy."""
+    import hashlib, re
+    index = ROOT / "site" / "index.html"
+    html = index.read_text(encoding="utf-8")
+    for name in ["style.css", "app.js", "data/bundle.js"]:
+        digest = hashlib.sha1((ROOT / "site" / name).read_bytes()).hexdigest()[:10]
+        html = re.sub(rf'(["\']){re.escape(name)}(\?v=[0-9a-f]*)?(["\'])', rf"\g<1>{name}?v={digest}\g<3>", html)
+    index.write_text(html, encoding="utf-8")
+
+
 def write_downloads(catalogue: list, site: dict, data_root: Path) -> None:
     """Write DATA_DICTIONARY.md and a zip with every dataset, for one-click download."""
     import zipfile
@@ -172,6 +184,7 @@ def main(argv=None):
     (SITE_DATA / "bundle.js").write_text(
         "window.HUB = " + json.dumps({"site": site, "datasets": catalogue, "data": payload}) + ";\n")
     write_downloads(catalogue, site, data_root)
+    stamp_assets()
     print(f"\nWrote {len(catalogue)} datasets to site/data/"
           + (f"  ({problems} problem(s) - see above)" if problems else ""))
     return 0
