@@ -11,12 +11,12 @@ site:
     name: Nikhil Ranjan
     role: Research analyst, energy sector
     bio: >
-      Finding reliable numbers on India's oil and gas sector shouldn't take hours. In more than
-      three years as an energy research analyst, I've spent a lot of that time digging through PPAC
-      tables, ministry PDFs and trade portals just to get one clean series. Petrolens is my attempt
-      to make that easier: the data I kept looking for, in one place, checked against its source.
-      If you can't find the energy data you need, or something here doesn't look right, message me.
-      I'm happy to help you track it down.
+      I graduated from UPES in 2022 and have spent more than three years as an energy research
+      analyst, working on energy research for companies in Nigeria and the US. Much of that time
+      went into digging through PPAC tables, ministry PDFs and trade portals just to get one clean
+      series. Petrolens is my attempt to make that easier: the data I kept looking for, in one place,
+      checked against its source. If you can't find the energy data you need, or something here
+      doesn't look right, message me. I'm happy to help you track it down.
     linkedin: "https://www.linkedin.com/in/nikhil-ranjan-09a2aa1a3"
     # Link for the "Send feedback" button (e.g. a Google Form). Leave empty to use LinkedIn messaging.
     feedback_url: ""
