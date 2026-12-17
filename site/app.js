@@ -48,8 +48,7 @@
   }
 
   Chart.defaults.font.family = "'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif";
-  Chart.defaults.font.family = "Inter, system-ui, -apple-system, 'Segoe UI', sans-serif";
-  const MONO = Chart.defaults.font.family;   // numbers use Inter's tabular figures
+  const MONO = Chart.defaults.font.family;   // Plex has tabular figures for numbers
 
   function drawLines(canvas, labels, lines, unitLabel, stepped = false, type = "line", zeroLine = false) {
     if (chart) chart.destroy();
@@ -84,7 +83,7 @@
           y: { grid: { color: ctx => (zeroLine && ctx.tick && ctx.tick.value === 0 && /%/.test(unitLabel)) ? ink3 : grid,
                        lineWidth: ctx => (zeroLine && ctx.tick && ctx.tick.value === 0 && /%/.test(unitLabel)) ? 1.5 : 1 }, border: { display: false },
                title: { display: true, text: unitLabel, color: ink3, font: { size: 12 } },
-               ticks: { color: ink2, font: { family: MONO, size: 12 }, callback: v => fmt(v, unitLabel) } },
+               ticks: { color: ink2, font: { family: MONO, size: 12 }, callback: v => Number.isInteger(v) && !/%/.test(unitLabel) ? v.toLocaleString("en-IN") : fmt(v, unitLabel) } },
         },
       },
     });
@@ -118,10 +117,10 @@
     const sections = HUB.site.sources || [];
     if (!sections.length) return "";
     return `<a class="teaser" href="#sources">
-      <div><div class="eyebrow">Sources</div>
+      <div>
       <h2>${allSources().length} public data sources, in ${sections.length} sections</h2>
       <p class="note">${sections.map(s => esc(s.title)).join(" · ")}</p></div>
-      <span class="btn">See all sources →</span></a>`;
+      <span class="btn">See all sources</span></a>`;
   }
 
   /* Latest COMPLETE month of a series (skips a month-to-date figure), with y/y change */
@@ -169,7 +168,7 @@
     const sumAll = (id, m, keep = () => true) => Object.entries(D(id).series).filter(([s]) => keep(s))
       .reduce((t, [, vals]) => t + (vals[m] || 0), 0);
     const last = id => byId[id] ? byId[id].latest_month : null;
-    const link = (id, q = "") => `<a href="#dataset-${id}${q}">See the chart →</a>`;
+    const link = (id, q = "") => `<a href="#dataset-${id}${q}">See the chart</a>`;
 
     if (byId.crude_oil_prices) {
       const c = completeMonth(byId.crude_oil_prices, Object.keys(D("crude_oil_prices").series)[0]);
@@ -217,31 +216,36 @@
       <ul>${out.map(x => `<li>${x}</li>`).join("")}</ul></section>`;
   }
 
-  function home() {
-    const tiles = [
-      ["crude_oil_prices", null, "Indian Basket crude"],
-      ["domestic_gas_price", "Domestic gas (APM)", "APM gas price (capped)"],
-      ["petroleum_consumption", "HSD (Diesel)", "Diesel consumption"],
-      ["polymer_trade", "PE imports $/t", "PE import unit value"],
-      ["crude_processing", null, "Refinery crude processed"],
-      ["petroleum_production", "HSD (Diesel)", "Diesel production"],
-    ].filter(([id]) => byId[id]).slice(0, 4).map(([id, series, label]) => {
-      const ds = byId[id]; if (!ds) return "";
-      const s = id === "crude_processing" ? totalLatest(ds) : series ? latestFor(ds, series) : ds.series[0]; if (!s) return "";
-      const unit = s.series.endsWith(UNIT_SUFFIX) ? "$/t" : ds.unit;
-      return `<a class="kpi" href="#dataset-${id}">
-        <div class="kpi-label">${esc(label)}</div>
-        <div class="kpi-value">${fmt(s.value, unit)}<span class="kpi-unit">${esc(unit)}</span></div>
-        <div class="kpi-meta">${asOf(ds, s.month)} · ${change(s.yoy_pct, "y/y")}</div></a>`;
-    }).join("");
+  /* One reading in the home strip: latest value, y/y change and a 24-month trace */
+  function reading(id, series, label, color, opts = {}) {
+    const ds = byId[id], d = HUB.data[id]; if (!ds || !d) return "";
+    const months = d.months.filter(m => !(ds.partial_latest && m === ds.latest_month));   // complete months only
+    const get = opts.total ? (m => { const v = Object.values(d.series).map(x => x[m]).filter(x => x != null); return v.length ? v.reduce((a, b) => a + b, 0) : null; })
+                           : (m => (d.series[series] || {})[m] ?? null);
+    const m = [...months].reverse().find(x => get(x) != null); if (!m) return "";
+    const v = get(m), b = get(`${+m.slice(0, 4) - 1}${m.slice(4)}`);
+    const pct = b ? (v / b - 1) * 100 : null;
+    const vals = months.slice(months.indexOf(m) - 23, months.indexOf(m) + 1).map(get).filter(x => x != null);
+    const lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1;
+    const line = vals.map((x, i) => `${i ? "L" : "M"}${(i / (vals.length - 1) * 100).toFixed(1)},${(27 - (x - lo) / span * 24).toFixed(1)}`).join("");
+    const shown = opts.scale ? v / opts.scale : v, unit = opts.unit || ds.unit;
+    return `<a class="reading" href="#dataset-${id}" title="${esc(ds.title)}">
+      <div class="reading-top"><span>${esc(label)}</span><span>${MONTHS[+m.slice(5) - 1]} ${m.slice(2, 4)}</span></div>
+      <div class="reading-v">${fmt(shown, opts.fmtUnit || unit)}<small>${esc(unit)}</small></div>
+      <div class="reading-row"><span>${pct == null ? "–" : `${pct >= 0 ? "▲" : "▼"} ${Math.abs(pct).toFixed(1)}%`}</span>
+      <svg viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><path d="${line}" style="stroke:${color}"/></svg></div></a>`;
+  }
 
-    // Headline: lead with the finding, as a newspaper would.
-    const crudeLatest = byId.crude_oil_prices && byId.crude_oil_prices.series[0];
-    const crude = byId.crude_oil_prices && byId.crude_oil_prices.partial_latest
-      ? completeMonth(byId.crude_oil_prices, crudeLatest.series) : crudeLatest;
-    const headline = crude && crude.yoy_pct != null
-      ? `India's crude import price is ${Math.abs(crude.yoy_pct).toFixed(0)}% ${crude.yoy_pct < 0 ? "lower" : "higher"} than a year ago`
-      : esc(HUB.site.tagline);
+  function home() {
+    const readings = [
+      reading("crude_oil_prices", "Indian Basket", "Indian Basket", "var(--crude)"),
+      reading("global_crude_benchmarks", "Brent", "Brent", "var(--crude)"),
+      reading("global_gas_benchmarks", "Japan LNG import price", "Asian LNG", "var(--gas)"),
+      reading("domestic_gas_price", "Domestic gas price (formula)", "Domestic gas", "var(--gas)", { unit: "$/MMBtu" }),
+      reading("petroleum_consumption", "HSD (Diesel)", "Diesel demand", "var(--fuel)"),
+      reading("crude_processing", null, "Crude refined", "var(--fuel)", { total: true, scale: 1000, unit: "mt", fmtUnit: "x" }),
+      reading("polymer_trade", "PE imports $/t", "PE import price", "var(--poly)", { unit: "$/t" }),
+    ].filter(Boolean);
 
     const catalogue = `<div class="cards cards-3">${HUB.datasets.map(d => {
         const lead = leadSeries(d); const unit = lead.series.endsWith(UNIT_SUFFIX) ? "$/t" : d.unit;
@@ -257,33 +261,35 @@
             ${d.status === "stale" ? `<span class="chip stale">Update overdue</span>` : ""}
           </div></a>`; }).join("")}</div>`;
 
+    const hasBrent = byId.global_crude_benchmarks && HUB.data.global_crude_benchmarks.series.Brent;
     app.innerHTML = `
       <section class="home-hero">
+        ${readings.length ? `<div class="readings" aria-label="Latest readings">${readings.join("")}</div>
+        <div class="wrap readings-note">Latest complete month, change on a year earlier, and the last 24 months. Select a reading to open its dataset.</div>` : ""}
         <div class="wrap hero-grid">
           <div class="hero-copy">
-            <div class="eyebrow">Open data on India's oil, gas and petrochemicals</div>
-            <h1>${headline}</h1>
-            <p class="lede">${crude ? `The Indian Basket averaged $${fmt(crude.value, "$/bbl")} a barrel in ${monthLabel(crude.month)}. ` : ""}${HUB.datasets.length} monthly datasets covering crude and gas prices, fuel demand, refinery output
-            and polymer trade. Cleaned from scattered government reports, free to chart and download.</p>
+            <h1>India's oil and gas system, reading by reading</h1>
+            <p class="lede">${HUB.datasets.length} monthly datasets on crude and gas prices, fuel demand, refinery output and polymer trade,
+            cleaned from official sources. Free to chart, compare and download.</p>
             <div class="hero-actions">
-              <a class="btn primary" href="#datasets">Browse datasets</a>
-              <a class="btn" href="#compare">Compare prices and trends</a>
+              <a class="btn primary" href="#datasets">Browse ${HUB.datasets.length} datasets</a>
+              <a class="btn" href="#compare">Compare series</a>
             </div>
           </div>
-          <figure class="hero-chart" style="margin:0">
-            <div class="hero-chart-head"><strong>Indian Basket crude oil</strong><span>$/bbl, monthly average</span></div>
-            <div class="chart-box"><canvas id="chart" role="img" aria-label="Indian Basket crude oil price, monthly"></canvas></div>
+          <figure class="hero-chart">
+            <div class="hero-chart-head"><strong>${hasBrent ? "India pays close to the world price for crude" : "Indian Basket crude oil"}</strong>
+              <div class="hero-key"><span><i style="background:var(--crude)"></i>Indian Basket</span>${hasBrent ? `<span><i style="background:#6E8798"></i>Brent</span>` : ""}</div></div>
+            <div class="chart-box"><canvas id="chart" role="img" aria-label="Indian Basket crude oil price${hasBrent ? " and Brent" : ""}, monthly, $/bbl"></canvas></div>
+            <figcaption>$/bbl, monthly average, last 10 years. Sources: PPAC${hasBrent ? ", World Bank" : ""}.</figcaption>
           </figure>
         </div>
-        <div class="wrap"><div class="kpi-strip" style="grid-template-columns:repeat(${(tiles.match(/class="kpi"/g) || []).length || 1}, minmax(0, 1fr))">${tiles}</div></div>
       </section>
       <div class="wrap page">
         ${highlights()}
         <a class="teaser start" href="#guide">
-          <div><div class="eyebrow">New to energy data?</div>
-          <h2>Start with the guide</h2>
+          <div><h2>New to energy data? Start with the guide</h2>
           <p class="note">How crude, refineries, fuels, gas and plastics fit together, which dataset answers which question, and a glossary of every term.</p></div>
-          <span class="btn primary">Read the guide →</span></a>
+          <span class="btn primary">Read the guide</span></a>
         <div class="section-head" id="datasets" style="margin-top:36px"><div><h2>Datasets</h2>
           <p>Every series is monthly, sourced from official publications and downloadable as CSV.</p></div>
           <div class="hero-actions"><a class="btn primary" href="data/petrolens-data.zip" download>↓ Download all data (zip)</a>
@@ -296,8 +302,12 @@
     const cd = HUB.data.crude_oil_prices;
     if (cd) {
       const name = Object.keys(cd.series)[0];
-      drawLines(document.getElementById("chart"), cd.months, [{ name, color: css("--brand"),
-        values: cd.months.map(m => cd.series[name][m] ?? null) }], "$/bbl");
+      const months = cd.months.slice(-120);
+      const lines = [];
+      if (hasBrent) lines.push({ name: "Brent", color: "#6E8798", values: months.map(m => HUB.data.global_crude_benchmarks.series.Brent[m] ?? null) });
+      lines.push({ name: "Indian Basket", color: css("--crude"), values: months.map(m => cd.series[name][m] ?? null) });
+      drawLines(document.getElementById("chart"), months, lines, "$/bbl");
+      chart.data.datasets.forEach(d => { d.borderWidth = d.label === "Brent" ? 1.6 : 2.4; }); chart.update("none");
     }
     if (location.hash === "#datasets") document.getElementById("datasets").scrollIntoView();
   }
@@ -360,7 +370,7 @@
   function exportChartPng(title, source, filename) {
     const c = document.getElementById("chart"), ch = Chart.getChart(c);
     const dpr = c.width / c.clientWidth, x0 = 12 * dpr;
-    const meas = document.createElement("canvas").getContext("2d"); meas.font = `${13 * dpr}px Inter, sans-serif`;
+    const meas = document.createElement("canvas").getContext("2d"); meas.font = `${13 * dpr}px 'IBM Plex Sans', sans-serif`;
     // legend wraps onto as many rows as it needs
     const rows = [[]]; let lx = x0;
     ch.data.datasets.forEach(d => { const w = meas.measureText(d.label).width + 30 * dpr;
@@ -369,14 +379,14 @@
     const top = (60 + rows.length * 22) * dpr, bottom = 40 * dpr;
     const out = document.createElement("canvas"); out.width = c.width; out.height = c.height + top + bottom;
     const x = out.getContext("2d");
-    x.fillStyle = "#ffffff"; x.fillRect(0, 0, out.width, out.height);
-    x.fillStyle = "#0b0d12"; x.font = `600 ${16 * dpr}px Inter, sans-serif`; x.fillText(title, x0, 26 * dpr);
-    x.font = `${13 * dpr}px Inter, sans-serif`;
+    x.fillStyle = css("--surface"); x.fillRect(0, 0, out.width, out.height);
+    x.fillStyle = css("--ink"); x.font = `600 ${18 * dpr}px 'IBM Plex Sans Condensed', sans-serif`; x.fillText(title, x0, 26 * dpr);
+    x.font = `${13 * dpr}px 'IBM Plex Sans', sans-serif`;
     rows.forEach((r, i) => { const ly = (52 + i * 22) * dpr; r.forEach(([d, px]) => {
       x.fillStyle = d.borderColor; x.fillRect(px, ly - 10 * dpr, 11 * dpr, 11 * dpr);
-      x.fillStyle = "#4a5063"; x.fillText(d.label, px + 16 * dpr, ly); }); });
+      x.fillStyle = css("--ink-2"); x.fillText(d.label, px + 16 * dpr, ly); }); });
     x.drawImage(c, 0, top);
-    x.fillStyle = "#7c8296"; x.font = `${12 * dpr}px Inter, sans-serif`;
+    x.fillStyle = css("--ink-3"); x.font = `${12 * dpr}px 'IBM Plex Sans', sans-serif`;
     x.fillText(`Source: ${source}. Chart: Petrolens (nikhil25mar.github.io/petrolens)`, x0, out.height - 14 * dpr);
     out.toBlob(b => saveFile(filename, b));
   }
@@ -610,12 +620,11 @@
 
     app.innerHTML = `
       <section class="hero compact">
-        <div class="eyebrow">Compare</div>
         <h1>Put any two numbers side by side</h1>
         <p class="lede">Pick up to ${MAX_COMPARE} series from any dataset: India's crude basket against Brent, domestic gas against
         imported LNG, diesel made against diesel used. Different units? Index them to 100 or compare growth rates.</p>
       </section>
-      <div class="presets" id="presets"><span class="presets-label">Start from</span>${PRESETS.filter(p => presetItems(p).length >= 2)
+      <div class="presets" id="presets"><span class="presets-label">Start from:</span>${PRESETS.filter(p => presetItems(p).length >= 2)
         .map(p => `<button class="btn small" data-preset="${p.key}">${esc(p.name)}</button>`).join("")}</div>
       <div class="panel">
         <div class="compare-pick">
@@ -859,7 +868,6 @@
     const dsLink = id => byId[id] ? `<a href="#dataset-${id}">${esc(byId[id].title)}</a>` : "";
     app.innerHTML = `
       <section class="hero">
-        <div class="eyebrow">Guide</div>
         <h1>How to read India's oil and gas data</h1>
         <p class="lede">New to energy data? Start here: how the pieces fit together, which dataset answers which
         question, and what the jargon means.</p>
@@ -916,7 +924,6 @@
 
     app.innerHTML = `
       <section class="hero">
-        <div class="eyebrow">Sources</div>
         <h1>Every public source for India's oil, gas and petrochemical data</h1>
         <p class="lede">${allSources().length} sources in ${sections.length} sections: what each one covers, how often it
         updates, and whether the hub already uses it. All are official or widely used public sources.</p>
@@ -977,7 +984,6 @@
     return `<section class="author" id="author">
       <div class="author-mark" aria-hidden="true">${esc(initials)}</div>
       <div>
-        <div class="eyebrow">Built by</div>
         <h2>${esc(a.name)}</h2>
         <div class="author-role">${esc(a.role)}</div>
         <p>${esc(a.bio)}</p>
@@ -987,7 +993,6 @@
 
   function about() {
     app.innerHTML = `<article class="prose">
-      <div class="eyebrow">About &amp; method</div>
       <h1>Why this exists</h1>
       <p>India publishes a lot of data on oil, gas and petrochemicals, but it's spread across PDFs, script-driven web
       tables and trade portals, in inconsistent formats. Analysts, small manufacturers, students and journalists end
