@@ -926,7 +926,7 @@
       <section class="hero">
         <h1>Every public source for India's oil, gas and petrochemical data</h1>
         <p class="lede">${allSources().length} sources in ${sections.length} sections: what each one covers, how often it
-        updates, why it's useful and what you'd use it for. All are official or widely used public sources.</p>
+        updates, why it's useful and what you'd use it for. Every entry was checked against the source's own website in December 2026.</p>
       </section>
       <p class="src-key">${Object.values(STATUS).map(v => `<span><span class="chip status-${v.cls}">${v.label}</span> ${v.means}</span>`).join("")}</p>
       <div class="src-bar">
@@ -958,6 +958,7 @@
                 <div><dt>Updates</dt><dd>${esc(s.frequency)}</dd></div>
                 <div><dt>Format</dt><dd>${esc(s.format)}</dd></div>
                 <div><dt>Access</dt><dd>${esc(s.access)}</dd></div>
+                ${s.latest ? `<div class="src-latest"><dt>Latest when checked${s.checked ? ` (${esc(s.checked)})` : ""}</dt><dd>${esc(s.latest)}</dd></div>` : ""}
               </dl>
               ${ds.length ? `<div class="src-ds">On Petrolens: ${ds.map(id => `<a href="#dataset-${id}">${esc(byId[id].title)}</a>`).join(", ")}</div>` : ""}
               <a class="src-link" href="${esc(s.url)}" target="_blank" rel="noopener">Open source ↗</a>

@@ -361,3 +361,4 @@ td.corr { font-weight: 600; white-space: nowrap; }
 .src-block ul { margin: 0; padding-left: 18px; color: var(--ink-2); font-size: 14.5px; }
 .src-block li { margin: 2px 0; }
 .src-block li::marker { color: var(--brand); }
+.src-meta .src-latest { grid-column: 1 / -1; }

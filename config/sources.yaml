@@ -7,424 +7,466 @@
 # access: free | free (registration) | partly paid
 # why:      one or two plain sentences on why the source is useful
 # good_for: two or three things you would use it for
+# latest:   newest edition or data period seen on the website when checked
+# checked:  month the entry was last checked against the website
 #
 # Add a source by adding an entry under the right section.
 
 sections:
-
-  - id: oil
-    title: Oil and petroleum products
-    intro: Crude oil supply, refining, product demand and prices inside India.
-    sources:
-      - name: PPAC data portal
-        publisher: Petroleum Planning & Analysis Cell (MoPNG)
-        url: https://ppac.gov.in/
-        covers: Crude oil prices, product consumption, refinery crude processing, product production, imports and exports
-        frequency: Monthly
-        format: Web tables + Excel historical reports
-        access: free
-        status: in_hub
-        why: "The main official source for India's oil numbers. PPAC is the petroleum ministry's analysis cell, and its monthly figures are the ones analysts and newspapers quote."
-        good_for:
-          - "Track monthly fuel demand and refinery runs"
-          - "Check the Indian Basket crude price"
-          - "Find import and export volumes of crude and products"
-        datasets: [crude_oil_prices, petroleum_consumption, crude_processing, petroleum_production]
-
-      - name: Snapshot of India's Oil & Gas Data
-        publisher: PPAC
-        url: https://ppac.gov.in/
-        covers: Monthly ready reckoner - crude and LNG imports, import dependency, refining margins, LPG and CNG/PNG networks, taxes and duties
-        frequency: Monthly
-        format: PDF
-        access: free
-        status: next
-        why: "A short monthly PDF that puts PPAC's key numbers on a few pages. The quickest way to see the whole sector for one month."
-        good_for:
-          - "Import dependency and the crude import bill"
-          - "Refining margins"
-          - "Growth of LPG, CNG and piped-gas connections"
-
-      - name: PPAC Ready Reckoner (annual)
-        publisher: PPAC
-        url: https://ppac.gov.in/
-        covers: PPAC's yearly databank on the oil and gas industry - production, consumption, trade, prices, infrastructure
-        frequency: Annual
-        format: PDF
-        access: free
-        status: reference
-        why: "PPAC's yearly reference book. Useful when you need financial-year totals and infrastructure figures in one place rather than month by month."
-        good_for:
-          - "Year-on-year comparisons for reports"
-          - "Refining capacity and other infrastructure"
-          - "One consistent annual table for the whole industry"
-
-      - name: Indian Petroleum & Natural Gas Statistics
-        publisher: Ministry of Petroleum & Natural Gas
-        url: https://mopng.gov.in/en/petroleum-statistics/indian-png-statistics
-        covers: The ministry's yearly compendium - exploration, production, refining, marketing, trade and international comparisons. Best source for long yearly history.
-        frequency: Annual
-        format: PDF
-        access: free
-        status: next
-        why: "The ministry's official yearly compendium, going back many years. The best place for long annual history and for the definitions used across government."
-        good_for:
-          - "Long-run yearly trends"
-          - "Exploration and production history"
-          - "India compared with other countries"
-
-      - name: India's Hydrocarbon Outlook
-        publisher: Directorate General of Hydrocarbons (DGH)
-        url: https://dghindia.gov.in/
-        covers: Upstream - crude oil and gas production by operator and basin, reserves accretion, discoveries, exploration acreage
-        frequency: Annual
-        format: PDF
-        access: free
-        status: reference
-        why: "Covers the start of the chain: how much oil and gas India produces itself, and from where. It explains why India has to import most of its crude."
-        good_for:
-          - "Domestic production by operator and basin"
-          - "New discoveries and reserves added"
-          - "Areas offered for exploration"
-
-      - name: Retail fuel prices
-        publisher: Indian Oil Corporation (and other oil marketing companies)
-        url: https://iocl.com/
-        covers: Retail selling prices of petrol, diesel, LPG and other products in major cities
-        frequency: Daily / on revision
-        format: Web pages
-        access: free
-        status: reference
-        why: "What people actually pay at the pump. Retail prices include central and state taxes, so they move differently from crude prices."
-        good_for:
-          - "Petrol and diesel prices by city"
-          - "LPG cylinder price changes"
-          - "Comparing pump prices with crude costs"
-
-  - id: gas
-    title: Natural gas and LNG
-    intro: Domestic gas pricing, production, LNG imports and the traded gas market.
-    sources:
-      - name: Gas price notifications
-        publisher: PPAC
-        url: https://ppac.gov.in/natural-gas/gas-price
-        covers: Government-notified price for domestic (APM) gas and the price ceiling for difficult-field gas
-        frequency: Monthly
-        format: PDF notification
-        access: free
-        status: in_hub
-        why: "The government sets the price of most gas produced in India and revises it every month. It feeds into CNG, piped-gas, fertiliser and power costs."
-        good_for:
-          - "Explaining CNG and piped-gas price changes"
-          - "Costing gas-based fertiliser and power"
-          - "Comparing with imported LNG prices"
-        datasets: [domestic_gas_price]
-
-      - name: PPAC natural gas data
-        publisher: PPAC
-        url: https://ppac.gov.in/
-        covers: Gross and net gas production, consumption by sector, LNG imports
-        frequency: Monthly
-        format: Web tables + Excel historical reports
-        access: free
-        status: next
-        why: "Shows how much gas India produces, how much it imports as LNG, and which sectors use it."
-        good_for:
-          - "Gas use by sector: fertiliser, power, city gas, refineries"
-          - "Domestic production against LNG imports"
-          - "How dependent India is on imported gas"
-
-      - name: Indian Gas Exchange (IGX)
-        publisher: Indian Gas Exchange Ltd
-        url: https://www.igxindia.com/
-        covers: GIXI benchmark gas price index, traded volumes, regional hub prices. Exchange running since 2020.
-        frequency: Daily / monthly market updates
-        format: Web + PDF press releases
-        access: free
-        status: next
-        why: "India's gas exchange, where gas trades at market prices rather than government-set ones. Its GIXI index is the closest thing to an Indian market price for gas."
-        good_for:
-          - "Market gas prices in India"
-          - "Traded prices against the government-set price"
-          - "Trading volumes as a sign of how deep the market is"
-
-      - name: Petroleum & Natural Gas Regulatory Board
-        publisher: PNGRB
-        url: https://pngrb.gov.in/
-        covers: Pipeline network and tariffs, city gas distribution areas, CNG stations and PNG connections
-        frequency: Periodic
-        format: Web + PDF
-        access: free
-        status: reference
-        why: "The regulator for pipelines and city gas. The place to see how far gas infrastructure reaches across India."
-        good_for:
-          - "City gas areas and the companies serving them"
-          - "Counts of CNG stations and PNG connections"
-          - "Pipeline network and tariffs"
-
-  - id: petrochem
-    title: Petrochemicals and polymers
-    intro: Production, capacity and consumption of polymers and other petrochemicals.
-    sources:
-      - name: Monthly production of major chemicals and petrochemicals
-        publisher: Department of Chemicals & Petrochemicals (DCPC)
-        url: https://chemicals.gov.in/
-        covers: Product-wise monthly production of major petrochemicals, including polymers (PE, PP, PVC, PS), synthetic fibres and intermediates
-        frequency: Monthly
-        format: PDF
-        access: free
-        status: next
-        why: "Official monthly output of plastics and other petrochemicals made in India. Paired with trade data, it shows how much of India's polymer demand is met at home."
-        good_for:
-          - "Monthly PE, PP and PVC production"
-          - "Estimating demand: production plus imports minus exports"
-          - "Spotting new plants starting up"
-
-      - name: Chemical & Petrochemical Statistics at a Glance
-        publisher: DCPC
-        url: https://chemicals.gov.in/statistics-at-glance
-        covers: Production, installed capacity, capacity utilisation, consumption, imports and exports of major petrochemicals. Each edition covers about eight financial years; older editions reach back to 2010-11.
-        frequency: Annual
-        format: PDF + Excel
-        access: free
-        status: next
-        why: "The department's yearly summary. It adds capacity and utilisation, which the monthly data doesn't give."
-        good_for:
-          - "Installed capacity and how much of it is used"
-          - "Consumption trends over about eight years"
-          - "Import dependence by product"
-
-      - name: Open Government Data - DCPC datasets
-        publisher: data.gov.in (National Informatics Centre)
-        url: https://www.data.gov.in/catalog/production-major-petrochemicals-product-wise-group-wise
-        covers: Product-wise and group-wise yearly production of major petrochemicals, as downloadable CSV
-        frequency: Annual
-        format: CSV / API
-        access: free
-        status: reference
-        why: "The same official production figures as downloadable CSV files, so you don't have to copy numbers out of PDFs."
-        good_for:
-          - "Loading petrochemical production straight into Excel or Python"
-          - "Totals by group: polymers, synthetic fibres, intermediates"
-
-  - id: trade
-    title: Trade
-    intro: Imports and exports of crude, products, gas and petrochemicals.
-    sources:
-      - name: TradeStat - Export Import Data Bank
-        publisher: Ministry of Commerce & Industry
-        url: https://tradestat.commerce.gov.in/
-        covers: Monthly imports and exports by HS code, quantity and value, by country
-        frequency: Monthly
-        format: Web query + download
-        access: free
-        status: in_hub
-        why: "The free official trade database. Any product with an HS code can be looked up by month, quantity, value and partner country."
-        good_for:
-          - "Polymer, crude and LNG import volumes"
-          - "Average import price per tonne"
-          - "Which countries India buys from and sells to"
-        datasets: [polymer_trade]
-
-      - name: DGCI&S foreign trade statistics
-        publisher: Directorate General of Commercial Intelligence & Statistics
-        url: https://www.dgciskol.gov.in/
-        covers: India's official, most detailed foreign trade statistics (commodity, country, port)
-        frequency: Monthly
-        format: Web + data products
-        access: partly paid
-        status: reference
-        why: "The official source behind TradeStat, with more detail, such as data by port. Some detailed tables are paid."
-        good_for:
-          - "Imports and exports by port"
-          - "Detail beyond what TradeStat shows"
-
-      - name: UN Comtrade
-        publisher: United Nations Statistics Division
-        url: https://comtrade.un.org/
-        covers: Trade by HS code for almost every country - for comparing India with other markets
-        frequency: Monthly / annual
-        format: Web + API
-        access: free (registration)
-        status: reference
-        why: "Puts India's trade next to every other country's, using the same product codes."
-        good_for:
-          - "Comparing India's polymer imports with other Asian markets"
-          - "Finding who else supplies a product worldwide"
-          - "Trade between other countries that affects India"
-
-  - id: indicators
-    title: Industrial output, prices and macro indicators
-    intro: Official indices and economic series that put the hydrocarbon data in context.
-    sources:
-      - name: Index of Eight Core Industries
-        publisher: Office of the Economic Adviser, DPIIT
-        url: https://eaindustry.nic.in/
-        covers: Monthly production index for crude oil, natural gas and refinery products (alongside coal, steel, cement, fertilizers, electricity). The base year has been revised to 2022-23 and now covers nine industries.
-        frequency: Monthly
-        format: PDF + Excel
-        access: free
-        status: next
-        why: "A fast monthly index, released before most other output data. Crude oil, natural gas and refinery products are three of its eight industries."
-        good_for:
-          - "A quick read on monthly production growth"
-          - "Comparing oil and gas with coal, steel, cement and power"
-
-      - name: Wholesale Price Index (WPI)
-        publisher: Office of the Economic Adviser, DPIIT
-        url: https://eaindustry.nic.in/
-        covers: Monthly price indices for crude petroleum, natural gas, petroleum products and petrochemicals
-        frequency: Monthly
-        format: Excel
-        access: free
-        status: next
-        why: "Tracks wholesale prices in rupees, so it shows how oil and chemical costs move inside India once the exchange rate is included."
-        good_for:
-          - "Rupee price trends for fuels and petrochemicals"
-          - "Comparing domestic and world price moves"
-          - "Adjusting contracts for inflation"
-
-      - name: Energy Statistics India
-        publisher: Ministry of Statistics & Programme Implementation (MoSPI)
-        url: https://mospi.gov.in/
-        covers: Yearly energy balance - production, trade and consumption of all energy sources, with about ten years of history per edition
-        frequency: Annual
-        format: PDF + Excel
-        access: free
-        status: reference
-        why: "The official yearly energy balance: every source of energy, from coal to renewables, in one consistent table. Shows how big oil and gas are in India's energy mix."
-        good_for:
-          - "Share of oil and gas in total energy use"
-          - "Long-term energy use by sector"
-
-      - name: RBI Database on Indian Economy (DBIE)
-        publisher: Reserve Bank of India
-        url: https://data.rbi.org.in/DBIE/
-        covers: Rupee-dollar exchange rate (needed to convert $ prices to rupees), inflation, trade and other macro series
-        frequency: Daily / monthly
-        format: Web + Excel
-        access: free
-        status: next
-        why: "Most oil and gas prices are quoted in US dollars. The rupee exchange rate turns them into what India actually pays."
-        good_for:
-          - "Converting $/bbl crude prices into rupees"
-          - "Inflation context for fuel prices"
-          - "Economic indicators alongside energy data"
-
-      - name: Open Government Data Platform
-        publisher: data.gov.in (National Informatics Centre)
-        url: https://www.data.gov.in/
-        covers: Government datasets across ministries in CSV and API form, including petroleum and petrochemical tables
-        frequency: Varies
-        format: CSV / API
-        access: free
-        status: reference
-        why: "The government's central catalogue of open datasets, many with CSV downloads and an API."
-        good_for:
-          - "Finding state-level or older tables"
-          - "Automated downloads through the API"
-
-  - id: international
-    title: International benchmarks
-    intro: Global prices and statistics to compare India against.
-    sources:
-      - name: World Bank Commodity Price Data (Pink Sheet)
-        publisher: World Bank
-        url: https://www.worldbank.org/en/research/commodity-markets
-        covers: Monthly prices since 1960 for Brent, Dubai and WTI crude, natural gas (US, Europe, Japan LNG), coal, fertilizers and more. The longest free monthly price history available.
-        frequency: Monthly
-        format: Excel
-        access: free
-        status: in_hub
-        why: "The longest free monthly record of world commodity prices. It shows the global prices that India's own prices follow."
-        good_for:
-          - "Brent, Dubai and WTI back to 1960"
-          - "World gas and LNG prices"
-          - "Fertiliser and coal prices for related industries"
-        datasets: [global_crude_benchmarks, global_gas_benchmarks]
-
-      - name: U.S. Energy Information Administration (EIA)
-        publisher: EIA
-        url: https://www.eia.gov/
-        covers: Daily and monthly Brent and WTI spot prices, plus international energy statistics
-        frequency: Daily / monthly
-        format: Web + Excel + API
-        access: free
-        status: reference
-        why: "The US energy agency publishes daily benchmark prices and clear explanations of how oil markets work."
-        good_for:
-          - "Daily Brent and WTI prices"
-          - "Country energy profiles, including India"
-          - "Short-term oil market forecasts"
-
-      - name: Statistical Review of World Energy
-        publisher: Energy Institute
-        url: https://www.energyinst.org/statistical-review
-        covers: Yearly production, consumption, trade and prices for oil, gas, coal and power across countries
-        frequency: Annual
-        format: Excel
-        access: free
-        status: reference
-        why: "The standard yearly reference for comparing countries' energy production and use, widely used in reports and teaching."
-        good_for:
-          - "India's oil demand compared with China, the US and others"
-          - "World refining capacity and trade flows"
-          - "Long yearly series for many countries"
-
-      - name: OPEC Annual Statistical Bulletin
-        publisher: OPEC
-        url: https://asb.opec.org/
-        covers: Crude reserves, production, refining, exports and prices for OPEC and other major producers
-        frequency: Annual
-        format: Web + Excel
-        access: free
-        status: reference
-        why: "Detailed yearly figures from the producers that supply most of India's crude."
-        good_for:
-          - "Reserves and production of India's main suppliers"
-          - "Where OPEC countries export their crude"
-          - "Prices of individual crude grades"
-
-  - id: power
-    title: Power and renewables (context)
-    intro: Electricity data is already well covered by these platforms, so the hub links to them rather than repeating them.
-    sources:
-      - name: India Climate & Energy Dashboard (ICED)
-        publisher: NITI Aayog with Vasudha Foundation
-        url: https://iced.niti.gov.in/
-        covers: Time series from 2005 on power, energy and climate, including plant-level and DISCOM data
-        frequency: Varies
-        format: Web + download
-        access: free
-        status: reference
-        why: "NITI Aayog's dashboard puts power, energy and climate data together, so oil and gas can be seen alongside electricity and emissions."
-        good_for:
-          - "Energy and emissions trends since 2005"
-          - "State-level power and distribution company data"
-
-      - name: Ember - India electricity data
-        publisher: Ember
-        url: https://ember-energy.org/data/india-electricity-data
-        covers: State-level electricity generation, capacity, emissions and carbon intensity
-        frequency: Monthly
-        format: Web + CSV (CC BY 4.0)
-        access: free
-        status: reference
-        why: "Clear, frequently updated data on how India makes its electricity. Useful context as electricity starts to compete with oil, for example in transport."
-        good_for:
-          - "Coal against renewables in power generation"
-          - "State-level generation and emissions"
-
-      - name: Central Electricity Authority (CEA)
-        publisher: Ministry of Power
-        url: https://cea.nic.in/
-        covers: Installed capacity, generation, plant performance and fuel use in power stations
-        frequency: Monthly
-        format: PDF + Excel
-        access: free
-        status: reference
-        why: "The official source for India's power sector. Gas-fired power plants and the fuel they burn show up here."
-        good_for:
-          - "Gas-based power capacity and generation"
-          - "Fuel use in power stations"
-          - "Power plant performance"
+- id: oil
+  title: Oil and petroleum products
+  intro: Crude oil supply, refining, product demand and prices inside India.
+  sources:
+  - name: PPAC data portal
+    publisher: Petroleum Planning & Analysis Cell (MoPNG)
+    url: https://ppac.gov.in/
+    covers: Data pages on prices, production, consumption, imports and exports, natural gas and infrastructure. Most data pages offer a 'current' and a 'historical' download, plus monthly PDF reports such as the crude and products production report.
+    why: The main official source for India's oil numbers. PPAC is the petroleum ministry's analysis cell, and its monthly figures are the ones analysts and newspapers quote.
+    good_for:
+    - Monthly fuel demand by product and by state
+    - Refinery crude processing and product output
+    - The Indian Basket crude price and the crude mix behind it
+    frequency: Monthly
+    format: Web pages with Excel downloads; PDF reports
+    access: free
+    latest: Data to November 2026
+    status: in_hub
+    datasets:
+    - crude_oil_prices
+    - petroleum_consumption
+    - crude_processing
+    - petroleum_production
+    checked: Dec 2026
+  - name: Snapshot of India's Oil & Gas Data
+    publisher: PPAC
+    url: https://ppac.gov.in/reports-and-analysis
+    covers: 'PPAC''s monthly ready reckoner: one PDF on crude oil, refining, product consumption, LPG, natural gas and taxes.'
+    why: The quickest way to see the whole sector for one month. It brings together numbers that are otherwise spread over many PPAC pages.
+    good_for:
+    - A monthly briefing on the sector
+    - Import dependence and the import bill
+    - LPG and gas figures alongside oil
+    frequency: Monthly
+    format: PDF
+    access: free
+    latest: October 2026 edition
+    status: next
+    checked: Dec 2026
+  - name: India's Oil & Gas Ready Reckoner
+    publisher: PPAC
+    url: https://ppac.gov.in/reports-and-analysis
+    covers: PPAC's reference book on the oil and gas industry, with financial-year tables on production, consumption, trade, prices and infrastructure.
+    why: Useful when you need financial-year totals in one place rather than month by month, for example in a report or presentation.
+    good_for:
+    - Financial-year comparisons
+    - Refining capacity and other infrastructure
+    - A single source to cite for yearly figures
+    frequency: Twice a year
+    format: PDF
+    access: free
+    latest: FY 2025-26 edition
+    status: reference
+    checked: Dec 2026
+  - name: Indian Petroleum & Natural Gas Statistics
+    publisher: Ministry of Petroleum & Natural Gas
+    url: https://mopng.gov.in/en/petroleum-statistics/indian-png-statistics
+    covers: The petroleum ministry's yearly statistics compendium. The page lists editions from 1970-71 to 2024-25.
+    why: The longest official yearly record of India's oil and gas sector, with every edition since 1970-71 available to download.
+    good_for:
+    - Long-run yearly trends
+    - Historical figures from before PPAC's online data starts
+    - Official yearly numbers to cite
+    frequency: Annual
+    format: Downloadable files
+    access: free
+    latest: 2024-25 edition
+    status: next
+    checked: Dec 2026
+  - name: India's Hydrocarbon Outlook
+    publisher: Directorate General of Hydrocarbons (DGH)
+    url: https://dghindia.gov.in/annual-publications?type=post&pageType=content&parentId=15
+    covers: 'DGH''s yearly report on exploration and production: wells drilled, new discoveries, and exploration blocks awarded under the Open Acreage Licensing Policy (OALP). Editions from 2005-06 are listed.'
+    why: 'Covers the start of the chain: how much oil and gas India finds and produces itself. Useful for understanding why India still imports most of its crude.'
+    good_for:
+    - Domestic exploration and production activity
+    - New discoveries and blocks awarded each year
+    - The policy history of the upstream sector
+    frequency: Annual
+    format: PDF
+    access: free
+    latest: 2025-26 edition
+    status: reference
+    checked: Dec 2026
+  - name: Retail fuel prices
+    publisher: Indian Oil Corporation (and other oil marketing companies)
+    url: https://iocl.com/prices-of-petroleum-products
+    covers: Indian Oil's price pages. Petrol and diesel prices for about 40 cities change daily at 6 am (on a separate 'Prices of Petrol & Diesel' page). This page has LPG cylinders (14.2 kg and 19 kg), jet fuel (ATF), auto LPG and kerosene for the metro cities, each with a link to previous prices.
+    why: What consumers actually pay. Retail prices include central and state taxes, so they move differently from crude prices.
+    good_for:
+    - Petrol and diesel prices by city
+    - LPG cylinder price changes over time
+    - Jet fuel prices for aviation costs
+    frequency: Daily (petrol, diesel); on revision (others)
+    format: Web pages
+    access: free
+    latest: Current prices
+    status: reference
+    checked: Dec 2026
+- id: gas
+  title: Natural gas and LNG
+  intro: Domestic gas pricing, production, LNG imports and the traded gas market.
+  sources:
+  - name: Gas price notifications
+    publisher: PPAC
+    url: https://ppac.gov.in/natural-gas/gas-price
+    covers: Notices of the government-set price for domestic natural gas each month, the six-monthly price ceiling for gas from difficult fields, and price adjustment notices.
+    why: The government sets the price of most gas produced in India. It feeds directly into CNG, piped-gas, fertiliser and power costs.
+    good_for:
+    - Explaining CNG and piped-gas price changes
+    - Costing gas-based fertiliser and power
+    - Comparing with imported LNG prices
+    frequency: Monthly
+    format: PDF notices
+    access: free
+    latest: December 2026 notice
+    status: in_hub
+    datasets:
+    - domestic_gas_price
+    checked: Dec 2026
+  - name: PPAC natural gas data
+    publisher: PPAC
+    url: https://ppac.gov.in/natural-gas/sectoral-consumption
+    covers: PPAC pages on gas production, consumption, consumption by sector, LNG imports, pipelines and city gas networks, with current and historical downloads, plus a monthly natural gas report (PDF).
+    why: Shows how much gas India produces, how much it imports as LNG, and which sectors use it. It's built from reports by ONGC, Oil India, GAIL, Reliance and other companies.
+    good_for:
+    - 'Gas use by sector: fertiliser, power, city gas, refineries'
+    - Domestic production against LNG imports
+    - How dependent India is on imported gas
+    frequency: Monthly
+    format: Excel downloads; PDF report
+    access: free
+    latest: October 2026 report
+    status: next
+    checked: Dec 2026
+  - name: Indian Gas Exchange (IGX)
+    publisher: Indian Gas Exchange Ltd
+    url: https://exchange.igxindia.com/web/gixi
+    covers: GIXI, IGX's gas price index, in ₹ and $ per MMBtu by region (West, South, East, Central), plus prices at delivery points such as Dahej, Hazira and the KG Basin. Index history goes back to late 2022.
+    why: Gas traded on the exchange is priced by the market, not by the government. GIXI is the closest thing to an Indian market price for gas.
+    good_for:
+    - Market gas prices in India
+    - Comparing traded prices with the government-set price and imported LNG
+    - Price differences between regions
+    frequency: Daily
+    format: Web charts and tables
+    access: free
+    latest: Prices for December 2026 and January 2027 delivery
+    status: next
+    checked: Dec 2026
+  - name: Petroleum & Natural Gas Regulatory Board
+    publisher: PNGRB
+    url: https://pngrb.gov.in/eng-web/data-bank.html
+    covers: 'The regulator''s Data Bank: a monthly city gas distribution (CGD) progress report, a quarterly progress report on CGD, gas pipelines and product pipelines, and a gas infrastructure map.'
+    why: The place to see how far gas infrastructure reaches. The home page counts about 1.8 crore domestic PNG connections and 9,338 CNG stations (October 2026).
+    good_for:
+    - Growth of PNG connections and CNG stations
+    - Which companies are authorised in each city gas area
+    - Pipeline network and capacity
+    frequency: Monthly and quarterly
+    format: PDF
+    access: free
+    latest: Monthly report as on October 2026
+    status: reference
+    checked: Dec 2026
+- id: petrochem
+  title: Petrochemicals and polymers
+  intro: Production, capacity and consumption of polymers and other petrochemicals.
+  sources:
+  - name: Monthly production of major chemicals and petrochemicals
+    publisher: Department of Chemicals & Petrochemicals (DCPC)
+    url: https://chemicals.gov.in/monthly-reports
+    covers: A one-page monthly report with four months of production for 13 major chemicals and 15 petrochemical groups and products. Polymers (polyethylene, PVC, polypropylene and others) are shown as one combined total.
+    why: The only official monthly figure for India's polymer and petrochemical output. It runs several months behind, and polymers aren't split by type.
+    good_for:
+    - Total polymer production month by month
+    - Output of fibre intermediates such as PTA and MEG
+    - Spotting falls or jumps in domestic production
+    frequency: Monthly (about eight months' lag)
+    format: PDF
+    access: free
+    latest: April 2026 report
+    status: next
+    checked: Dec 2026
+  - name: Chemical & Petrochemical Statistics at a Glance
+    publisher: DCPC
+    url: https://chemicals.gov.in/statistics-glance
+    covers: The department's yearly statistical book, with Excel tables for the chemical sector, the petrochemical sector, foreign trade, FDI, industrial production and wholesale prices.
+    why: 'Adds what the monthly data doesn''t give: capacity, consumption and trade by product, over several years, in Excel.'
+    good_for:
+    - Capacity and production by petrochemical product
+    - Import dependence by product
+    - Background tables for sector reports
+    frequency: Annual
+    format: PDF and Excel
+    access: free
+    latest: 2025 edition (Dec 2025)
+    status: next
+    checked: Dec 2026
+  - name: Open Government Data - DCPC datasets
+    publisher: data.gov.in (National Informatics Centre)
+    url: https://www.data.gov.in/catalog/production-major-petrochemicals-product-wise-group-wise
+    covers: 18 downloadable files of yearly petrochemical production by product and group. The newest covers 2015-16 to 2024-25. Figures come from manufacturers' monthly production returns.
+    why: The official production numbers as CSV files with an API, so you don't have to copy them out of PDFs.
+    good_for:
+    - Loading petrochemical production straight into Excel or Python
+    - Yearly production by product
+    - 'Totals by group: polymers, fibres, intermediates'
+    frequency: Annual
+    format: CSV, API
+    access: free
+    latest: 2015-16 to 2024-25 (updated Feb 2026)
+    status: reference
+    checked: Dec 2026
+- id: trade
+  title: Trade
+  intro: Imports and exports of crude, products, gas and petrochemicals.
+  sources:
+  - name: TradeStat - Export Import Data Bank
+    publisher: Ministry of Commerce & Industry
+    url: https://tradestat.commerce.gov.in/
+    covers: Monthly and yearly import and export data banks by commodity and by country, at 2, 4, 6 and 8-digit HS code level, as quantity and as value in US$ or ₹ crore. Data from 2017-18.
+    why: The free official trade database. Any product with an HS code can be looked up by month, quantity, value and partner country.
+    good_for:
+    - Polymer, crude and LNG import volumes
+    - Average import price per tonne
+    - Which countries India buys from and sells to
+    frequency: Monthly
+    format: Web tables with downloads
+    access: free
+    latest: Monthly data to September 2026
+    status: in_hub
+    datasets:
+    - polymer_trade
+    checked: Dec 2026
+  - name: DGCI&S foreign trade statistics
+    publisher: Directorate General of Commercial Intelligence & Statistics
+    url: https://ftddp.dgciskol.gov.in/dgcis/
+    covers: The official compiler of India's trade statistics. Its data portal gives principal-commodity data free and sells detailed 8-digit data. The main site also has quick estimates and trade price indices.
+    why: The source behind India's published trade figures. Use it when you need finer detail than TradeStat or an official dataset to purchase.
+    good_for:
+    - Detailed 8-digit trade data (paid)
+    - Free principal-commodity trade totals
+    - Import and export price indices
+    frequency: Monthly
+    format: Data portal
+    access: partly paid
+    latest: Data to October 2026
+    status: reference
+    checked: Dec 2026
+  - name: UN Comtrade
+    publisher: United Nations Statistics Division
+    url: https://comtrade.un.org/
+    covers: Official trade statistics reported by about 200 countries, monthly and yearly, by product and partner country.
+    why: Puts India's trade next to every other country's, using the same product codes.
+    good_for:
+    - Comparing India's polymer imports with other markets
+    - Finding who else supplies a product worldwide
+    - Trade flows between other countries that affect India
+    frequency: Monthly and annual
+    format: Web, downloads, API
+    access: free (registration); bulk files paid
+    latest: Current months for many countries
+    status: reference
+    checked: Dec 2026
+- id: indicators
+  title: Industrial output, prices and macro indicators
+  intro: Official indices and economic series that put the hydrocarbon data in context.
+  sources:
+  - name: Index of Eight Core Industries
+    publisher: Office of the Economic Adviser, DPIIT
+    url: https://eaindustry.nic.in/
+    covers: 'A monthly output index for eight industries: coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity. The base year was revised to 2022-23.'
+    why: A fast, official read on monthly production growth. Crude oil, natural gas and refinery products are three of its eight industries.
+    good_for:
+    - Monthly growth in oil, gas and refinery output
+    - Comparing oil and gas with the rest of core industry
+    frequency: Monthly
+    format: PDF press release; Excel data
+    access: free
+    latest: October 2026 release
+    status: next
+    checked: Dec 2026
+  - name: Wholesale Price Index (WPI)
+    publisher: Office of the Economic Adviser, DPIIT
+    url: https://eaindustry.nic.in/
+    covers: India's wholesale price indices, now on base year 2022-23. 'Crude petroleum & natural gas' and 'mineral oils' (petroleum products) sit in the Fuel & Power group, and chemicals and plastics in manufactured products. Item-level data from April 2023 is downloadable.
+    why: Shows how oil, gas and chemical prices move inside India in rupees. Released monthly, around the 14th.
+    good_for:
+    - Rupee price trends for fuels and petrochemicals
+    - Comparing domestic and world price moves
+    - Adjusting contracts for inflation
+    frequency: Monthly
+    format: PDF press release; Excel data
+    access: free
+    latest: November 2026 (provisional)
+    status: next
+    checked: Dec 2026
+  - name: Energy Statistics India
+    publisher: Ministry of Statistics & Programme Implementation (MoSPI)
+    url: https://mospi.gov.in/
+    covers: 'The National Statistics Office''s yearly energy compendium: reserves, production, consumption, trade and energy balances for all energy sources, with consumption by end-use sector.'
+    why: The one official place where oil and gas sit alongside coal, power and renewables in consistent units. Shows how big oil and gas are in India's energy mix.
+    good_for:
+    - Share of oil and gas in total energy supply
+    - Energy use by sector over about ten years
+    - Official figures for energy-transition analysis
+    frequency: Annual
+    format: PDF
+    access: free
+    latest: 2026 edition (33rd, March 2026)
+    status: reference
+    checked: Dec 2026
+  - name: RBI Database on Indian Economy (DBIE)
+    publisher: Reserve Bank of India
+    url: https://data.rbi.org.in/DBIE/
+    covers: 'The Reserve Bank''s data portal: exchange rates, inflation, interest rates, balance of payments, banking statistics and the Handbook of Statistics on the Indian Economy, with a data query tool.'
+    why: Most oil and gas prices are quoted in US dollars. The rupee exchange rate (shown on the home page) turns them into what India actually pays.
+    good_for:
+    - Converting $/bbl crude prices into rupees
+    - Inflation and interest rates as economic context
+    - Balance of payments and the oil import bill
+    frequency: Daily to annual
+    format: Web tables, Excel, data query
+    access: free
+    latest: Exchange rate updated daily
+    status: next
+    checked: Dec 2026
+  - name: Open Government Data Platform
+    publisher: data.gov.in (National Informatics Centre)
+    url: https://www.data.gov.in/
+    covers: The government's central catalogue of open datasets from all ministries, with CSV downloads and APIs, including petroleum and petrochemical tables.
+    why: A good place to find official tables already in spreadsheet form, often older or state-level tables that aren't on ministry websites.
+    good_for:
+    - Finding state-level or older energy tables
+    - Automated downloads through the API
+    frequency: Varies by dataset
+    format: CSV, API
+    access: free (registration for API)
+    latest: Varies
+    status: reference
+    checked: Dec 2026
+- id: international
+  title: International benchmarks
+  intro: Global prices and statistics to compare India against.
+  sources:
+  - name: World Bank Commodity Price Data (Pink Sheet)
+    publisher: World Bank
+    url: https://www.worldbank.org/en/research/commodity-markets
+    covers: Monthly and yearly prices (Excel) and a monthly PDF for energy, metals, food and fertiliser commodities, including Brent, Dubai and WTI crude and US, European and Japanese gas, with monthly data from 1960.
+    why: The longest free monthly record of world commodity prices. It shows the global prices that India's own prices follow.
+    good_for:
+    - Brent, Dubai and WTI back to 1960
+    - World gas and LNG prices
+    - Fertiliser and coal prices for related industries
+    frequency: Monthly (early each month)
+    format: Excel, PDF
+    access: free (CC BY)
+    latest: December 2026 release
+    status: in_hub
+    datasets:
+    - global_crude_benchmarks
+    - global_gas_benchmarks
+    checked: Dec 2026
+  - name: U.S. Energy Information Administration (EIA)
+    publisher: EIA
+    url: https://www.eia.gov/
+    covers: 'US government energy data: daily prices, the Short-Term Energy Outlook, international energy data, and country and chokepoint briefs.'
+    why: Free, well-documented data with an API, plus plain explanations of how oil markets work.
+    good_for:
+    - Short-term oil price and demand forecasts
+    - Country analysis briefs, including India
+    - Oil shipping chokepoints such as Hormuz
+    frequency: Daily to annual
+    format: Web, Excel, API
+    access: free
+    latest: Current
+    status: reference
+    checked: Dec 2026
+  - name: Statistical Review of World Energy
+    publisher: Energy Institute
+    url: https://www.energyinst.org/statistical-review
+    covers: Yearly production, consumption, prices, refining and trade for oil, gas, coal, power and other energy sources, plus CO2 emissions, for over 50 countries. Excel tables go back to 1965.
+    why: The standard yearly reference for comparing countries' energy use. Published by the Energy Institute since 2023, after more than 70 years by bp.
+    good_for:
+    - India's oil demand compared with China, the US and others
+    - World refining capacity and trade flows
+    - Long yearly series back to 1965
+    frequency: Annual
+    format: PDF, Excel, interactive charts
+    access: free (email required)
+    latest: 2026 edition (75th)
+    status: reference
+    checked: Dec 2026
+  - name: OPEC Annual Statistical Bulletin
+    publisher: OPEC
+    url: https://asb.opec.org/
+    covers: OPEC's yearly oil data compendium, published since 1965, with interactive tools and downloadable data by region.
+    why: Detailed yearly figures from the producers that supply most of India's crude.
+    good_for:
+    - Reserves and production of India's main suppliers
+    - Where OPEC countries export their crude
+    - World oil demand by region
+    frequency: Annual
+    format: Interactive web, downloads
+    access: free
+    latest: 59th edition
+    status: reference
+    checked: Dec 2026
+- id: power
+  title: Power and renewables (context)
+  intro: Electricity data is already well covered by these platforms, so the hub links to them rather than repeating them.
+  sources:
+  - name: India Climate & Energy Dashboard (ICED)
+    publisher: NITI Aayog with Vasudha Foundation
+    url: https://iced.niti.gov.in/
+    covers: NITI Aayog's data platform on energy (coal, oil, gas, renewables, end use), electricity (generation, distribution, transmission), climate and environment, and the economy. Charts can be downloaded as XLS.
+    why: Puts oil and gas next to electricity, emissions and the economy in one place, built mainly from government sources.
+    good_for:
+    - Oil and gas in the context of the energy transition
+    - State-level power and distribution company data
+    - Quick charts with downloadable data
+    frequency: Varies
+    format: Dashboard, XLS downloads
+    access: free
+    latest: Current
+    status: reference
+    checked: Dec 2026
+  - name: Ember - India electricity data
+    publisher: Ember
+    url: https://ember-energy.org/data/india-electricity-data
+    covers: Generation, capacity, emissions and carbon intensity for 36 Indian states and union territories, monthly and yearly from 2019.
+    why: Clean, regularly updated electricity data under an open licence. Useful context as electricity starts to compete with oil, for example in transport.
+    good_for:
+    - State-level power generation and emissions
+    - Power sector trends alongside fuel demand
+    frequency: Monthly
+    format: CSV
+    access: free (CC BY 4.0)
+    latest: Updated monthly
+    status: reference
+    checked: Dec 2026
+  - name: Central Electricity Authority (CEA)
+    publisher: Ministry of Power
+    url: https://cea.nic.in/
+    covers: 'The power sector''s official reports: daily generation, monthly fuel and generation reports, annual reviews of thermal performance and fuel supply, and live dashboards on capacity and demand.'
+    why: The official source for India's power sector, including the thermal plants that use gas and the fuel they consume.
+    good_for:
+    - Installed capacity and generation by source
+    - Fuel supply and use in power stations
+    - Peak demand by state
+    frequency: Daily to annual
+    format: Dashboards and PDF
+    access: free
+    latest: Current
+    status: reference
+    checked: Dec 2026
