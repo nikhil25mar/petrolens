@@ -1,0 +1,252 @@
+# Plain-language explainers shown on the website.
+#   datasets:  one block per dataset id (shown on that dataset's page)
+#   questions: "Which dataset answers my question?" table on the Guide page
+#   glossary:  terms used across the site (searchable on the Guide page)
+#   conversions: rough rules of thumb (clearly labelled as approximate)
+
+datasets:
+
+  crude_oil_prices:
+    what: >
+      The average price of the crude oil that Indian refineries actually buy. It is a
+      weighted mix of two global benchmarks: Oman/Dubai (heavier, "sour" crude from the
+      Gulf) and Brent Dated (lighter, "sweet" crude). The weights follow the mix of crude
+      Indian refiners process.
+    why: >
+      India imports close to 90% of the crude it refines, so this one number flows into
+      almost everything: the import bill, the rupee, inflation, retail fuel prices, oil
+      company profits and government finances. Since April 2023 it also sets the price of
+      domestic natural gas (10% of the previous month's basket).
+    source: >
+      Published by the Petroleum Planning & Analysis Cell (PPAC) under the Ministry of
+      Petroleum & Natural Gas. PPAC averages the daily prices of each month; the
+      historical file goes back to April 2000.
+    uses:
+      - "Analysts and consultants: track India's real crude cost rather than the headline Brent price."
+      - "Businesses: anticipate changes in fuel, freight and petrochemical input costs."
+      - "Students and researchers: study oil shocks (2008, 2014, 2020, 2026) and their effect on the economy."
+      - "Journalists: put fuel-price and inflation stories in context with official numbers."
+    reading:
+      - "Prices are in US dollars per barrel (one barrel = 159 litres), on an FOB basis: freight and insurance are not included."
+      - "The latest month may be a month-to-date average and will change until the month ends."
+      - "Compare with Brent: when the basket is above Brent, Gulf crudes have become relatively dearer for India."
+    terms: [Indian Basket, Brent, Sweet and sour crude, FOB, Barrel]
+
+  domestic_gas_price:
+    what: >
+      The government-notified price of natural gas produced in India. It has three parts:
+      the formula price, the capped price paid for gas from old ONGC and OIL fields (APM
+      gas), and a separate, higher ceiling for gas from difficult fields such as deepwater
+      and high-pressure/high-temperature reservoirs.
+    why: >
+      This price sets the cost of a lot of everyday energy. APM gas goes first to city gas
+      networks for CNG in vehicles and piped cooking gas (PNG) in homes, and domestic gas
+      also feeds fertiliser and power plants. Changes here show up in CNG and PNG prices,
+      fertiliser subsidies and the revenues of ONGC and Oil India.
+    source: >
+      PPAC publishes a short notification each time the price changes: every six months
+      until March 2023, and every month since April 2023. Every value on this site links
+      back to its notification.
+    uses:
+      - "City gas and CNG businesses: anticipate input-cost changes and retail price revisions."
+      - "Fertiliser and power analysts: estimate feedstock costs and subsidy needs."
+      - "Upstream analysts: model ONGC and OIL revenue, and the economics of new deepwater fields."
+      - "Policy researchers: see how the 2023 formula linked gas prices to crude."
+    reading:
+      - "Prices are in US dollars per million British thermal units (MMBtu) on a gross calorific value (GCV) basis."
+      - "When the formula price is above the cap, APM gas is sold at the cap. That is why the APM line is often flat."
+      - "The difficult-field ceiling is revised every six months and is usually well above the APM price."
+    terms: [MMBtu, GCV, APM gas, HPHT, CGD, CNG and PNG]
+
+  petroleum_consumption:
+    what: >
+      How much of each petroleum product India uses every month: diesel, petrol, LPG,
+      jet fuel, naphtha, bitumen, petcoke and more. It covers sales by oil companies,
+      direct imports by private companies, and sales by export-zone refineries into India.
+    why: >
+      Fuel demand is one of the fastest, most reliable signals of economic activity.
+      Diesel tracks trucking, farming and industry; petrol tracks personal travel; jet fuel
+      tracks air travel; bitumen tracks road building; petcoke tracks cement and industry;
+      LPG tracks household cooking; and naphtha is a feedstock for petrochemicals.
+    source: >
+      PPAC compiles monthly figures from oil companies, customs (DGCI&S) and export-zone
+      data. The historical report goes back to April 1998.
+    uses:
+      - "Analysts and investors: nowcast the economy and forecast fuel demand."
+      - "Oil marketers and logistics firms: size markets and plan for seasonal swings."
+      - "Construction and cement analysts: use bitumen and petcoke as activity indicators."
+      - "Students: study how COVID-19, the monsoon or fuel taxes changed demand."
+    reading:
+      - "Units are thousand tonnes. Rough conversion: one tonne of diesel is about 1,180 litres, one tonne of petrol about 1,350 litres."
+      - "Expect seasonality: diesel and bitumen dip in the monsoon (July to September) and rise after it."
+      - "Recent months are provisional (P) and may be revised."
+    terms: [HSD, MS, ATF, SKO, LPG, Naphtha, Petcoke, Bitumen, FO and LSHS, LDO, Provisional]
+
+  crude_processing:
+    what: >
+      The amount of crude oil India's refineries process each month, grouped by company:
+      Indian Oil, Reliance, BPCL, HPCL, Nayara and others.
+    why: >
+      India is one of the world's largest refiners and a major exporter of fuels.
+      Throughput shows how hard refineries are running, how much crude the country needs
+      to import, and when plants are shut for maintenance or disrupted.
+    source: >
+      PPAC publishes refinery-wise monthly data reported by the oil companies. This site
+      adds each company's refineries together and checks the result against PPAC's own
+      grand total.
+    uses:
+      - "Analysts: estimate refinery utilisation and each company's share of refining."
+      - "Traders and shipping analysts: anticipate crude import and product export volumes."
+      - "Researchers: track new refineries (such as HRRL in Rajasthan) as they start up."
+      - "Investors: spot maintenance shutdowns behind a company's weaker quarter."
+    reading:
+      - "Units are thousand tonnes of crude. One tonne of crude is roughly 7.3 barrels."
+      - "A sudden dip for one company usually means a planned maintenance shutdown at one of its refineries."
+      - "Bina refinery (formerly BORL) is counted with BPCL throughout, as it is now part of BPCL."
+    terms: [Refinery throughput, Barrel, Provisional]
+
+  petroleum_production:
+    what: >
+      How much of each petroleum product India's refineries and gas fractionators make
+      every month: diesel, petrol, jet fuel, naphtha, LPG, fuel oil and more.
+    why: >
+      Comparing production with consumption shows where India has a surplus and where it
+      depends on imports. India makes more diesel, petrol and jet fuel than it uses and
+      exports the rest, while it makes less LPG than it uses and imports the gap. Naphtha
+      and "Others" are key feedstocks for the petrochemical industry.
+    source: >
+      PPAC publishes product-wise monthly production reported by the oil companies. Fuel
+      grades such as BS-IV and BS-VI diesel are combined so each product is one
+      continuous series.
+    uses:
+      - "Analysts: estimate export surpluses and import needs by product."
+      - "Petrochemical analysts: track feedstock supply (naphtha, propylene in 'Others')."
+      - "Researchers: study how refinery output shifted with BS-VI fuel standards."
+      - "Students: learn what one barrel of crude turns into."
+    reading:
+      - "Units are thousand tonnes."
+      - "Production minus consumption gives a rough export surplus (or import need) per product. Stock changes make it approximate."
+      - "'Others' includes petrochemical feedstocks such as propylene, solvents and reformate."
+    terms: [Fractionator, HSD, MS, ATF, Naphtha, LPG, Petcoke, FO and LSHS, Lubes, BS-VI]
+
+  polymer_trade:
+    what: >
+      How much of the three main plastics India imports and exports each month:
+      polyethylene (PE), polypropylene (PP) and PVC, with their value and the average
+      price per tonne.
+    why: >
+      These polymers are the raw material for packaging, pipes, film, containers,
+      furniture and car parts, made by thousands of small Indian manufacturers. India
+      imports far more than it exports, especially PVC, so import volumes and prices tell
+      you about domestic shortages, landed costs and the effect of trade measures such as
+      anti-dumping duties.
+    source: >
+      The Ministry of Commerce & Industry's TradeStat portal, based on customs data,
+      queried for HS codes 3901 (PE), 3902 (PP) and 3904 (PVC). Monthly data starts in
+      January 2018.
+    uses:
+      - "Plastics processors: track landed polymer prices to time purchases."
+      - "Market researchers: estimate demand (production plus imports minus exports)."
+      - "Policy analysts: measure import dependence and the impact of duties."
+      - "Investors: judge the outlook for new Indian polymer plants."
+    reading:
+      - "Switch between volume (tonnes) and unit value ($ per tonne) with the buttons above the chart."
+      - "Unit value is customs value divided by quantity. It tracks landed prices well but is not a quoted market price."
+      - "Values are in nominal US dollars, by calendar month. Recent months may be revised."
+    terms: [PE, PP, PVC, HS code, Unit value, Provisional]
+
+questions:
+  - q: "How much does India pay for its crude oil?"
+    ids: [crude_oil_prices]
+  - q: "Why did CNG or piped gas prices change?"
+    ids: [domestic_gas_price, crude_oil_prices]
+  - q: "Is India's economy speeding up or slowing down?"
+    ids: [petroleum_consumption]
+  - q: "Is road building or construction picking up?"
+    ids: [petroleum_consumption]
+  - q: "How hard are refineries running? Which company refines the most?"
+    ids: [crude_processing]
+  - q: "Does India make enough diesel, petrol or LPG for itself?"
+    ids: [petroleum_production, petroleum_consumption]
+  - q: "How much plastic raw material does India import, and at what price?"
+    ids: [polymer_trade]
+  - q: "Do polymer prices follow crude oil?"
+    ids: [polymer_trade, crude_oil_prices]
+
+glossary:
+  - term: Indian Basket
+    def: "The average price of the crude oil Indian refineries buy: a weighted mix of Oman/Dubai (sour) and Brent Dated (sweet) crude."
+  - term: Brent
+    def: "The main global benchmark price for light, sweet crude oil from the North Sea."
+  - term: Sweet and sour crude
+    def: "Sweet crude has little sulphur and is easier to refine. Sour crude has more sulphur and is usually cheaper."
+  - term: FOB
+    def: "Free on board: the price of a cargo at the loading port, before freight and insurance."
+  - term: Barrel
+    def: "The standard unit for crude oil: 159 litres. One tonne of crude is roughly 7.3 barrels."
+  - term: MMBtu
+    def: "Million British thermal units, the standard unit for pricing natural gas by its energy content."
+  - term: GCV
+    def: "Gross calorific value: the total heat released when the gas is burned. Indian gas prices are quoted on this basis."
+  - term: APM gas
+    def: "Gas from old ONGC and Oil India fields sold at a government-set price, mainly to city gas networks for CNG and piped gas."
+  - term: HPHT
+    def: "High-pressure/high-temperature reservoirs. Gas from these and deepwater fields can be sold at a higher ceiling price."
+  - term: CGD
+    def: "City gas distribution: the networks that supply CNG to vehicles and piped natural gas (PNG) to homes and businesses."
+  - term: CNG and PNG
+    def: "Compressed natural gas for vehicles, and piped natural gas for homes, shops and factories."
+  - term: HSD
+    def: "High-speed diesel, the diesel sold at fuel pumps and used by trucks, buses, tractors and generators."
+  - term: MS
+    def: "Motor spirit, the official name for petrol."
+  - term: ATF
+    def: "Aviation turbine fuel: jet fuel for aircraft."
+  - term: SKO
+    def: "Superior kerosene oil: kerosene, once widely used for lighting and cooking."
+  - term: LPG
+    def: "Liquefied petroleum gas: cooking gas in cylinders, also used in industry and some vehicles."
+  - term: Naphtha
+    def: "A light refinery product used mainly as feedstock for petrochemicals and fertilisers."
+  - term: Petcoke
+    def: "Petroleum coke: a solid by-product of refining, used as fuel by cement plants and other industries."
+  - term: Bitumen
+    def: "The black, sticky product used to build roads, so its demand follows road construction."
+  - term: FO and LSHS
+    def: "Fuel oil and low-sulphur heavy stock: heavy fuels for industrial boilers, furnaces and ships."
+  - term: LDO
+    def: "Light diesel oil, used in some industrial engines and pumps."
+  - term: Lubes
+    def: "Lubricating oils and greases for engines and machinery."
+  - term: Fractionator
+    def: "A plant that separates LPG and other liquids out of natural gas. India's production figures include their output."
+  - term: Refinery throughput
+    def: "The amount of crude oil a refinery processes in a period. Divided by capacity it gives the utilisation rate."
+  - term: BS-VI
+    def: "Bharat Stage VI, India's current fuel and vehicle emission standard since April 2020."
+  - term: PE
+    def: "Polyethylene, the most common plastic: carry bags, film, bottles, pipes. HS code 3901."
+  - term: PP
+    def: "Polypropylene: containers, woven sacks, car parts, furniture. HS code 3902."
+  - term: PVC
+    def: "Polyvinyl chloride: pipes, cables, window frames, flooring. HS code 3904."
+  - term: HS code
+    def: "Harmonized System code: the international product classification used in customs and trade statistics."
+  - term: Unit value
+    def: "Trade value divided by quantity: an average price per tonne derived from customs data."
+  - term: Provisional
+    def: "Marked (P) by the source: a recent figure that may be revised when final data arrive."
+  - term: Financial year
+    def: "India's financial year runs April to March, so 2025-26 means April 2025 to March 2026. This site shows calendar months."
+  - term: PPAC
+    def: "Petroleum Planning & Analysis Cell, the data and analysis arm of India's Ministry of Petroleum & Natural Gas."
+  - term: Index (base = 100)
+    def: "A way to compare series in different units: each is divided by its value in a base month and multiplied by 100."
+
+conversions:
+  - "1 barrel = 159 litres. One tonne of crude oil is roughly 7.3 barrels."
+  - "One tonne of diesel is about 1,180 litres. One tonne of petrol is about 1,350 litres. One tonne of jet fuel is about 1,250 litres."
+  - "One tonne of LPG fills about 70 domestic cylinders of 14.2 kg."
+  - "'000 tonnes means thousand tonnes: 8,000 on a chart is 8 million tonnes."
+  - "Numbers use Indian digit grouping: 2,94,345 is 294,345 (2.94 lakh)."
+  - "These are rules of thumb. Densities vary by grade and temperature."

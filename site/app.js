@@ -216,7 +216,12 @@
         <div class="wrap"><div class="kpi-strip" style="grid-template-columns:repeat(${(tiles.match(/class="kpi"/g) || []).length || 1}, minmax(0, 1fr))">${tiles}</div></div>
       </section>
       <div class="wrap page">
-        <div class="section-head" id="datasets"><div><h2>Datasets</h2>
+        <a class="teaser start" href="#guide">
+          <div><div class="eyebrow">New to energy data?</div>
+          <h2>Start with the guide</h2>
+          <p class="note">How crude, refineries, fuels, gas and plastics fit together, which dataset answers which question, and a glossary of every term.</p></div>
+          <span class="btn primary">Read the guide →</span></a>
+        <div class="section-head" id="datasets" style="margin-top:36px"><div><h2>Datasets</h2>
           <p>Every series is monthly, sourced from official publications and downloadable as CSV.</p></div>
           <div class="hero-actions"><a class="btn primary" href="data/petrolens-data.zip" download>↓ Download all data (zip)</a>
           <a class="btn" href="data/DATA_DICTIONARY.md" target="_blank" rel="noopener">Data dictionary</a></div></div>
@@ -248,7 +253,8 @@
     app.innerHTML = `
       <div class="crumbs"><a href="#">Datasets</a> / ${esc(ds.category)}</div>
       <div class="page-head">
-        <div><h1>${esc(ds.title)}</h1><p class="lede" style="max-width:720px">${esc(ds.description)}</p></div>
+        <div><h1>${esc(ds.title)}</h1><p class="lede" style="max-width:720px">${esc(ds.description)}</p>
+          ${(G.datasets || {})[ds.id] ? `<p class="understand-link"><a href="#dataset-${ds.id}" data-scroll="understand">New to this data? What it means and how to use it ↓</a></p>` : ""}</div>
         <button class="btn primary" id="dl">↓ Download CSV</button>
       </div>
       <dl class="meta-strip">
@@ -267,6 +273,7 @@
         <div class="legend" id="legend"></div>
         <div class="chart-box"><canvas id="chart" aria-label="Chart of ${esc(ds.title)}" role="img"></canvas></div>
       </div>
+      ${explainer(ds)}
       <div class="two-col">
         <div class="panel"><h2>Latest values</h2><div id="latest"></div></div>
         <div class="panel note">
@@ -391,6 +398,87 @@
       state.range = b.dataset.range; document.getElementById("range").innerHTML = rangeButtons(state.range); render();
     });
     render();
+  }
+
+  /* ---------- Explainers and Guide ---------- */
+  const G = HUB.site.guide || {};
+  const glossary = G.glossary || [];
+  const termId = t => "term-" + t.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+
+  function explainer(ds) {
+    const g = (G.datasets || {})[ds.id];
+    if (!g) return "";
+    const known = new Set(glossary.map(x => x.term));
+    return `<section class="explain" id="understand">
+      <h2>Understanding this data</h2>
+      <div class="explain-grid">
+        <div class="explain-card"><h3>What it is</h3><p>${esc(g.what)}</p></div>
+        <div class="explain-card"><h3>Why it matters</h3><p>${esc(g.why)}</p></div>
+        <div class="explain-card"><h3>Where it comes from</h3><p>${esc(g.source)}</p>
+          <p><a href="${esc(ds.source_url)}" target="_blank" rel="noopener">Open the original source ↗</a></p></div>
+        <div class="explain-card"><h3>Who can use it, and how</h3><ul>${(g.uses || []).map(u => {
+          const [who, ...rest] = u.split(": "); return rest.length ? `<li><strong>${esc(who)}:</strong> ${esc(rest.join(": "))}</li>` : `<li>${esc(u)}</li>`;
+        }).join("")}</ul></div>
+      </div>
+      <div class="explain-grid two">
+        <div class="explain-card tint"><h3>Reading the numbers</h3><ul>${(g.reading || []).map(r => `<li>${esc(r)}</li>`).join("")}</ul></div>
+        <div class="explain-card tint"><h3>Terms on this page</h3><dl class="mini-gloss">${(g.terms || []).filter(t => known.has(t)).map(t =>
+          `<div><dt><a href="#guide" data-term="${esc(termId(t))}">${esc(t)}</a></dt><dd>${esc(glossary.find(x => x.term === t).def)}</dd></div>`).join("")}</dl></div>
+      </div>
+    </section>`;
+  }
+
+  function guidePage() {
+    const chain = [
+      ["Crude oil", "Imported mostly from the Gulf and priced off the Indian Basket", ["crude_oil_prices"]],
+      ["Refineries", "Crude is processed into fuels and feedstocks", ["crude_processing"]],
+      ["Fuels and feedstocks", "Diesel, petrol, LPG, jet fuel, naphtha and more", ["petroleum_production", "petroleum_consumption"]],
+      ["Natural gas", "Domestic gas priced by government formula, used for CNG, piped gas, fertiliser and power", ["domestic_gas_price"]],
+      ["Polymers", "Naphtha and gas become plastics like PE, PP and PVC. India imports a large share", ["polymer_trade"]],
+    ];
+    const dsLink = id => byId[id] ? `<a href="#dataset-${id}">${esc(byId[id].title)}</a>` : "";
+    app.innerHTML = `
+      <section class="hero">
+        <div class="eyebrow">Guide</div>
+        <h1>How to read India's oil and gas data</h1>
+        <p class="lede">New to energy data? Start here: how the pieces fit together, which dataset answers which
+        question, and what the jargon means.</p>
+      </section>
+      <section class="panel">
+        <h2>The value chain, from crude to plastics</h2>
+        <ol class="chain">${chain.map(([t, d, ids], i) => `<li><span class="chain-n">${i + 1}</span><div><strong>${esc(t)}</strong>
+          <p>${esc(d)}</p><p class="chain-ds">${ids.map(dsLink).filter(Boolean).join(" · ")}</p></div></li>`).join("")}</ol>
+      </section>
+      <section class="panel">
+        <h2>Which dataset answers my question?</h2>
+        <table class="data"><thead><tr><th>If you want to know…</th><th>Look at</th></tr></thead><tbody>
+        ${(G.questions || []).map(q => `<tr><td>${esc(q.q)}</td><td>${q.ids.map(dsLink).filter(Boolean).join("<br>")}</td></tr>`).join("")}
+        </tbody></table>
+      </section>
+      <section class="panel" id="glossary">
+        <div class="controls"><h2 style="margin:0">Glossary</h2>
+          <input id="gloss-q" class="btn" type="search" placeholder="Search, e.g. APM" aria-label="Search the glossary" style="min-width:260px"></div>
+        <dl class="gloss" id="gloss-list">${glossary.map(x => `<div id="${termId(x.term)}"><dt>${esc(x.term)}</dt><dd>${esc(x.def)}</dd></div>`).join("")}</dl>
+        <p class="note" id="gloss-empty" hidden>No matching term. Try another word.</p>
+      </section>
+      <div class="two-col">
+        <section class="panel"><h2>Units and rules of thumb</h2><ul class="note">${(G.conversions || []).map(c => `<li>${esc(c)}</li>`).join("")}</ul></section>
+        <section class="panel"><h2>Good practice</h2><ul class="note">
+          <li>Recent months are often provisional: check the source again before quoting a final number.</li>
+          <li>Indian sources use the April–March financial year. This site shows calendar months.</li>
+          <li>Each dataset page explains breaks in a series, for example a change in a price formula.</li>
+          <li>When you use the data, cite Petrolens and the original government source.</li>
+        </ul></section>
+      </div>`;
+    const q = document.getElementById("gloss-q");
+    q.addEventListener("input", () => {
+      const v = q.value.trim().toLowerCase(); let shown = 0;
+      document.querySelectorAll("#gloss-list > div").forEach(d => { const hit = !v || d.innerText.toLowerCase().includes(v); d.hidden = !hit; shown += hit; });
+      document.getElementById("gloss-empty").hidden = shown > 0;
+    });
+    const t = sessionStorage.getItem("jumpTerm");
+    if (t) { sessionStorage.removeItem("jumpTerm"); const el = document.getElementById(t);
+      if (el) { setTimeout(() => { el.scrollIntoView({ block: "center" }); el.classList.add("flash"); }, 50); } }
   }
 
   /* ---------- Sources directory ---------- */
@@ -526,8 +614,9 @@
     else if (page === "value-chain") valueChain();
     else if (page === "about") about();
     else if (page === "sources") sourcesPage();
+    else if (page === "guide") guidePage();
     else home();
-    const titles = { "value-chain": "Value chain", sources: "Sources", about: "About & method" };
+    const titles = { "value-chain": "Value chain", sources: "Sources", about: "About & method", guide: "Guide & glossary" };
     const dsTitle = page === "dataset" && byId[arg] ? byId[arg].title : null;
     document.title = (dsTitle || titles[page]) ? `${dsTitle || titles[page]} · ${HUB.site.name}` : HUB.site.name;
     if (page !== "datasets") window.scrollTo(0, 0);
@@ -549,6 +638,12 @@
   }
   document.getElementById("footer-updated").textContent = `Data built ${HUB.site.generated_at}`;
   document.getElementById("footer-ds").innerHTML = HUB.datasets.map(d => `<li><a href="#dataset-${d.id}">${esc(d.title)}</a></li>`).join("");
+  document.addEventListener("click", e => {
+    const a = e.target.closest("a[data-term], a[data-scroll]");
+    if (!a) return;
+    if (a.dataset.term) sessionStorage.setItem("jumpTerm", a.dataset.term);
+    if (a.dataset.scroll) { e.preventDefault(); document.getElementById(a.dataset.scroll)?.scrollIntoView({ behavior: "smooth" }); }
+  });
   window.addEventListener("hashchange", route);
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", route);
   route();

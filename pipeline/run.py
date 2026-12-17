@@ -163,7 +163,9 @@ def main(argv=None):
         return 1
     sources_file = ROOT / "config" / "sources.yaml"
     sources = yaml.safe_load(sources_file.read_text(encoding="utf-8"))["sections"] if sources_file.exists() else []
-    site = dict(config["site"], sources=sources, generated_at=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+    guide_file = ROOT / "config" / "guide.yaml"
+    guide = yaml.safe_load(guide_file.read_text(encoding="utf-8")) if guide_file.exists() else {}
+    site = dict(config["site"], sources=sources, guide=guide, generated_at=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
                 is_sample=args.sample)
     (SITE_DATA / "catalog.json").write_text(json.dumps({"site": site, "datasets": catalogue}, indent=2))
     # bundle.js lets the site work by simply opening index.html - no server needed.
