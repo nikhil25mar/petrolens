@@ -9,7 +9,7 @@ The **cleaned datasets** published by this project (the CSV and JSON files in
 You may share and adapt them for any purpose, including commercially, as long as you
 give credit. Please cite **both** this project and the original source:
 
-> India Hydrocarbon Data Hub (Nikhil Ranjan), https://nikhil25mar.github.io/india-hydrocarbon-data/ —
+> Petrolens (Nikhil Ranjan), https://nikhil25mar.github.io/petrolens/ —
 > based on data from the Petroleum Planning & Analysis Cell (PPAC), Ministry of Petroleum &
 > Natural Gas, and the Ministry of Commerce & Industry (TradeStat), Government of India.
 

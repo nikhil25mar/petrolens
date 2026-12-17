@@ -1,4 +1,4 @@
-/* India Hydrocarbon Data Hub - front end.
+/* Petrolens - front end.
    Reads window.HUB (written by the pipeline into data/bundle.js) and renders
    pages by URL hash: #/  #dataset-<id>  #value-chain  #about            */
 (() => {
@@ -218,7 +218,7 @@
       <div class="wrap page">
         <div class="section-head" id="datasets"><div><h2>Datasets</h2>
           <p>Every series is monthly, sourced from official publications and downloadable as CSV.</p></div>
-          <div class="hero-actions"><a class="btn primary" href="data/india-hydrocarbon-data.zip" download>↓ Download all data (zip)</a>
+          <div class="hero-actions"><a class="btn primary" href="data/petrolens-data.zip" download>↓ Download all data (zip)</a>
           <a class="btn" href="data/DATA_DICTIONARY.md" target="_blank" rel="noopener">Data dictionary</a></div></div>
         ${catalogue}
         ${sourcesTeaser()}
@@ -500,9 +500,9 @@
         <td><a href="${esc(d.source_url)}" target="_blank" rel="noopener">${esc(d.source)}</a></td><td>${esc(d.frequency)}</td></tr>`).join("")}
       </tbody></table>
       <h2>Use the data</h2>
-      <p><a href="data/india-hydrocarbon-data.zip" download>Download every dataset as one zip</a> (CSV files, data dictionary
+      <p><a href="data/petrolens-data.zip" download>Download every dataset as one zip</a> (CSV files, data dictionary
       and source lists), or use the permanent CSV links in Python, R or Excel, for example
-      <code>https://nikhil25mar.github.io/india-hydrocarbon-data/data/crude_oil_prices.csv</code>.</p>
+      <code>https://nikhil25mar.github.io/petrolens/data/crude_oil_prices.csv</code>.</p>
       <h2>Licence</h2><p>${esc(HUB.site.licence)}. Code is MIT-licensed. Please cite this hub and the original source.</p>
       <h2>Disclaimer</h2><p>This is an independent project. It is not an official Government of India website and is not
       affiliated with PPAC, the Ministry of Petroleum &amp; Natural Gas or the Ministry of Commerce &amp; Industry. Figures are

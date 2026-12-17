@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this data or code, please cite it as below, and also cite the original government source."
-title: "India Hydrocarbon Data Hub"
+title: "Petrolens"
 abstract: "Clean, open, monthly data on India's oil, gas and petrochemical value chain, compiled from PPAC and Ministry of Commerce & Industry publications."
 authors:
   - family-names: Ranjan
     given-names: Nikhil
-repository-code: "https://github.com/nikhil25mar/india-hydrocarbon-data"
-url: "https://nikhil25mar.github.io/india-hydrocarbon-data/"
+repository-code: "https://github.com/nikhil25mar/petrolens"
+url: "https://nikhil25mar.github.io/petrolens/"
 license: MIT
 keywords: [india, energy, oil-and-gas, petrochemicals, open-data, natural-gas, crude-oil]
 type: dataset

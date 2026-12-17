@@ -1,4 +1,4 @@
-# India Hydrocarbon Data Hub
+# Petrolens
 
 Clean, open, monthly data on India's oil, gas and petrochemical value chain:
 crude and gas prices, petroleum consumption, refinery output and polymer trade.
@@ -76,12 +76,12 @@ If it fails, the manual route above always works.
 
 ## Putting it online (GitHub Pages, free)
 
-1. Create a new **public** repository on GitHub, e.g. `india-hydrocarbon-data`.
+1. Create a new **public** repository on GitHub, e.g. `petrolens`.
 2. Upload this whole folder (keep the `.github` folder; it's hidden on Mac/Linux).
    ```bash
    git init && git add . && git commit -m "First version"
    git branch -M main
-   git remote add origin https://github.com/<your-username>/india-hydrocarbon-data.git
+   git remote add origin https://github.com/<your-username>/petrolens.git
    git push -u origin main
    ```
 3. In the repository go to **Settings → Pages → Source** and choose **GitHub Actions**.

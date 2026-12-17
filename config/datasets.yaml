@@ -1,9 +1,9 @@
-# Dataset catalogue for India Hydrocarbon Data Hub.
+# Dataset catalogue for Petrolens.
 # Each entry tells the pipeline where raw files live, how to parse them,
 # and what to show on the website. Add a dataset by adding an entry here.
 
 site:
-  name: India Hydrocarbon Data Hub
+  name: Petrolens
   tagline: Clean, open data on India's oil, gas and petrochemical value chain
   maintainer: Nikhil Ranjan
   # Shown in the "Built by" section and the footer. Leave linkedin empty to hide the link.

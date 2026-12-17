@@ -82,7 +82,7 @@ def write_downloads(catalogue: list, site: dict, data_root: Path) -> None:
     (SITE_DATA / "DATA_DICTIONARY.md").write_text("\n".join(lines), encoding="utf-8")
     (ROOT / "DATA_DICTIONARY.md").write_text("\n".join(lines), encoding="utf-8")
 
-    zpath = SITE_DATA / "india-hydrocarbon-data.zip"
+    zpath = SITE_DATA / "petrolens-data.zip"
     with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
         for d in catalogue:
             z.write(SITE_DATA / f"{d['id']}.csv", f"{d['id']}.csv")
