@@ -51,16 +51,17 @@ jobs:
           python -m pipeline.run
           echo "sample=false" >> "$GITHUB_OUTPUT"
 
-      - name: Save new raw files and built data
-        # Sample builds are never saved back, so the repository only ever stores real data.
+      - name: Save newly downloaded source files
+        # Only source files fetched by the auto-downloader are saved back. The website
+        # data in site/data is rebuilt on every run, so it is not committed from here.
         if: steps.build.outputs.sample == 'false'
         run: |
           git config user.name "data-bot"
           git config user.email "data-bot@users.noreply.github.com"
-          git add data site/data
+          git add data/raw
           if ! git diff --cached --quiet; then
-            git commit -m "Data update $(date +%Y-%m-%d)"
-            git pull --rebase origin main
+            git commit -m "New source files $(date +%Y-%m-%d)"
+            git pull --rebase --autostash origin main
             git push origin HEAD:main
           fi
 
