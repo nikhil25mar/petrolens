@@ -44,15 +44,28 @@ jobs:
           python -m pipeline.fetch_ppac
 
       - name: Build data
+        id: build
         # Falls back to sample data (with the warning banner) until real files are added.
-        run: python -m pipeline.run || python -m pipeline.run --sample
+        run: |
+          if python -m pipeline.run; then
+            echo "sample=false" >> "$GITHUB_OUTPUT"
+          else
+            python -m pipeline.run --sample
+            echo "sample=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Save new raw files and built data
+        # Sample builds are never saved back, so the repository only ever stores real data.
+        if: steps.build.outputs.sample == 'false'
         run: |
           git config user.name "data-bot"
           git config user.email "data-bot@users.noreply.github.com"
           git add data site/data
-          git diff --cached --quiet || git commit -m "Data update $(date +%Y-%m-%d)" && git push
+          if ! git diff --cached --quiet; then
+            git commit -m "Data update $(date +%Y-%m-%d)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
 
       - uses: actions/upload-pages-artifact@v3
         with:
