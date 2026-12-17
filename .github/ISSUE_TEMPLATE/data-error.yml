@@ -1,0 +1,27 @@
+name: Report a data error
+description: A number on the site doesn't match the original source
+labels: ["data error"]
+body:
+  - type: input
+    id: dataset
+    attributes: {label: Dataset, placeholder: "e.g. Consumption of petroleum products"}
+    validations: {required: true}
+  - type: input
+    id: where
+    attributes: {label: Series and month, placeholder: "e.g. HSD (Diesel), March 2026"}
+    validations: {required: true}
+  - type: input
+    id: site_value
+    attributes: {label: Value shown on the site}
+    validations: {required: true}
+  - type: input
+    id: source_value
+    attributes: {label: Value in the original source}
+    validations: {required: true}
+  - type: input
+    id: source_link
+    attributes: {label: Link to the original source}
+    validations: {required: true}
+  - type: textarea
+    id: notes
+    attributes: {label: Anything else?}

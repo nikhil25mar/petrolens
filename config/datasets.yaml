@@ -22,7 +22,7 @@ site:
 datasets:
 
   - id: crude_oil_prices
-    title: International crude oil prices
+    title: Indian Basket crude oil price
     category: Prices
     unit: "$/bbl"
     frequency: Monthly
@@ -55,11 +55,17 @@ datasets:
     file: manual/domestic_gas_price.csv
     chart: step          # prices change in steps, so draw them as steps
     how_to_update: >
-      Each month PPAC publishes a one-page PDF notification. Add one row per
-      series to data/manual/domestic_gas_price.csv (month, series, value).
+      Each month PPAC publishes a one-page PDF notification. Add the month's rows to
+      data/manual/domestic_gas_price.csv and the PDF link to domestic_gas_price_sources.csv.
     description: >
-      Government-notified price for domestic (APM) gas, and the price ceiling
-      for gas from difficult fields (deepwater, high-pressure/high-temperature).
+      Government-notified domestic gas price since November 2014, the capped price paid
+      for gas from legacy ONGC/OIL fields (APM), and the ceiling price for gas from
+      difficult fields (deepwater, high-pressure/high-temperature).
+    notes:
+      - Until March 2023 the price was revised every six months. From April 2023 it is set monthly at 10% of the previous month's Indian Basket crude price.
+      - The APM price is the formula price capped at $6.50 (April 2023 to March 2025), $6.75 (2025-26) and $7.00 (from April 2026).
+      - April 2023 shows the price from 8 April under the new formula ($7.92). PPAC notified $9.16 for 1 to 7 April under the old method.
+      - Every value links back to its PPAC notification in data/manual/domestic_gas_price_sources.csv.
 
   - id: petroleum_consumption
     title: Consumption of petroleum products
@@ -151,13 +157,17 @@ datasets:
     unit: "tonnes"
     frequency: Monthly
     source: Ministry of Commerce & Industry, TradeStat (HS 3901, 3902, 3904)
-    source_url: https://tradestat.commerce.gov.in/
+    source_url: https://tradestat.commerce.gov.in/meidb/commoditywise_import
     parser: polymer_trade_csv
     file: manual/polymer_trade.csv
     how_to_update: >
-      In TradeStat, look up monthly imports and exports for HS codes 3901
-      (polyethylene), 3902 (polypropylene) and 3904 (PVC). Add one row per
-      month, product and flow to data/manual/polymer_trade.csv.
+      In TradeStat's monthly data bank (MEIDB), query commodity-wise imports and exports
+      for HS 3901, 3902 and 3904 at 4-digit level, as quantity and as US$ million, and add
+      the new month's rows to data/manual/polymer_trade.csv.
     description: >
-      Monthly import and export volumes of India's three main commodity
-      polymers, with average unit value in $/tonne.
+      Monthly import and export volumes of India's three main commodity polymers since
+      January 2018, with the average customs value per tonne ($/t).
+    notes:
+      - HS 3901 is polyethylene (PE), 3902 polypropylene and other olefin polymers (PP), and 3904 PVC and other halogenated olefin polymers, all in primary forms.
+      - Unit values ($/t) are customs value divided by quantity. They track landed prices well but are not quoted market prices. PVC exports are small, specialty-heavy volumes, so their unit value runs far above imports.
+      - TradeStat revises recent months. Where a month appears in two downloads, the later (revised) figure is kept.

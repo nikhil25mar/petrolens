@@ -60,6 +60,38 @@ def check(df: pd.DataFrame, cfg: dict) -> list[str]:
     return warnings
 
 
+def write_downloads(catalogue: list, site: dict, data_root: Path) -> None:
+    """Write DATA_DICTIONARY.md and a zip with every dataset, for one-click download."""
+    import zipfile
+    lines = [f"# {site['name']} - data dictionary", "",
+             f"Built {site['generated_at']}. Every CSV has the columns:", "",
+             "| Column | Meaning |", "|---|---|",
+             "| `month` | Calendar month, `YYYY-MM` |",
+             "| `series` | The line on the chart: a product, company or price type |",
+             "| `value` | The number, as published by the source |",
+             "| `unit` | Unit of `value` |", ""]
+    for d in catalogue:
+        lines += [f"## {d['title']}  (`{d['id']}.csv`)", "", d["description"].strip(), "",
+                  f"- **Source:** {d['source']} - {d['source_url']}",
+                  f"- **Unit:** {d['unit']}  ·  **Frequency:** {d['frequency']}  ·  "
+                  f"**Coverage:** {d['first_month']} to {d['latest_month']}",
+                  "- **Series:** " + ", ".join(s["series"] for s in d["series"])]
+        lines += [f"- {n}" for n in (d.get("notes") or [])]
+        lines.append("")
+    lines += ["## Licence", "", site["licence"] + ". See DATA_LICENSE.md. Please cite the original source too."]
+    (SITE_DATA / "DATA_DICTIONARY.md").write_text("\n".join(lines), encoding="utf-8")
+    (ROOT / "DATA_DICTIONARY.md").write_text("\n".join(lines), encoding="utf-8")
+
+    zpath = SITE_DATA / "india-hydrocarbon-data.zip"
+    with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
+        for d in catalogue:
+            z.write(SITE_DATA / f"{d['id']}.csv", f"{d['id']}.csv")
+        z.write(SITE_DATA / "DATA_DICTIONARY.md", "DATA_DICTIONARY.md")
+        for extra in [ROOT / "DATA_LICENSE.md", *sorted((data_root / "manual").glob("*_sources.csv"))]:
+            if extra.exists():
+                z.write(extra, extra.name)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--sample", action="store_true", help="build from generated sample data")
@@ -135,6 +167,7 @@ def main(argv=None):
     # bundle.js lets the site work by simply opening index.html - no server needed.
     (SITE_DATA / "bundle.js").write_text(
         "window.HUB = " + json.dumps({"site": site, "datasets": catalogue, "data": payload}) + ";\n")
+    write_downloads(catalogue, site, data_root)
     print(f"\nWrote {len(catalogue)} datasets to site/data/"
           + (f"  ({problems} problem(s) - see above)" if problems else ""))
     return 0

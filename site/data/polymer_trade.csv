@@ -1,0 +1,1261 @@
+month,series,value,unit
+2018-01,PE exports,80817.4,tonnes
+2018-02,PE exports,52425.4,tonnes
+2018-03,PE exports,85587.4,tonnes
+2018-04,PE exports,78791.5,tonnes
+2018-05,PE exports,73905.5,tonnes
+2018-06,PE exports,60147.5,tonnes
+2018-07,PE exports,71522.0,tonnes
+2018-08,PE exports,107048.4,tonnes
+2018-09,PE exports,109020.3,tonnes
+2018-10,PE exports,94494.3,tonnes
+2018-11,PE exports,124140.4,tonnes
+2018-12,PE exports,106246.4,tonnes
+2019-01,PE exports,107800.8,tonnes
+2019-02,PE exports,97235.2,tonnes
+2019-03,PE exports,99954.5,tonnes
+2019-04,PE exports,74288.3,tonnes
+2019-05,PE exports,97413.2,tonnes
+2019-06,PE exports,93029.3,tonnes
+2019-07,PE exports,96449.1,tonnes
+2019-08,PE exports,89571.4,tonnes
+2019-09,PE exports,80024.7,tonnes
+2019-10,PE exports,82742.7,tonnes
+2019-11,PE exports,121862.2,tonnes
+2019-12,PE exports,82579.2,tonnes
+2020-01,PE exports,68886.9,tonnes
+2020-02,PE exports,77642.9,tonnes
+2020-03,PE exports,59571.4,tonnes
+2020-04,PE exports,147073.4,tonnes
+2020-05,PE exports,170911.3,tonnes
+2020-06,PE exports,105558.0,tonnes
+2020-07,PE exports,103332.8,tonnes
+2020-08,PE exports,108533.6,tonnes
+2020-09,PE exports,83866.0,tonnes
+2020-10,PE exports,69054.7,tonnes
+2020-11,PE exports,31787.8,tonnes
+2020-12,PE exports,31368.8,tonnes
+2021-01,PE exports,60699.9,tonnes
+2021-02,PE exports,56113.8,tonnes
+2021-03,PE exports,45031.4,tonnes
+2021-04,PE exports,37696.4,tonnes
+2021-05,PE exports,69931.8,tonnes
+2021-06,PE exports,90544.4,tonnes
+2021-07,PE exports,66449.7,tonnes
+2021-08,PE exports,37007.6,tonnes
+2021-09,PE exports,30263.8,tonnes
+2021-10,PE exports,33682.2,tonnes
+2021-11,PE exports,41173.6,tonnes
+2021-12,PE exports,45179.8,tonnes
+2022-01,PE exports,41767.2,tonnes
+2022-02,PE exports,44034.5,tonnes
+2022-03,PE exports,37469.7,tonnes
+2022-04,PE exports,25855.5,tonnes
+2022-05,PE exports,19903.1,tonnes
+2022-06,PE exports,25569.2,tonnes
+2022-07,PE exports,31218.4,tonnes
+2022-08,PE exports,37329.1,tonnes
+2022-09,PE exports,17420.6,tonnes
+2022-10,PE exports,22029.3,tonnes
+2022-11,PE exports,32205.7,tonnes
+2022-12,PE exports,25619.9,tonnes
+2023-01,PE exports,19578.2,tonnes
+2023-02,PE exports,21528.1,tonnes
+2023-03,PE exports,33008.1,tonnes
+2023-04,PE exports,29340.5,tonnes
+2023-05,PE exports,25013.8,tonnes
+2023-06,PE exports,27551.6,tonnes
+2023-07,PE exports,30981.1,tonnes
+2023-08,PE exports,28057.4,tonnes
+2023-09,PE exports,31102.6,tonnes
+2023-10,PE exports,54391.8,tonnes
+2023-11,PE exports,57773.1,tonnes
+2023-12,PE exports,47184.6,tonnes
+2024-01,PE exports,36453.5,tonnes
+2024-02,PE exports,45034.8,tonnes
+2024-03,PE exports,42141.5,tonnes
+2024-04,PE exports,32395.0,tonnes
+2024-05,PE exports,45343.5,tonnes
+2024-06,PE exports,35590.7,tonnes
+2024-07,PE exports,34686.1,tonnes
+2024-08,PE exports,43969.5,tonnes
+2024-09,PE exports,31702.7,tonnes
+2024-10,PE exports,63728.2,tonnes
+2024-11,PE exports,64423.5,tonnes
+2024-12,PE exports,47851.2,tonnes
+2025-01,PE exports,39336.6,tonnes
+2025-02,PE exports,30189.2,tonnes
+2025-03,PE exports,32394.9,tonnes
+2025-04,PE exports,26378.9,tonnes
+2025-05,PE exports,37051.7,tonnes
+2025-06,PE exports,34377.4,tonnes
+2025-07,PE exports,43519.0,tonnes
+2025-08,PE exports,31813.4,tonnes
+2025-09,PE exports,30324.9,tonnes
+2025-10,PE exports,36477.3,tonnes
+2025-11,PE exports,38470.2,tonnes
+2025-12,PE exports,31779.9,tonnes
+2026-01,PE exports,31107.2,tonnes
+2026-02,PE exports,22911.7,tonnes
+2026-03,PE exports,19265.6,tonnes
+2026-04,PE exports,26273.2,tonnes
+2026-05,PE exports,38280.9,tonnes
+2026-06,PE exports,32393.6,tonnes
+2026-07,PE exports,28676.6,tonnes
+2026-08,PE exports,30286.2,tonnes
+2026-09,PE exports,36739.4,tonnes
+2018-01,PE exports $/t,1161.0123562500155,tonnes
+2018-02,PE exports $/t,1169.089792352562,tonnes
+2018-03,PE exports $/t,1176.691896237063,tonnes
+2018-04,PE exports $/t,1181.8533725084558,tonnes
+2018-05,PE exports $/t,1193.4159162714548,tonnes
+2018-06,PE exports $/t,1219.003283594497,tonnes
+2018-07,PE exports $/t,1210.6764352227287,tonnes
+2018-08,PE exports $/t,1132.1981458854127,tonnes
+2018-09,PE exports $/t,1116.5810404117399,tonnes
+2018-10,PE exports $/t,1135.2007475583182,tonnes
+2018-11,PE exports $/t,1144.8327861034763,tonnes
+2018-12,PE exports $/t,1036.5527679055479,tonnes
+2019-01,PE exports $/t,1006.1149824491098,tonnes
+2019-02,PE exports $/t,1018.4583360758244,tonnes
+2019-03,PE exports $/t,1033.8704110370218,tonnes
+2019-04,PE exports $/t,1031.2525660164522,tonnes
+2019-05,PE exports $/t,1048.1125761190476,tonnes
+2019-06,PE exports $/t,993.450450556975,tonnes
+2019-07,PE exports $/t,948.1685158285561,tonnes
+2019-08,PE exports $/t,921.0529253757338,tonnes
+2019-09,PE exports $/t,892.8493327685078,tonnes
+2019-10,PE exports $/t,871.7385340338182,tonnes
+2019-11,PE exports $/t,849.9764488085723,tonnes
+2019-12,PE exports $/t,852.2727272727273,tonnes
+2020-01,PE exports $/t,840.0726408068879,tonnes
+2020-02,PE exports $/t,864.0841596591575,tonnes
+2020-03,PE exports $/t,853.4296659135088,tonnes
+2020-04,PE exports $/t,721.6804670321078,tonnes
+2020-05,PE exports $/t,713.5865211954973,tonnes
+2020-06,PE exports $/t,733.2461774569431,tonnes
+2020-07,PE exports $/t,762.0039329235248,tonnes
+2020-08,PE exports $/t,820.4832420559163,tonnes
+2020-09,PE exports $/t,854.3390646984475,tonnes
+2020-10,PE exports $/t,878.144427533535,tonnes
+2020-11,PE exports $/t,1017.6860304896848,tonnes
+2020-12,PE exports $/t,1008.9643212363877,tonnes
+2021-01,PE exports $/t,993.7413405952892,tonnes
+2021-02,PE exports $/t,1124.1441499239045,tonnes
+2021-03,PE exports $/t,1209.3783448882334,tonnes
+2021-04,PE exports $/t,1448.4141721755923,tonnes
+2021-05,PE exports $/t,1299.122859700451,tonnes
+2021-06,PE exports $/t,1233.6489059511136,tonnes
+2021-07,PE exports $/t,1214.1514559132697,tonnes
+2021-08,PE exports $/t,1312.4331218452426,tonnes
+2021-09,PE exports $/t,1372.9273918014262,tonnes
+2021-10,PE exports $/t,1342.8457761072616,tonnes
+2021-11,PE exports $/t,1391.9113218178638,tonnes
+2021-12,PE exports $/t,1433.3839459227354,tonnes
+2022-01,PE exports $/t,1373.8052826141088,tonnes
+2022-02,PE exports $/t,1363.0221757939796,tonnes
+2022-03,PE exports $/t,1443.5664016525354,tonnes
+2022-04,PE exports $/t,1600.8199415984993,tonnes
+2022-05,PE exports $/t,1730.8861433646016,tonnes
+2022-06,PE exports $/t,1680.92861724262,tonnes
+2022-07,PE exports $/t,1569.9074904543475,tonnes
+2022-08,PE exports $/t,1378.817062291885,tonnes
+2022-09,PE exports $/t,1633.1240026175908,tonnes
+2022-10,PE exports $/t,1578.352466941755,tonnes
+2022-11,PE exports $/t,1298.5279003406229,tonnes
+2022-12,PE exports $/t,1253.7129340863935,tonnes
+2023-01,PE exports $/t,1337.201581350686,tonnes
+2023-02,PE exports $/t,1360.082868437066,tonnes
+2023-03,PE exports $/t,1282.7154546914244,tonnes
+2023-04,PE exports $/t,1313.2018881750482,tonnes
+2023-05,PE exports $/t,1334.0635968945141,tonnes
+2023-06,PE exports $/t,1243.1219965446653,tonnes
+2023-07,PE exports $/t,1141.6637885678688,tonnes
+2023-08,PE exports $/t,1184.0013686228945,tonnes
+2023-09,PE exports $/t,1141.0621620057489,tonnes
+2023-10,PE exports $/t,1080.6776021385576,tonnes
+2023-11,PE exports $/t,1016.5630717410006,tonnes
+2023-12,PE exports $/t,1059.8797065144136,tonnes
+2024-01,PE exports $/t,1132.6758747445376,tonnes
+2024-02,PE exports $/t,1110.9186673417,tonnes
+2024-03,PE exports $/t,1124.3073929499424,tonnes
+2024-04,PE exports $/t,1172.094459021454,tonnes
+2024-05,PE exports $/t,1111.2948934246365,tonnes
+2024-06,PE exports $/t,1136.5328583028713,tonnes
+2024-07,PE exports $/t,1171.9391917799926,tonnes
+2024-08,PE exports $/t,1108.9505225212931,tonnes
+2024-09,PE exports $/t,1172.139912373394,tonnes
+2024-10,PE exports $/t,1001.5974089963313,tonnes
+2024-11,PE exports $/t,1036.2678215247543,tonnes
+2024-12,PE exports $/t,1099.8679238974155,tonnes
+2025-01,PE exports $/t,1101.7729036063106,tonnes
+2025-02,PE exports $/t,1138.8178553919945,tonnes
+2025-03,PE exports $/t,1183.2109375241164,tonnes
+2025-04,PE exports $/t,1219.9144012828435,tonnes
+2025-05,PE exports $/t,1126.2641120380442,tonnes
+2025-06,PE exports $/t,1132.43002670359,tonnes
+2025-07,PE exports $/t,1060.4563523978034,tonnes
+2025-08,PE exports $/t,1158.9456015389742,tonnes
+2025-09,PE exports $/t,1146.5825114015215,tonnes
+2025-10,PE exports $/t,1066.1425050647936,tonnes
+2025-11,PE exports $/t,1099.0324978814772,tonnes
+2025-12,PE exports $/t,1129.0155098033663,tonnes
+2026-01,PE exports $/t,1100.388334533484,tonnes
+2026-02,PE exports $/t,1182.8017999537353,tonnes
+2026-03,PE exports $/t,1332.426708745121,tonnes
+2026-04,PE exports $/t,1639.3130642632036,tonnes
+2026-05,PE exports $/t,1609.157569440635,tonnes
+2026-06,PE exports $/t,1654.9565346241234,tonnes
+2026-07,PE exports $/t,1582.8236262318408,tonnes
+2026-08,PE exports $/t,1401.2982810653036,tonnes
+2026-09,PE exports $/t,1293.9786713990973,tonnes
+2018-01,PE imports,146448.9,tonnes
+2018-02,PE imports,142985.5,tonnes
+2018-03,PE imports,172382.9,tonnes
+2018-04,PE imports,145475.7,tonnes
+2018-05,PE imports,144816.2,tonnes
+2018-06,PE imports,144276.9,tonnes
+2018-07,PE imports,147434.8,tonnes
+2018-08,PE imports,162927.0,tonnes
+2018-09,PE imports,152914.9,tonnes
+2018-10,PE imports,158268.0,tonnes
+2018-11,PE imports,140056.9,tonnes
+2018-12,PE imports,138430.4,tonnes
+2019-01,PE imports,167116.2,tonnes
+2019-02,PE imports,142336.9,tonnes
+2019-03,PE imports,171137.4,tonnes
+2019-04,PE imports,175668.1,tonnes
+2019-05,PE imports,176156.2,tonnes
+2019-06,PE imports,155217.4,tonnes
+2019-07,PE imports,144042.7,tonnes
+2019-08,PE imports,160485.4,tonnes
+2019-09,PE imports,140903.3,tonnes
+2019-10,PE imports,141558.7,tonnes
+2019-11,PE imports,149597.3,tonnes
+2019-12,PE imports,134924.2,tonnes
+2020-01,PE imports,172268.0,tonnes
+2020-02,PE imports,170918.6,tonnes
+2020-03,PE imports,145357.2,tonnes
+2020-04,PE imports,107974.0,tonnes
+2020-05,PE imports,147099.9,tonnes
+2020-06,PE imports,131975.4,tonnes
+2020-07,PE imports,168495.4,tonnes
+2020-08,PE imports,154143.5,tonnes
+2020-09,PE imports,179305.6,tonnes
+2020-10,PE imports,186347.3,tonnes
+2020-11,PE imports,171671.5,tonnes
+2020-12,PE imports,194661.0,tonnes
+2021-01,PE imports,210983.8,tonnes
+2021-02,PE imports,175706.5,tonnes
+2021-03,PE imports,181299.9,tonnes
+2021-04,PE imports,183503.3,tonnes
+2021-05,PE imports,160650.8,tonnes
+2021-06,PE imports,143390.9,tonnes
+2021-07,PE imports,152101.7,tonnes
+2021-08,PE imports,173384.4,tonnes
+2021-09,PE imports,188290.6,tonnes
+2021-10,PE imports,179122.7,tonnes
+2021-11,PE imports,184064.2,tonnes
+2021-12,PE imports,201404.5,tonnes
+2022-01,PE imports,146799.7,tonnes
+2022-02,PE imports,152934.2,tonnes
+2022-03,PE imports,200233.9,tonnes
+2022-04,PE imports,198161.6,tonnes
+2022-05,PE imports,190021.0,tonnes
+2022-06,PE imports,219479.0,tonnes
+2022-07,PE imports,234883.7,tonnes
+2022-08,PE imports,218904.4,tonnes
+2022-09,PE imports,303545.7,tonnes
+2022-10,PE imports,311502.7,tonnes
+2022-11,PE imports,298854.7,tonnes
+2022-12,PE imports,288010.5,tonnes
+2023-01,PE imports,311815.9,tonnes
+2023-02,PE imports,347857.8,tonnes
+2023-03,PE imports,387235.5,tonnes
+2023-04,PE imports,310319.9,tonnes
+2023-05,PE imports,333783.7,tonnes
+2023-06,PE imports,324023.2,tonnes
+2023-07,PE imports,392577.6,tonnes
+2023-08,PE imports,514553.4,tonnes
+2023-09,PE imports,479509.6,tonnes
+2023-10,PE imports,273113.8,tonnes
+2023-11,PE imports,240849.3,tonnes
+2023-12,PE imports,332058.9,tonnes
+2024-01,PE imports,234438.7,tonnes
+2024-02,PE imports,236054.8,tonnes
+2024-03,PE imports,267868.6,tonnes
+2024-04,PE imports,250772.0,tonnes
+2024-05,PE imports,291172.6,tonnes
+2024-06,PE imports,289075.7,tonnes
+2024-07,PE imports,286215.4,tonnes
+2024-08,PE imports,310123.5,tonnes
+2024-09,PE imports,270761.3,tonnes
+2024-10,PE imports,274021.0,tonnes
+2024-11,PE imports,228004.9,tonnes
+2024-12,PE imports,213507.1,tonnes
+2025-01,PE imports,203184.3,tonnes
+2025-02,PE imports,200285.4,tonnes
+2025-03,PE imports,232186.6,tonnes
+2025-04,PE imports,239007.2,tonnes
+2025-05,PE imports,265818.8,tonnes
+2025-06,PE imports,240475.1,tonnes
+2025-07,PE imports,289230.5,tonnes
+2025-08,PE imports,312100.8,tonnes
+2025-09,PE imports,259338.2,tonnes
+2025-10,PE imports,239063.2,tonnes
+2025-11,PE imports,249425.2,tonnes
+2025-12,PE imports,275287.7,tonnes
+2026-01,PE imports,287110.8,tonnes
+2026-02,PE imports,263905.7,tonnes
+2026-03,PE imports,215303.6,tonnes
+2026-04,PE imports,206803.5,tonnes
+2026-05,PE imports,260675.2,tonnes
+2026-06,PE imports,232024.8,tonnes
+2026-07,PE imports,241841.9,tonnes
+2026-08,PE imports,272031.6,tonnes
+2026-09,PE imports,294344.9,tonnes
+2018-01,PE imports $/t,1362.6596034521256,tonnes
+2018-02,PE imports $/t,1341.7444426183074,tonnes
+2018-03,PE imports $/t,1367.1309625258655,tonnes
+2018-04,PE imports $/t,1421.1995542898228,tonnes
+2018-05,PE imports $/t,1401.569713885601,tonnes
+2018-06,PE imports $/t,1414.2943187717508,tonnes
+2018-07,PE imports $/t,1449.2507874667313,tonnes
+2018-08,PE imports $/t,1409.7724747893228,tonnes
+2018-09,PE imports $/t,1364.1574496664484,tonnes
+2018-10,PE imports $/t,1383.0970252988602,tonnes
+2018-11,PE imports $/t,1403.215407452257,tonnes
+2018-12,PE imports $/t,1356.6384262416348,tonnes
+2019-01,PE imports $/t,1240.3345695988778,tonnes
+2019-02,PE imports $/t,1233.3414595934014,tonnes
+2019-03,PE imports $/t,1226.3830115451094,tonnes
+2019-04,PE imports $/t,1211.6030172808837,tonnes
+2019-05,PE imports $/t,1265.9219488158803,tonnes
+2019-06,PE imports $/t,1259.6525904956532,tonnes
+2019-07,PE imports $/t,1219.846614927379,tonnes
+2019-08,PE imports $/t,1139.6675336198807,tonnes
+2019-09,PE imports $/t,1150.4343759159651,tonnes
+2019-10,PE imports $/t,1159.801552288909,tonnes
+2019-11,PE imports $/t,1141.6649899430004,tonnes
+2019-12,PE imports $/t,1123.2232616535803,tonnes
+2020-01,PE imports $/t,1044.7094062739452,tonnes
+2020-02,PE imports $/t,1039.7932115053597,tonnes
+2020-03,PE imports $/t,1049.2084327436137,tonnes
+2020-04,PE imports $/t,1070.7207290644044,tonnes
+2020-05,PE imports $/t,1042.5567930365692,tonnes
+2020-06,PE imports $/t,975.3332818085795,tonnes
+2020-07,PE imports $/t,963.2310436961484,tonnes
+2020-08,PE imports $/t,992.8410863902792,tonnes
+2020-09,PE imports $/t,1033.5427337461851,tonnes
+2020-10,PE imports $/t,1045.252600923115,tonnes
+2020-11,PE imports $/t,1085.44516707782,tonnes
+2020-12,PE imports $/t,1128.988343838776,tonnes
+2021-01,PE imports $/t,1153.0743118665985,tonnes
+2021-02,PE imports $/t,1249.7545622956463,tonnes
+2021-03,PE imports $/t,1324.104425871167,tonnes
+2021-04,PE imports $/t,1380.1931627387628,tonnes
+2021-05,PE imports $/t,1548.1404387653222,tonnes
+2021-06,PE imports $/t,1586.641830130085,tonnes
+2021-07,PE imports $/t,1470.5292577269024,tonnes
+2021-08,PE imports $/t,1438.0763205917026,tonnes
+2021-09,PE imports $/t,1465.4475581893093,tonnes
+2021-10,PE imports $/t,1527.7795611611482,tonnes
+2021-11,PE imports $/t,1616.555527908197,tonnes
+2021-12,PE imports $/t,1685.4141789284747,tonnes
+2022-01,PE imports $/t,1774.1180669987743,tonnes
+2022-02,PE imports $/t,1673.9225104652849,tonnes
+2022-03,PE imports $/t,1648.6718782384003,tonnes
+2022-04,PE imports $/t,1672.8266223122946,tonnes
+2022-05,PE imports $/t,1723.2832160655928,tonnes
+2022-06,PE imports $/t,1714.0592038418254,tonnes
+2022-07,PE imports $/t,1601.473410032284,tonnes
+2022-08,PE imports $/t,1590.46597510146,tonnes
+2022-09,PE imports $/t,1375.3447998110335,tonnes
+2022-10,PE imports $/t,1280.4383396997844,tonnes
+2022-11,PE imports $/t,1312.3099619982552,tonnes
+2022-12,PE imports $/t,1250.787731697282,tonnes
+2023-01,PE imports $/t,1242.528042989469,tonnes
+2023-02,PE imports $/t,1129.2832875962536,tonnes
+2023-03,PE imports $/t,1246.3991550361472,tonnes
+2023-04,PE imports $/t,1266.628405074892,tonnes
+2023-05,PE imports $/t,1219.412451836324,tonnes
+2023-06,PE imports $/t,1191.025827780233,tonnes
+2023-07,PE imports $/t,1087.4028472332604,tonnes
+2023-08,PE imports $/t,1084.8048035441996,tonnes
+2023-09,PE imports $/t,1099.2897743861645,tonnes
+2023-10,PE imports $/t,1154.756735104561,tonnes
+2023-11,PE imports $/t,1177.91498667424,tonnes
+2023-12,PE imports $/t,1135.4913239789687,tonnes
+2024-01,PE imports $/t,1107.1977450821898,tonnes
+2024-02,PE imports $/t,1146.301621487892,tonnes
+2024-03,PE imports $/t,1181.3254707718636,tonnes
+2024-04,PE imports $/t,1194.1125803518735,tonnes
+2024-05,PE imports $/t,1196.7815652983832,tonnes
+2024-06,PE imports $/t,1191.4180264892552,tonnes
+2024-07,PE imports $/t,1226.1744126975696,tonnes
+2024-08,PE imports $/t,1242.0535689813896,tonnes
+2024-09,PE imports $/t,1261.9971908836308,tonnes
+2024-10,PE imports $/t,1217.7533838647403,tonnes
+2024-11,PE imports $/t,1187.0358926496756,tonnes
+2024-12,PE imports $/t,1170.3592058531074,tonnes
+2025-01,PE imports $/t,1155.8471791373645,tonnes
+2025-02,PE imports $/t,1154.901954910343,tonnes
+2025-03,PE imports $/t,1176.122997623463,tonnes
+2025-04,PE imports $/t,1196.8677094246532,tonnes
+2025-05,PE imports $/t,1194.5355257039757,tonnes
+2025-06,PE imports $/t,1152.8844358521942,tonnes
+2025-07,PE imports $/t,1145.3148959048233,tonnes
+2025-08,PE imports $/t,1112.973757196393,tonnes
+2025-09,PE imports $/t,1139.5930102082916,tonnes
+2025-10,PE imports $/t,1136.184908425889,tonnes
+2025-11,PE imports $/t,1114.88333977481,tonnes
+2025-12,PE imports $/t,1075.0934386098616,tonnes
+2026-01,PE imports $/t,1064.1884596469376,tonnes
+2026-02,PE imports $/t,1054.8085926147105,tonnes
+2026-03,PE imports $/t,1078.8022123178619,tonnes
+2026-04,PE imports $/t,1198.0454876247259,tonnes
+2026-05,PE imports $/t,1314.279225641718,tonnes
+2026-06,PE imports $/t,1496.133171971272,tonnes
+2026-07,PE imports $/t,1493.289624337222,tonnes
+2026-08,PE imports $/t,1388.5886786682136,tonnes
+2026-09,PE imports $/t,1325.927508851011,tonnes
+2018-01,PP exports,60180.8,tonnes
+2018-02,PP exports,63948.2,tonnes
+2018-03,PP exports,60176.9,tonnes
+2018-04,PP exports,64978.4,tonnes
+2018-05,PP exports,53790.8,tonnes
+2018-06,PP exports,55556.5,tonnes
+2018-07,PP exports,52910.0,tonnes
+2018-08,PP exports,38333.6,tonnes
+2018-09,PP exports,52349.6,tonnes
+2018-10,PP exports,58113.9,tonnes
+2018-11,PP exports,102610.6,tonnes
+2018-12,PP exports,88095.7,tonnes
+2019-01,PP exports,74573.9,tonnes
+2019-02,PP exports,35807.2,tonnes
+2019-03,PP exports,45229.4,tonnes
+2019-04,PP exports,19603.4,tonnes
+2019-05,PP exports,44310.2,tonnes
+2019-06,PP exports,45395.2,tonnes
+2019-07,PP exports,48665.9,tonnes
+2019-08,PP exports,39928.0,tonnes
+2019-09,PP exports,37891.0,tonnes
+2019-10,PP exports,52146.9,tonnes
+2019-11,PP exports,66548.7,tonnes
+2019-12,PP exports,51163.5,tonnes
+2020-01,PP exports,44507.6,tonnes
+2020-02,PP exports,54519.9,tonnes
+2020-03,PP exports,40193.3,tonnes
+2020-04,PP exports,145185.6,tonnes
+2020-05,PP exports,159987.5,tonnes
+2020-06,PP exports,91083.6,tonnes
+2020-07,PP exports,81374.6,tonnes
+2020-08,PP exports,85292.5,tonnes
+2020-09,PP exports,69028.4,tonnes
+2020-10,PP exports,54151.3,tonnes
+2020-11,PP exports,30579.8,tonnes
+2020-12,PP exports,36325.5,tonnes
+2021-01,PP exports,43235.0,tonnes
+2021-02,PP exports,32851.1,tonnes
+2021-03,PP exports,42345.6,tonnes
+2021-04,PP exports,31371.0,tonnes
+2021-05,PP exports,63334.4,tonnes
+2021-06,PP exports,70162.5,tonnes
+2021-07,PP exports,45280.3,tonnes
+2021-08,PP exports,39593.6,tonnes
+2021-09,PP exports,35539.4,tonnes
+2021-10,PP exports,45805.7,tonnes
+2021-11,PP exports,35754.0,tonnes
+2021-12,PP exports,46231.6,tonnes
+2022-01,PP exports,60800.2,tonnes
+2022-02,PP exports,51079.6,tonnes
+2022-03,PP exports,27984.2,tonnes
+2022-04,PP exports,28078.3,tonnes
+2022-05,PP exports,24526.3,tonnes
+2022-06,PP exports,31228.1,tonnes
+2022-07,PP exports,32848.6,tonnes
+2022-08,PP exports,44478.7,tonnes
+2022-09,PP exports,17495.3,tonnes
+2022-10,PP exports,9065.5,tonnes
+2022-11,PP exports,40005.7,tonnes
+2022-12,PP exports,48532.4,tonnes
+2023-01,PP exports,31211.8,tonnes
+2023-02,PP exports,25906.5,tonnes
+2023-03,PP exports,29565.0,tonnes
+2023-04,PP exports,29930.5,tonnes
+2023-05,PP exports,41286.9,tonnes
+2023-06,PP exports,37128.8,tonnes
+2023-07,PP exports,39418.4,tonnes
+2023-08,PP exports,27030.9,tonnes
+2023-09,PP exports,16989.5,tonnes
+2023-10,PP exports,13956.4,tonnes
+2023-11,PP exports,23502.8,tonnes
+2023-12,PP exports,21692.8,tonnes
+2024-01,PP exports,34971.3,tonnes
+2024-02,PP exports,37625.7,tonnes
+2024-03,PP exports,41723.3,tonnes
+2024-04,PP exports,36971.8,tonnes
+2024-05,PP exports,42383.1,tonnes
+2024-06,PP exports,31517.3,tonnes
+2024-07,PP exports,29685.5,tonnes
+2024-08,PP exports,36667.7,tonnes
+2024-09,PP exports,42938.3,tonnes
+2024-10,PP exports,32827.3,tonnes
+2024-11,PP exports,38066.8,tonnes
+2024-12,PP exports,41550.9,tonnes
+2025-01,PP exports,30435.7,tonnes
+2025-02,PP exports,27442.7,tonnes
+2025-03,PP exports,22133.4,tonnes
+2025-04,PP exports,25849.2,tonnes
+2025-05,PP exports,24984.2,tonnes
+2025-06,PP exports,28244.4,tonnes
+2025-07,PP exports,15950.2,tonnes
+2025-08,PP exports,24167.7,tonnes
+2025-09,PP exports,37309.5,tonnes
+2025-10,PP exports,31473.6,tonnes
+2025-11,PP exports,36703.3,tonnes
+2025-12,PP exports,31124.0,tonnes
+2026-01,PP exports,15550.9,tonnes
+2026-02,PP exports,11268.1,tonnes
+2026-03,PP exports,8955.1,tonnes
+2026-04,PP exports,12823.6,tonnes
+2026-05,PP exports,32586.4,tonnes
+2026-06,PP exports,17444.7,tonnes
+2026-07,PP exports,15104.7,tonnes
+2026-08,PP exports,13776.3,tonnes
+2026-09,PP exports,16200.9,tonnes
+2018-01,PP exports $/t,1149.8683965650173,tonnes
+2018-02,PP exports $/t,1172.0423717946715,tonnes
+2018-03,PP exports $/t,1250.1474818410386,tonnes
+2018-04,PP exports $/t,1221.021139332455,tonnes
+2018-05,PP exports $/t,1220.6548331684971,tonnes
+2018-06,PP exports $/t,1248.0987823207006,tonnes
+2018-07,PP exports $/t,1268.5692685692686,tonnes
+2018-08,PP exports $/t,1212.77417200576,tonnes
+2018-09,PP exports $/t,1227.325519201675,tonnes
+2018-10,PP exports $/t,1230.5145584791246,tonnes
+2018-11,PP exports $/t,1239.1507310160937,tonnes
+2018-12,PP exports $/t,1099.599639937023,tonnes
+2019-01,PP exports $/t,1092.4733720510797,tonnes
+2019-02,PP exports $/t,1077.995486941174,tonnes
+2019-03,PP exports $/t,1128.911725559039,tonnes
+2019-04,PP exports $/t,1074.8135527510533,tonnes
+2019-05,PP exports $/t,1119.1554089126207,tonnes
+2019-06,PP exports $/t,1146.1564218243338,tonnes
+2019-07,PP exports $/t,1103.0310751470743,tonnes
+2019-08,PP exports $/t,1053.6465638148668,tonnes
+2019-09,PP exports $/t,1037.1856113588979,tonnes
+2019-10,PP exports $/t,1009.4559791665467,tonnes
+2019-11,PP exports $/t,980.3347022556413,tonnes
+2019-12,PP exports $/t,943.0551076450986,tonnes
+2020-01,PP exports $/t,929.2794938392544,tonnes
+2020-02,PP exports $/t,941.6745078402565,tonnes
+2020-03,PP exports $/t,927.5177703746643,tonnes
+2020-04,PP exports $/t,767.1559713911021,tonnes
+2020-05,PP exports $/t,749.6835690288303,tonnes
+2020-06,PP exports $/t,780.71134649926,tonnes
+2020-07,PP exports $/t,847.0702160133505,tonnes
+2020-08,PP exports $/t,875.2234956180204,tonnes
+2020-09,PP exports $/t,890.2133035098598,tonnes
+2020-10,PP exports $/t,901.5480699447659,tonnes
+2020-11,PP exports $/t,922.8314115854257,tonnes
+2020-12,PP exports $/t,976.173762233142,tonnes
+2021-01,PP exports $/t,1018.6191742800971,tonnes
+2021-02,PP exports $/t,1190.2188967797122,tonnes
+2021-03,PP exports $/t,1436.0405803672636,tonnes
+2021-04,PP exports $/t,1587.4533805106628,tonnes
+2021-05,PP exports $/t,1382.9767077607114,tonnes
+2021-06,PP exports $/t,1279.885978977374,tonnes
+2021-07,PP exports $/t,1239.611928366199,tonnes
+2021-08,PP exports $/t,1316.3743635335004,tonnes
+2021-09,PP exports $/t,1364.9639554972791,tonnes
+2021-10,PP exports $/t,1437.8123246670175,tonnes
+2021-11,PP exports $/t,1510.0408345919338,tonnes
+2021-12,PP exports $/t,1427.8112805959563,tonnes
+2022-01,PP exports $/t,1252.7919316054881,tonnes
+2022-02,PP exports $/t,1217.9030376118842,tonnes
+2022-03,PP exports $/t,1345.4020482986828,tonnes
+2022-04,PP exports $/t,1445.6003390518656,tonnes
+2022-05,PP exports $/t,1511.438741269576,tonnes
+2022-06,PP exports $/t,1369.2795911374692,tonnes
+2022-07,PP exports $/t,1257.8922693813436,tonnes
+2022-08,PP exports $/t,1061.631747330745,tonnes
+2022-09,PP exports $/t,1174.6011786022532,tonnes
+2022-10,PP exports $/t,1278.473332965639,tonnes
+2022-11,PP exports $/t,1050.1003606986005,tonnes
+2022-12,PP exports $/t,962.0377314948364,tonnes
+2023-01,PP exports $/t,1040.9524602874556,tonnes
+2023-02,PP exports $/t,1031.0153822399784,tonnes
+2023-03,PP exports $/t,1159.8173515981734,tonnes
+2023-04,PP exports $/t,1121.2642622074472,tonnes
+2023-05,PP exports $/t,1070.5574891793765,tonnes
+2023-06,PP exports $/t,1020.770937924199,tonnes
+2023-07,PP exports $/t,993.4446857305218,tonnes
+2023-08,PP exports $/t,1002.9262806639808,tonnes
+2023-09,PP exports $/t,1071.2498896377174,tonnes
+2023-10,PP exports $/t,1155.0256513140926,tonnes
+2023-11,PP exports $/t,1033.919362799326,tonnes
+2023-12,PP exports $/t,2660.329694645228,tonnes
+2024-01,PP exports $/t,1072.8797614043515,tonnes
+2024-02,PP exports $/t,1013.1372971134093,tonnes
+2024-03,PP exports $/t,1056.484026910623,tonnes
+2024-04,PP exports $/t,1071.6275647926257,tonnes
+2024-05,PP exports $/t,1069.5300721278056,tonnes
+2024-06,PP exports $/t,1081.945471217395,tonnes
+2024-07,PP exports $/t,1084.7046537872027,tonnes
+2024-08,PP exports $/t,1079.6968449070982,tonnes
+2024-09,PP exports $/t,1044.5220234615715,tonnes
+2024-10,PP exports $/t,1069.2320111614417,tonnes
+2024-11,PP exports $/t,1016.633917219204,tonnes
+2024-12,PP exports $/t,1024.7672132252249,tonnes
+2025-01,PP exports $/t,1041.5400335789877,tonnes
+2025-02,PP exports $/t,1040.3495282898548,tonnes
+2025-03,PP exports $/t,1098.7918711088219,tonnes
+2025-04,PP exports $/t,1079.723937297866,tonnes
+2025-05,PP exports $/t,1118.3067698785633,tonnes
+2025-06,PP exports $/t,1071.008766339522,tonnes
+2025-07,PP exports $/t,1185.5650712843726,tonnes
+2025-08,PP exports $/t,1060.5063783479602,tonnes
+2025-09,PP exports $/t,993.5807234082472,tonnes
+2025-10,PP exports $/t,953.8152610441767,tonnes
+2025-11,PP exports $/t,933.1585988180899,tonnes
+2025-12,PP exports $/t,954.8901169515486,tonnes
+2026-01,PP exports $/t,1062.9609861808642,tonnes
+2026-02,PP exports $/t,1153.6993814396394,tonnes
+2026-03,PP exports $/t,1346.7186296077095,tonnes
+2026-04,PP exports $/t,1533.1108269128792,tonnes
+2026-05,PP exports $/t,1449.0707779932732,tonnes
+2026-06,PP exports $/t,1523.6719462071574,tonnes
+2026-07,PP exports $/t,1540.580084344608,tonnes
+2026-08,PP exports $/t,1445.9615426493326,tonnes
+2026-09,PP exports $/t,1375.2322401841873,tonnes
+2018-01,PP imports,74121.0,tonnes
+2018-02,PP imports,69297.2,tonnes
+2018-03,PP imports,79739.3,tonnes
+2018-04,PP imports,74751.9,tonnes
+2018-05,PP imports,77889.4,tonnes
+2018-06,PP imports,82409.4,tonnes
+2018-07,PP imports,84054.6,tonnes
+2018-08,PP imports,71644.6,tonnes
+2018-09,PP imports,80704.4,tonnes
+2018-10,PP imports,79883.3,tonnes
+2018-11,PP imports,66200.6,tonnes
+2018-12,PP imports,54100.7,tonnes
+2019-01,PP imports,64772.7,tonnes
+2019-02,PP imports,60829.8,tonnes
+2019-03,PP imports,73873.2,tonnes
+2019-04,PP imports,71028.1,tonnes
+2019-05,PP imports,79782.1,tonnes
+2019-06,PP imports,83228.8,tonnes
+2019-07,PP imports,90509.7,tonnes
+2019-08,PP imports,94437.4,tonnes
+2019-09,PP imports,105201.0,tonnes
+2019-10,PP imports,98374.0,tonnes
+2019-11,PP imports,83169.9,tonnes
+2019-12,PP imports,70911.3,tonnes
+2020-01,PP imports,90660.2,tonnes
+2020-02,PP imports,76857.8,tonnes
+2020-03,PP imports,66579.8,tonnes
+2020-04,PP imports,49031.7,tonnes
+2020-05,PP imports,57313.5,tonnes
+2020-06,PP imports,45322.0,tonnes
+2020-07,PP imports,65281.9,tonnes
+2020-08,PP imports,61559.2,tonnes
+2020-09,PP imports,67476.8,tonnes
+2020-10,PP imports,70504.3,tonnes
+2020-11,PP imports,77429.4,tonnes
+2020-12,PP imports,97018.5,tonnes
+2021-01,PP imports,98609.1,tonnes
+2021-02,PP imports,79682.4,tonnes
+2021-03,PP imports,101565.9,tonnes
+2021-04,PP imports,132793.4,tonnes
+2021-05,PP imports,105666.9,tonnes
+2021-06,PP imports,90997.2,tonnes
+2021-07,PP imports,90546.4,tonnes
+2021-08,PP imports,80787.1,tonnes
+2021-09,PP imports,94010.4,tonnes
+2021-10,PP imports,94281.6,tonnes
+2021-11,PP imports,85810.4,tonnes
+2021-12,PP imports,98596.3,tonnes
+2022-01,PP imports,76205.8,tonnes
+2022-02,PP imports,93495.8,tonnes
+2022-03,PP imports,112190.9,tonnes
+2022-04,PP imports,109697.2,tonnes
+2022-05,PP imports,132455.3,tonnes
+2022-06,PP imports,118468.4,tonnes
+2022-07,PP imports,147430.8,tonnes
+2022-08,PP imports,115853.5,tonnes
+2022-09,PP imports,135915.4,tonnes
+2022-10,PP imports,176021.9,tonnes
+2022-11,PP imports,158681.8,tonnes
+2022-12,PP imports,150540.7,tonnes
+2023-01,PP imports,160058.9,tonnes
+2023-02,PP imports,166730.0,tonnes
+2023-03,PP imports,148718.5,tonnes
+2023-04,PP imports,127319.7,tonnes
+2023-05,PP imports,133636.6,tonnes
+2023-06,PP imports,116730.0,tonnes
+2023-07,PP imports,157269.8,tonnes
+2023-08,PP imports,194598.3,tonnes
+2023-09,PP imports,186594.8,tonnes
+2023-10,PP imports,173535.2,tonnes
+2023-11,PP imports,122611.6,tonnes
+2023-12,PP imports,125364.1,tonnes
+2024-01,PP imports,149962.2,tonnes
+2024-02,PP imports,118620.8,tonnes
+2024-03,PP imports,131120.2,tonnes
+2024-04,PP imports,115608.8,tonnes
+2024-05,PP imports,135397.8,tonnes
+2024-06,PP imports,137538.3,tonnes
+2024-07,PP imports,123402.4,tonnes
+2024-08,PP imports,152726.0,tonnes
+2024-09,PP imports,148591.5,tonnes
+2024-10,PP imports,137896.6,tonnes
+2024-11,PP imports,131314.3,tonnes
+2024-12,PP imports,155136.8,tonnes
+2025-01,PP imports,110905.0,tonnes
+2025-02,PP imports,109008.4,tonnes
+2025-03,PP imports,147114.1,tonnes
+2025-04,PP imports,146693.7,tonnes
+2025-05,PP imports,164122.9,tonnes
+2025-06,PP imports,190764.8,tonnes
+2025-07,PP imports,172888.9,tonnes
+2025-08,PP imports,191242.3,tonnes
+2025-09,PP imports,186773.1,tonnes
+2025-10,PP imports,185437.0,tonnes
+2025-11,PP imports,131969.4,tonnes
+2025-12,PP imports,161702.1,tonnes
+2026-01,PP imports,164334.2,tonnes
+2026-02,PP imports,174522.5,tonnes
+2026-03,PP imports,145437.8,tonnes
+2026-04,PP imports,152396.3,tonnes
+2026-05,PP imports,208653.1,tonnes
+2026-06,PP imports,145276.4,tonnes
+2026-07,PP imports,176976.9,tonnes
+2026-08,PP imports,235226.4,tonnes
+2026-09,PP imports,228853.9,tonnes
+2018-01,PP imports $/t,1341.0504445433817,tonnes
+2018-02,PP imports $/t,1332.8099836645638,tonnes
+2018-03,PP imports $/t,1414.4844512053655,tonnes
+2018-04,PP imports $/t,1432.6057264096298,tonnes
+2018-05,PP imports $/t,1419.833764286283,tonnes
+2018-06,PP imports $/t,1428.477819277898,tonnes
+2018-07,PP imports $/t,1459.0516164493079,tonnes
+2018-08,PP imports $/t,1473.2443198789579,tonnes
+2018-09,PP imports $/t,1393.604314015097,tonnes
+2018-10,PP imports $/t,1421.5737206650201,tonnes
+2018-11,PP imports $/t,1467.660413953952,tonnes
+2018-12,PP imports $/t,1462.457971893155,tonnes
+2019-01,PP imports $/t,1331.5795080334772,tonnes
+2019-02,PP imports $/t,1282.1018645466531,tonnes
+2019-03,PP imports $/t,1314.6851632256353,tonnes
+2019-04,PP imports $/t,1309.622529674875,tonnes
+2019-05,PP imports $/t,1323.6051695806452,tonnes
+2019-06,PP imports $/t,1330.4288899996154,tonnes
+2019-07,PP imports $/t,1268.5933109931864,tonnes
+2019-08,PP imports $/t,1201.7484598262977,tonnes
+2019-09,PP imports $/t,1217.4789213030297,tonnes
+2019-10,PP imports $/t,1216.175005590908,tonnes
+2019-11,PP imports $/t,1202.1175930234376,tonnes
+2019-12,PP imports $/t,1194.5909890243163,tonnes
+2020-01,PP imports $/t,1116.5869918663316,tonnes
+2020-02,PP imports $/t,1136.9047773940965,tonnes
+2020-03,PP imports $/t,1134.277964187336,tonnes
+2020-04,PP imports $/t,1114.5850541588402,tonnes
+2020-05,PP imports $/t,1096.2513194971516,tonnes
+2020-06,PP imports $/t,1046.2909845108336,tonnes
+2020-07,PP imports $/t,1052.665440190926,tonnes
+2020-08,PP imports $/t,1060.9299666012555,tonnes
+2020-09,PP imports $/t,1076.3699523391742,tonnes
+2020-10,PP imports $/t,1091.2809573316804,tonnes
+2020-11,PP imports $/t,1127.0912599090268,tonnes
+2020-12,PP imports $/t,1195.1328870267012,tonnes
+2021-01,PP imports $/t,1283.4515272931199,tonnes
+2021-02,PP imports $/t,1383.6179633143581,tonnes
+2021-03,PP imports $/t,1439.853336602147,tonnes
+2021-04,PP imports $/t,1514.0812721114153,tonnes
+2021-05,PP imports $/t,1634.5705230303909,tonnes
+2021-06,PP imports $/t,1597.9612559507325,tonnes
+2021-07,PP imports $/t,1458.5891874221395,tonnes
+2021-08,PP imports $/t,1404.679707527563,tonnes
+2021-09,PP imports $/t,1460.7958268446896,tonnes
+2021-10,PP imports $/t,1469.5338220819333,tonnes
+2021-11,PP imports $/t,1562.6311029898475,tonnes
+2021-12,PP imports $/t,1599.6543480840558,tonnes
+2022-01,PP imports $/t,1597.2537523390608,tonnes
+2022-02,PP imports $/t,1511.1908770233529,tonnes
+2022-03,PP imports $/t,1516.4331509953126,tonnes
+2022-04,PP imports $/t,1635.7755712999056,tonnes
+2022-05,PP imports $/t,1598.199543544124,tonnes
+2022-06,PP imports $/t,1580.4214457188584,tonnes
+2022-07,PP imports $/t,1484.0182648401828,tonnes
+2022-08,PP imports $/t,1465.5577949738247,tonnes
+2022-09,PP imports $/t,1254.1625158002698,tonnes
+2022-10,PP imports $/t,1179.6827553844153,tonnes
+2022-11,PP imports $/t,1232.8445984353593,tonnes
+2022-12,PP imports $/t,1126.4727744722854,tonnes
+2023-01,PP imports $/t,1112.7778586507843,tonnes
+2023-02,PP imports $/t,1119.7744856954357,tonnes
+2023-03,PP imports $/t,1213.36619183222,tonnes
+2023-04,PP imports $/t,1244.3478896038869,tonnes
+2023-05,PP imports $/t,1177.8210460308028,tonnes
+2023-06,PP imports $/t,1194.3801936091836,tonnes
+2023-07,PP imports $/t,1094.170654505824,tonnes
+2023-08,PP imports $/t,1050.9341551287962,tonnes
+2023-09,PP imports $/t,1065.624551166485,tonnes
+2023-10,PP imports $/t,1100.4107524006656,tonnes
+2023-11,PP imports $/t,1141.1644575227792,tonnes
+2023-12,PP imports $/t,1123.2880864617541,tonnes
+2024-01,PP imports $/t,1081.5392145487328,tonnes
+2024-02,PP imports $/t,1135.7198737489546,tonnes
+2024-03,PP imports $/t,1173.8084597186398,tonnes
+2024-04,PP imports $/t,1166.5201956944454,tonnes
+2024-05,PP imports $/t,1178.5272729689848,tonnes
+2024-06,PP imports $/t,1185.9969186764706,tonnes
+2024-07,PP imports $/t,1227.7719071914323,tonnes
+2024-08,PP imports $/t,1271.4927386299648,tonnes
+2024-09,PP imports $/t,1197.1748047499352,tonnes
+2024-10,PP imports $/t,1205.9760719263563,tonnes
+2024-11,PP imports $/t,1156.8427810223259,tonnes
+2024-12,PP imports $/t,1132.6777399043942,tonnes
+2025-01,PP imports $/t,1135.836977593436,tonnes
+2025-02,PP imports $/t,1137.2518081175397,tonnes
+2025-03,PP imports $/t,1159.3722151717611,tonnes
+2025-04,PP imports $/t,1176.942159070226,tonnes
+2025-05,PP imports $/t,1160.5327471059798,tonnes
+2025-06,PP imports $/t,1088.355923105311,tonnes
+2025-07,PP imports $/t,1105.2184379679668,tonnes
+2025-08,PP imports $/t,1078.8931109906125,tonnes
+2025-09,PP imports $/t,1068.5692961138407,tonnes
+2025-10,PP imports $/t,1046.393114642709,tonnes
+2025-11,PP imports $/t,1044.9392056037234,tonnes
+2025-12,PP imports $/t,1003.6975401061582,tonnes
+2026-01,PP imports $/t,977.2767932664046,tonnes
+2026-02,PP imports $/t,972.7685541978828,tonnes
+2026-03,PP imports $/t,1032.4001050620955,tonnes
+2026-04,PP imports $/t,1222.47062428681,tonnes
+2026-05,PP imports $/t,1372.996614955637,tonnes
+2026-06,PP imports $/t,1579.4031239760898,tonnes
+2026-07,PP imports $/t,1485.165578106521,tonnes
+2026-08,PP imports $/t,1340.8784048049029,tonnes
+2026-09,PP imports $/t,1288.3765581447378,tonnes
+2018-01,PVC exports,2987.7,tonnes
+2018-02,PVC exports,2435.1,tonnes
+2018-03,PVC exports,4561.5,tonnes
+2018-04,PVC exports,3189.0,tonnes
+2018-05,PVC exports,2935.4,tonnes
+2018-06,PVC exports,3355.9,tonnes
+2018-07,PVC exports,2421.8,tonnes
+2018-08,PVC exports,3580.4,tonnes
+2018-09,PVC exports,3492.5,tonnes
+2018-10,PVC exports,2799.2,tonnes
+2018-11,PVC exports,3137.0,tonnes
+2018-12,PVC exports,3183.8,tonnes
+2019-01,PVC exports,2949.5,tonnes
+2019-02,PVC exports,2658.2,tonnes
+2019-03,PVC exports,3667.0,tonnes
+2019-04,PVC exports,2795.1,tonnes
+2019-05,PVC exports,3513.0,tonnes
+2019-06,PVC exports,2996.0,tonnes
+2019-07,PVC exports,3054.9,tonnes
+2019-08,PVC exports,2883.4,tonnes
+2019-09,PVC exports,2891.0,tonnes
+2019-10,PVC exports,3180.3,tonnes
+2019-11,PVC exports,2818.5,tonnes
+2019-12,PVC exports,2820.9,tonnes
+2020-01,PVC exports,3521.0,tonnes
+2020-02,PVC exports,3325.7,tonnes
+2020-03,PVC exports,3683.3,tonnes
+2020-04,PVC exports,11736.5,tonnes
+2020-05,PVC exports,33229.8,tonnes
+2020-06,PVC exports,22243.8,tonnes
+2020-07,PVC exports,10391.5,tonnes
+2020-08,PVC exports,7401.5,tonnes
+2020-09,PVC exports,6301.4,tonnes
+2020-10,PVC exports,3659.9,tonnes
+2020-11,PVC exports,3273.1,tonnes
+2020-12,PVC exports,3751.2,tonnes
+2021-01,PVC exports,3280.0,tonnes
+2021-02,PVC exports,2976.0,tonnes
+2021-03,PVC exports,3950.5,tonnes
+2021-04,PVC exports,3463.9,tonnes
+2021-05,PVC exports,4836.7,tonnes
+2021-06,PVC exports,6812.0,tonnes
+2021-07,PVC exports,8869.5,tonnes
+2021-08,PVC exports,5301.1,tonnes
+2021-09,PVC exports,4299.1,tonnes
+2021-10,PVC exports,2999.8,tonnes
+2021-11,PVC exports,3154.6,tonnes
+2021-12,PVC exports,4780.0,tonnes
+2022-01,PVC exports,6851.1,tonnes
+2022-02,PVC exports,7962.2,tonnes
+2022-03,PVC exports,3702.0,tonnes
+2022-04,PVC exports,2726.3,tonnes
+2022-05,PVC exports,2756.7,tonnes
+2022-06,PVC exports,3198.7,tonnes
+2022-07,PVC exports,3267.4,tonnes
+2022-08,PVC exports,2997.6,tonnes
+2022-09,PVC exports,4372.4,tonnes
+2022-10,PVC exports,3454.1,tonnes
+2022-11,PVC exports,3987.6,tonnes
+2022-12,PVC exports,4349.3,tonnes
+2023-01,PVC exports,3042.2,tonnes
+2023-02,PVC exports,2829.7,tonnes
+2023-03,PVC exports,3556.7,tonnes
+2023-04,PVC exports,4013.7,tonnes
+2023-05,PVC exports,3359.2,tonnes
+2023-06,PVC exports,3376.3,tonnes
+2023-07,PVC exports,2861.1,tonnes
+2023-08,PVC exports,3518.4,tonnes
+2023-09,PVC exports,3341.9,tonnes
+2023-10,PVC exports,3959.5,tonnes
+2023-11,PVC exports,2677.5,tonnes
+2023-12,PVC exports,3034.2,tonnes
+2024-01,PVC exports,2934.4,tonnes
+2024-02,PVC exports,3735.3,tonnes
+2024-03,PVC exports,5020.3,tonnes
+2024-04,PVC exports,4534.1,tonnes
+2024-05,PVC exports,3720.8,tonnes
+2024-06,PVC exports,3439.0,tonnes
+2024-07,PVC exports,4005.8,tonnes
+2024-08,PVC exports,3728.8,tonnes
+2024-09,PVC exports,4069.6,tonnes
+2024-10,PVC exports,3746.1,tonnes
+2024-11,PVC exports,3774.7,tonnes
+2024-12,PVC exports,3941.9,tonnes
+2025-01,PVC exports,3538.8,tonnes
+2025-02,PVC exports,3564.9,tonnes
+2025-03,PVC exports,4857.9,tonnes
+2025-04,PVC exports,4465.0,tonnes
+2025-05,PVC exports,4832.8,tonnes
+2025-06,PVC exports,4617.2,tonnes
+2025-07,PVC exports,5382.1,tonnes
+2025-08,PVC exports,5332.9,tonnes
+2025-09,PVC exports,4563.9,tonnes
+2025-10,PVC exports,4144.5,tonnes
+2025-11,PVC exports,4171.7,tonnes
+2025-12,PVC exports,4930.2,tonnes
+2026-01,PVC exports,4600.4,tonnes
+2026-02,PVC exports,4314.1,tonnes
+2026-03,PVC exports,4364.8,tonnes
+2026-04,PVC exports,5310.9,tonnes
+2026-05,PVC exports,6073.0,tonnes
+2026-06,PVC exports,6310.1,tonnes
+2026-07,PVC exports,4366.8,tonnes
+2026-08,PVC exports,5047.5,tonnes
+2026-09,PVC exports,4939.1,tonnes
+2018-01,PVC exports $/t,3072.597650366503,tonnes
+2018-02,PVC exports $/t,3231.9001273048334,tonnes
+2018-03,PVC exports $/t,2707.442727173079,tonnes
+2018-04,PVC exports $/t,3941.6745061147694,tonnes
+2018-05,PVC exports $/t,4616.065953532739,tonnes
+2018-06,PVC exports $/t,3760.5411365058553,tonnes
+2018-07,PVC exports $/t,4269.551573210008,tonnes
+2018-08,PVC exports $/t,4284.43749301754,tonnes
+2018-09,PVC exports $/t,4097.351467430208,tonnes
+2018-10,PVC exports $/t,4983.566733352387,tonnes
+2018-11,PVC exports $/t,4000.6375518010836,tonnes
+2018-12,PVC exports $/t,4428.670142596897,tonnes
+2019-01,PVC exports $/t,4560.094931344295,tonnes
+2019-02,PVC exports $/t,4706.192160108344,tonnes
+2019-03,PVC exports $/t,3635.1240796291245,tonnes
+2019-04,PVC exports $/t,4955.099996422311,tonnes
+2019-05,PVC exports $/t,4409.336749217193,tonnes
+2019-06,PVC exports $/t,4696.261682242991,tonnes
+2019-07,PVC exports $/t,4117.974401780745,tonnes
+2019-08,PVC exports $/t,4099.327183186516,tonnes
+2019-09,PVC exports $/t,4296.091317883085,tonnes
+2019-10,PVC exports $/t,3597.144923434896,tonnes
+2019-11,PVC exports $/t,3523.1506120276745,tonnes
+2019-12,PVC exports $/t,3644.2270197454714,tonnes
+2020-01,PVC exports $/t,3729.054245952854,tonnes
+2020-02,PVC exports $/t,3469.9461767447456,tonnes
+2020-03,PVC exports $/t,2790.975483941031,tonnes
+2020-04,PVC exports $/t,1140.0332296681293,tonnes
+2020-05,PVC exports $/t,944.0321639010766,tonnes
+2020-06,PVC exports $/t,1085.6957893885037,tonnes
+2020-07,PVC exports $/t,1431.9395659914353,tonnes
+2020-08,PVC exports $/t,1877.9977031682768,tonnes
+2020-09,PVC exports $/t,2128.098517789698,tonnes
+2020-10,PVC exports $/t,3688.625372277931,tonnes
+2020-11,PVC exports $/t,3562.372063181693,tonnes
+2020-12,PVC exports $/t,3316.2721262529326,tonnes
+2021-01,PVC exports $/t,4460.365853658536,tonnes
+2021-02,PVC exports $/t,4905.913978494624,tonnes
+2021-03,PVC exports $/t,4386.786482723706,tonnes
+2021-04,PVC exports $/t,4699.904731660845,tonnes
+2021-05,PVC exports $/t,4381.086277834061,tonnes
+2021-06,PVC exports $/t,3480.6224310041102,tonnes
+2021-07,PVC exports $/t,3338.4069000507357,tonnes
+2021-08,PVC exports $/t,4538.680651185603,tonnes
+2021-09,PVC exports $/t,4652.136493684724,tonnes
+2021-10,PVC exports $/t,6187.0791386092405,tonnes
+2021-11,PVC exports $/t,5718.633107208521,tonnes
+2021-12,PVC exports $/t,4211.297071129708,tonnes
+2022-01,PVC exports $/t,3811.0668359825427,tonnes
+2022-02,PVC exports $/t,3382.2310416718997,tonnes
+2022-03,PVC exports $/t,5764.451647757969,tonnes
+2022-04,PVC exports $/t,7042.511829219087,tonnes
+2022-05,PVC exports $/t,7360.249573765735,tonnes
+2022-06,PVC exports $/t,7371.744771313346,tonnes
+2022-07,PVC exports $/t,8223.664075411642,tonnes
+2022-08,PVC exports $/t,8129.83720309581,tonnes
+2022-09,PVC exports $/t,6476.992040984357,tonnes
+2022-10,PVC exports $/t,7179.873194175038,tonnes
+2022-11,PVC exports $/t,7209.850536663657,tonnes
+2022-12,PVC exports $/t,6610.2591221575885,tonnes
+2023-01,PVC exports $/t,7846.295444086517,tonnes
+2023-02,PVC exports $/t,7559.105205498817,tonnes
+2023-03,PVC exports $/t,7003.683189473389,tonnes
+2023-04,PVC exports $/t,5737.847871041682,tonnes
+2023-05,PVC exports $/t,6388.425815670398,tonnes
+2023-06,PVC exports $/t,5926.606048040754,tonnes
+2023-07,PVC exports $/t,6787.599175142428,tonnes
+2023-08,PVC exports $/t,5451.341518872215,tonnes
+2023-09,PVC exports $/t,6017.534935216493,tonnes
+2023-10,PVC exports $/t,4265.690112387928,tonnes
+2023-11,PVC exports $/t,6016.806722689075,tonnes
+2023-12,PVC exports $/t,7567.06874958803,tonnes
+2024-01,PVC exports $/t,6982.688113413304,tonnes
+2024-02,PVC exports $/t,5560.463684309158,tonnes
+2024-03,PVC exports $/t,5174.989542457622,tonnes
+2024-04,PVC exports $/t,4777.133278930769,tonnes
+2024-05,PVC exports $/t,6229.843044506558,tonnes
+2024-06,PVC exports $/t,5690.60773480663,tonnes
+2024-07,PVC exports $/t,6273.403564830995,tonnes
+2024-08,PVC exports $/t,6334.477579918472,tonnes
+2024-09,PVC exports $/t,6007.9614704147825,tonnes
+2024-10,PVC exports $/t,6294.546328181309,tonnes
+2024-11,PVC exports $/t,5120.936763186479,tonnes
+2024-12,PVC exports $/t,5654.633552347853,tonnes
+2025-01,PVC exports $/t,6010.512037978976,tonnes
+2025-02,PVC exports $/t,5638.306824875873,tonnes
+2025-03,PVC exports $/t,5928.48761810659,tonnes
+2025-04,PVC exports $/t,5742.441209406495,tonnes
+2025-05,PVC exports $/t,4773.630193676543,tonnes
+2025-06,PVC exports $/t,4745.300181928442,tonnes
+2025-07,PVC exports $/t,5492.279965069396,tonnes
+2025-08,PVC exports $/t,5149.168369930057,tonnes
+2025-09,PVC exports $/t,4428.230241679266,tonnes
+2025-10,PVC exports $/t,5609.844372059356,tonnes
+2025-11,PVC exports $/t,5597.238535848695,tonnes
+2025-12,PVC exports $/t,4419.698998012251,tonnes
+2026-01,PVC exports $/t,4345.274323971829,tonnes
+2026-02,PVC exports $/t,4673.048839850721,tonnes
+2026-03,PVC exports $/t,5170.91275659824,tonnes
+2026-04,PVC exports $/t,5033.045246568378,tonnes
+2026-05,PVC exports $/t,4880.619133871233,tonnes
+2026-06,PVC exports $/t,4559.3572209632175,tonnes
+2026-07,PVC exports $/t,6737.19886415682,tonnes
+2026-08,PVC exports $/t,5682.020802377415,tonnes
+2026-09,PVC exports $/t,5725.739507197667,tonnes
+2018-01,PVC imports,181328.9,tonnes
+2018-02,PVC imports,187843.3,tonnes
+2018-03,PVC imports,198206.6,tonnes
+2018-04,PVC imports,180850.3,tonnes
+2018-05,PVC imports,165367.2,tonnes
+2018-06,PVC imports,186418.2,tonnes
+2018-07,PVC imports,173580.3,tonnes
+2018-08,PVC imports,189300.6,tonnes
+2018-09,PVC imports,193624.1,tonnes
+2018-10,PVC imports,161144.9,tonnes
+2018-11,PVC imports,179466.2,tonnes
+2018-12,PVC imports,179504.3,tonnes
+2019-01,PVC imports,198075.2,tonnes
+2019-02,PVC imports,195501.7,tonnes
+2019-03,PVC imports,218983.4,tonnes
+2019-04,PVC imports,205973.3,tonnes
+2019-05,PVC imports,213132.1,tonnes
+2019-06,PVC imports,197644.4,tonnes
+2019-07,PVC imports,172365.8,tonnes
+2019-08,PVC imports,177203.7,tonnes
+2019-09,PVC imports,174952.4,tonnes
+2019-10,PVC imports,208806.3,tonnes
+2019-11,PVC imports,211187.6,tonnes
+2019-12,PVC imports,170219.6,tonnes
+2020-01,PVC imports,181522.2,tonnes
+2020-02,PVC imports,192205.6,tonnes
+2020-03,PVC imports,147050.6,tonnes
+2020-04,PVC imports,123098.5,tonnes
+2020-05,PVC imports,137572.9,tonnes
+2020-06,PVC imports,65750.5,tonnes
+2020-07,PVC imports,115782.8,tonnes
+2020-08,PVC imports,153087.0,tonnes
+2020-09,PVC imports,183935.6,tonnes
+2020-10,PVC imports,155793.9,tonnes
+2020-11,PVC imports,160925.6,tonnes
+2020-12,PVC imports,167164.4,tonnes
+2021-01,PVC imports,147049.0,tonnes
+2021-02,PVC imports,152556.0,tonnes
+2021-03,PVC imports,205929.8,tonnes
+2021-04,PVC imports,221562.9,tonnes
+2021-05,PVC imports,201133.1,tonnes
+2021-06,PVC imports,144279.6,tonnes
+2021-07,PVC imports,107217.4,tonnes
+2021-08,PVC imports,104864.1,tonnes
+2021-09,PVC imports,159332.4,tonnes
+2021-10,PVC imports,156468.8,tonnes
+2021-11,PVC imports,194532.0,tonnes
+2021-12,PVC imports,168776.0,tonnes
+2022-01,PVC imports,133417.5,tonnes
+2022-02,PVC imports,134468.1,tonnes
+2022-03,PVC imports,181402.4,tonnes
+2022-04,PVC imports,190547.8,tonnes
+2022-05,PVC imports,203192.6,tonnes
+2022-06,PVC imports,223886.1,tonnes
+2022-07,PVC imports,205654.0,tonnes
+2022-08,PVC imports,170446.9,tonnes
+2022-09,PVC imports,173874.9,tonnes
+2022-10,PVC imports,186741.3,tonnes
+2022-11,PVC imports,199462.6,tonnes
+2022-12,PVC imports,190387.8,tonnes
+2023-01,PVC imports,253420.0,tonnes
+2023-02,PVC imports,343833.3,tonnes
+2023-03,PVC imports,430607.6,tonnes
+2023-04,PVC imports,284387.7,tonnes
+2023-05,PVC imports,240026.0,tonnes
+2023-06,PVC imports,188328.2,tonnes
+2023-07,PVC imports,243265.6,tonnes
+2023-08,PVC imports,308818.5,tonnes
+2023-09,PVC imports,310287.1,tonnes
+2023-10,PVC imports,321877.7,tonnes
+2023-11,PVC imports,233609.3,tonnes
+2023-12,PVC imports,283149.0,tonnes
+2024-01,PVC imports,255402.8,tonnes
+2024-02,PVC imports,233361.1,tonnes
+2024-03,PVC imports,278062.8,tonnes
+2024-04,PVC imports,272345.2,tonnes
+2024-05,PVC imports,324839.3,tonnes
+2024-06,PVC imports,301309.9,tonnes
+2024-07,PVC imports,348528.5,tonnes
+2024-08,PVC imports,310724.0,tonnes
+2024-09,PVC imports,227280.1,tonnes
+2024-10,PVC imports,363569.2,tonnes
+2024-11,PVC imports,293509.6,tonnes
+2024-12,PVC imports,289213.5,tonnes
+2025-01,PVC imports,258086.8,tonnes
+2025-02,PVC imports,266310.3,tonnes
+2025-03,PVC imports,314064.0,tonnes
+2025-04,PVC imports,312821.7,tonnes
+2025-05,PVC imports,305559.2,tonnes
+2025-06,PVC imports,277556.0,tonnes
+2025-07,PVC imports,232841.9,tonnes
+2025-08,PVC imports,254083.0,tonnes
+2025-09,PVC imports,294043.6,tonnes
+2025-10,PVC imports,366895.5,tonnes
+2025-11,PVC imports,296703.5,tonnes
+2025-12,PVC imports,207269.5,tonnes
+2026-01,PVC imports,252993.1,tonnes
+2026-02,PVC imports,194462.7,tonnes
+2026-03,PVC imports,339729.9,tonnes
+2026-04,PVC imports,417268.6,tonnes
+2026-05,PVC imports,309662.3,tonnes
+2026-06,PVC imports,239524.6,tonnes
+2026-07,PVC imports,198746.7,tonnes
+2026-08,PVC imports,161282.9,tonnes
+2026-09,PVC imports,276940.2,tonnes
+2018-01,PVC imports $/t,1028.4074959920895,tonnes
+2018-02,PVC imports $/t,988.4302501074034,tonnes
+2018-03,PVC imports $/t,1038.5123401541623,tonnes
+2018-04,PVC imports $/t,1098.2011088729187,tonnes
+2018-05,PVC imports $/t,1113.4614361251806,tonnes
+2018-06,PVC imports $/t,1066.4731233323785,tonnes
+2018-07,PVC imports $/t,1077.6568539171785,tonnes
+2018-08,PVC imports $/t,1050.1815630800959,tonnes
+2018-09,PVC imports $/t,1046.5639349647074,tonnes
+2018-10,PVC imports $/t,1063.2666624882327,tonnes
+2018-11,PVC imports $/t,1052.231562266321,tonnes
+2018-12,PVC imports $/t,1016.8558636199803,tonnes
+2019-01,PVC imports $/t,1002.0436682633666,tonnes
+2019-02,PVC imports $/t,986.8456386824257,tonnes
+2019-03,PVC imports $/t,1002.2220862403269,tonnes
+2019-04,PVC imports $/t,1013.2381235820371,tonnes
+2019-05,PVC imports $/t,982.8646177652263,tonnes
+2019-06,PVC imports $/t,976.0458682360846,tonnes
+2019-07,PVC imports $/t,985.0562002439,tonnes
+2019-08,PVC imports $/t,979.2684915721285,tonnes
+2019-09,PVC imports $/t,1001.7010341098494,tonnes
+2019-10,PVC imports $/t,998.8683291643979,tonnes
+2019-11,PVC imports $/t,1000.9583896024199,tonnes
+2019-12,PVC imports $/t,993.4226140820446,tonnes
+2020-01,PVC imports $/t,995.1399883870953,tonnes
+2020-02,PVC imports $/t,963.3954473751024,tonnes
+2020-03,PVC imports $/t,968.8501781019594,tonnes
+2020-04,PVC imports $/t,998.1437629215628,tonnes
+2020-05,PVC imports $/t,1051.7332992180873,tonnes
+2020-06,PVC imports $/t,957.1029878099787,tonnes
+2020-07,PVC imports $/t,891.7559430243525,tonnes
+2020-08,PVC imports $/t,876.1031308994231,tonnes
+2020-09,PVC imports $/t,957.2372069354709,tonnes
+2020-10,PVC imports $/t,1017.6264924364818,tonnes
+2020-11,PVC imports $/t,1084.9734287148844,tonnes
+2020-12,PVC imports $/t,1197.6234174261983,tonnes
+2021-01,PVC imports $/t,1285.8298934368815,tonnes
+2021-02,PVC imports $/t,1385.9828521985369,tonnes
+2021-03,PVC imports $/t,1440.3937652539846,tonnes
+2021-04,PVC imports $/t,1406.0115660157905,tonnes
+2021-05,PVC imports $/t,1522.1263929209065,tonnes
+2021-06,PVC imports $/t,1637.3763165409384,tonnes
+2021-07,PVC imports $/t,1654.3956484675064,tonnes
+2021-08,PVC imports $/t,1589.9626278201977,tonnes
+2021-09,PVC imports $/t,1441.389196422071,tonnes
+2021-10,PVC imports $/t,1552.322252103934,tonnes
+2021-11,PVC imports $/t,1681.8826722595768,tonnes
+2021-12,PVC imports $/t,1819.3345025359056,tonnes
+2022-01,PVC imports $/t,1933.3295856990276,tonnes
+2022-02,PVC imports $/t,1821.5472666007774,tonnes
+2022-03,PVC imports $/t,1702.1274249954797,tonnes
+2022-04,PVC imports $/t,1707.9703885324313,tonnes
+2022-05,PVC imports $/t,1668.023343369788,tonnes
+2022-06,PVC imports $/t,1686.5272118277999,tonnes
+2022-07,PVC imports $/t,1612.8546004454083,tonnes
+2022-08,PVC imports $/t,1575.2706561398302,tonnes
+2022-09,PVC imports $/t,1373.3437086088907,tonnes
+2022-10,PVC imports $/t,1210.6588098080072,tonnes
+2022-11,PVC imports $/t,1174.5058973461691,tonnes
+2022-12,PVC imports $/t,1094.0827090811492,tonnes
+2023-01,PVC imports $/t,976.0476679030858,tonnes
+2023-02,PVC imports $/t,955.8701847668624,tonnes
+2023-03,PVC imports $/t,992.0400847546583,tonnes
+2023-04,PVC imports $/t,1055.671535723943,tonnes
+2023-05,PVC imports $/t,1017.973052919267,tonnes
+2023-06,PVC imports $/t,1018.3817399624697,tonnes
+2023-07,PVC imports $/t,961.7882676383343,tonnes
+2023-08,PVC imports $/t,930.1903869101106,tonnes
+2023-09,PVC imports $/t,918.762011053634,tonnes
+2023-10,PVC imports $/t,969.4365282217439,tonnes
+2023-11,PVC imports $/t,1001.8436766002039,tonnes
+2023-12,PVC imports $/t,928.7336349413207,tonnes
+2024-01,PVC imports $/t,913.0283614745023,tonnes
+2024-02,PVC imports $/t,957.8717275501358,tonnes
+2024-03,PVC imports $/t,916.1599466019907,tonnes
+2024-04,PVC imports $/t,924.1212989984768,tonnes
+2024-05,PVC imports $/t,901.39955356387,tonnes
+2024-06,PVC imports $/t,908.433476629875,tonnes
+2024-07,PVC imports $/t,936.996544041592,tonnes
+2024-08,PVC imports $/t,1017.237162240445,tonnes
+2024-09,PVC imports $/t,999.6475714327827,tonnes
+2024-10,PVC imports $/t,912.4535301670218,tonnes
+2024-11,PVC imports $/t,910.9071730532835,tonnes
+2024-12,PVC imports $/t,894.7369330961383,tonnes
+2025-01,PVC imports $/t,886.3297154290727,tonnes
+2025-02,PVC imports $/t,759.8654652110715,tonnes
+2025-03,PVC imports $/t,872.1789189464567,tonnes
+2025-04,PVC imports $/t,840.095172425698,tonnes
+2025-05,PVC imports $/t,810.4812422600922,tonnes
+2025-06,PVC imports $/t,796.2717433598986,tonnes
+2025-07,PVC imports $/t,869.001670232033,tonnes
+2025-08,PVC imports $/t,839.1746004258451,tonnes
+2025-09,PVC imports $/t,823.5853458466704,tonnes
+2025-10,PVC imports $/t,808.5135958331459,tonnes
+2025-11,PVC imports $/t,798.7435267868427,tonnes
+2025-12,PVC imports $/t,814.7363697987403,tonnes
+2026-01,PVC imports $/t,764.6058331235121,tonnes
+2026-02,PVC imports $/t,780.0981884957886,tonnes
+2026-03,PVC imports $/t,733.8476831153218,tonnes
+2026-04,PVC imports $/t,804.8772421409136,tonnes
+2026-05,PVC imports $/t,916.9666439860455,tonnes
+2026-06,PVC imports $/t,966.2055588444778,tonnes
+2026-07,PVC imports $/t,972.3431885913074,tonnes
+2026-08,PVC imports $/t,975.1188749706262,tonnes
+2026-09,PVC imports $/t,883.7286894427027,tonnes

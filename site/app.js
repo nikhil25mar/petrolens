@@ -64,7 +64,7 @@
         })),
       },
       options: {
-        responsive: true, maintainAspectRatio: false, animation: { duration: 250 },
+        responsive: true, maintainAspectRatio: false, animation: labels.length > 120 ? false : { duration: 250 },
         interaction: { mode: "index", intersect: false },
         plugins: {
           legend: { display: false },
@@ -192,8 +192,8 @@
           <div class="hero-copy">
             <div class="eyebrow">Open data on India's oil, gas and petrochemicals</div>
             <h1>${headline}</h1>
-            <p class="lede">${crude ? `The Indian Basket averaged $${fmt(crude.value, "$/bbl")} a barrel in ${asOf(byId.crude_oil_prices, crude.month)}. ` : ""}${HUB.datasets.length} monthly datasets: ${HUB.datasets.map(d => esc(d.title.toLowerCase())).join(", ")}.
-            Cleaned from scattered government reports, free to chart and download.</p>
+            <p class="lede">${crude ? `The Indian Basket averaged $${fmt(crude.value, "$/bbl")} a barrel in ${asOf(byId.crude_oil_prices, crude.month)}. ` : ""}${HUB.datasets.length} monthly datasets covering crude and gas prices, fuel demand, refinery output
+            and polymer trade. Cleaned from scattered government reports, free to chart and download.</p>
             <div class="hero-actions">
               <a class="btn primary" href="#datasets">Browse datasets</a>
               <a class="btn" href="#value-chain">See the value chain</a>
@@ -208,7 +208,9 @@
       </section>
       <div class="wrap page">
         <div class="section-head" id="datasets"><div><h2>Datasets</h2>
-          <p>Every series is monthly, sourced from official publications and downloadable as CSV.</p></div></div>
+          <p>Every series is monthly, sourced from official publications and downloadable as CSV.</p></div>
+          <div class="hero-actions"><a class="btn primary" href="data/india-hydrocarbon-data.zip" download>↓ Download all data (zip)</a>
+          <a class="btn" href="data/DATA_DICTIONARY.md" target="_blank" rel="noopener">Data dictionary</a></div></div>
         ${catalogue}
         ${sourcesTeaser()}
         ${authorCard()}
@@ -488,7 +490,14 @@
       ${HUB.datasets.map(d => `<tr><td><a href="#dataset-${d.id}">${esc(d.title)}</a></td>
         <td><a href="${esc(d.source_url)}" target="_blank" rel="noopener">${esc(d.source)}</a></td><td>${esc(d.frequency)}</td></tr>`).join("")}
       </tbody></table>
-      <h2>Licence</h2><p>${esc(HUB.site.licence)}. Please cite the original source alongside this hub.</p>
+      <h2>Use the data</h2>
+      <p><a href="data/india-hydrocarbon-data.zip" download>Download every dataset as one zip</a> (CSV files, data dictionary
+      and source lists), or use the permanent CSV links in Python, R or Excel, for example
+      <code>https://nikhil25mar.github.io/india-hydrocarbon-data/data/crude_oil_prices.csv</code>.</p>
+      <h2>Licence</h2><p>${esc(HUB.site.licence)}. Code is MIT-licensed. Please cite this hub and the original source.</p>
+      <h2>Disclaimer</h2><p>This is an independent project. It is not an official Government of India website and is not
+      affiliated with PPAC, the Ministry of Petroleum &amp; Natural Gas or the Ministry of Commerce &amp; Industry. Figures are
+      reproduced as published; recent months are often provisional. Always check important numbers against the original source.</p>
       ${authorCard()}
     </article>`;
   }
