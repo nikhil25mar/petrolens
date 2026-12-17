@@ -10,7 +10,7 @@ site:
   # Visitor stats with GoatCounter (cookie-free). Put your GoatCounter site code here,
   # e.g. "petrolens" for https://petrolens.goatcounter.com. Leave empty to switch stats off.
   analytics:
-    goatcounter: ""
+    goatcounter: "petrolens"
   maintainer: Nikhil Ranjan
   # Shown in the "Built by" section and the footer. Leave linkedin empty to hide the link.
   author:
