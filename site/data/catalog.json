@@ -353,13 +353,13 @@
         ]
       }
     ],
-    "generated_at": "2026-12-17 13:01 UTC",
+    "generated_at": "2026-12-17 13:17 UTC",
     "is_sample": false
   },
   "datasets": [
     {
       "id": "crude_oil_prices",
-      "title": "International crude oil prices",
+      "title": "Indian Basket crude oil price",
       "category": "Prices",
       "unit": "$/bbl",
       "frequency": "Monthly",
